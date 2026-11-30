@@ -1,0 +1,178 @@
+{
+  "report_date": "2026-11-30",
+  "generated_at_utc": "2026-11-30T01:15:31.526Z",
+  "market_summary": "北京时间08:29:13采集：美元兑人民币6.64390（-0.3016%），澳元兑人民币4.41740（-0.1062%）。11月27日美国感恩节后缩短交易时段，纳指24129.50（+2.3052%）、标普500 7297.49（+1.5970%）、道指50774.94（+1.1797%），参考日为11月25日。科技股反弹及中国稳市政策可能共同改善风险偏好，但不构成确定因果。上证3606.49（+3.7278%）、沪深300 4063.06（+4.1663%）均为27日收盘。美元指数104.068（+0.0558%）；美债10年期收益率4.936%，较参考值4.848%上升8.8基点。黄金期货3713.30（+2.0249%）、布伦特期货90.73（-4.935%）为早间日线观察而非结算价，原油尤其需关注合约口径。澳元兑美元0.663878（+0.0425%）。各汇率观察时间不同，不能视为同步成交报价。",
+  "news_digest": {
+    "overview": "本轮市场主线是国内稳市信号与海外科技股反弹共同支撑风险偏好，而美债收益率上行、AI估值和出口政策不确定性仍限制修复空间。周末OPEC+配额谈判及中东航运风险令能源供应预期仍有分歧。今日应区分政策带来的短期交易弹性与企业盈利改善，观察融资规则调整后资金是否真正入场，以及本周美国就业数据和科技政策是否改变利率及产业预期。",
+    "items": [
+      {
+        "title": "国内稳市政策与融资交易规则形成共振",
+        "summary": "11月27日路透报道，中国政策层提出发挥国有资金稳定资本市场的作用，沪深主要指数明显反弹。另据财经媒体报道，交易所此前宣布将融资买入最低保证金比例从100%降至80%，计划11月30日生效。两类措施分别作用于市场信心和融资交易约束。",
+        "market_impact": "政策预期与融资条件改善可支持券商及高弹性资产，但并不保证资金实际流入，更不能将短期政策反弹等同于盈利趋势反转。关注融资余额、成交额与市场宽度，尤其警惕高开后的获利回吐。",
+        "importance": "high",
+        "source_ids": [
+          "S1",
+          "S6"
+        ]
+      },
+      {
+        "title": "海外AI反弹仍面临估值与出口政策检验",
+        "summary": "11月30日路透早间报道，英伟达上周股价反弹约两成，但11月累计仍明显下跌。管理层变化带来的情绪修复不能消除AI资本开支回报疑虑；本周黄仁勋还预计就先进AI芯片对华出口限制接受国会质询。",
+        "market_impact": "算力、半导体和存储方向可能获得情绪带动，但出口政策及投资回报仍可能改变订单预期。应结合国内科技板块成交和真实订单验证，而不是用海外单周反弹推断整个AI产业进入新一轮上涨。",
+        "importance": "high",
+        "source_ids": [
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "title": "美国就业数据成为全球利率预期的重要检验",
+        "summary": "据11月29日财经报道，美国本周预计公布职位空缺及11月就业报告，其中周五就业数据是市场观察重点。路透早间报道还指出，市场关注欧美及日本央行后续利率行动，当前股票反弹仍处于利率不确定性背景。",
+        "market_impact": "就业偏强可能增加紧缩预期，推升折现率并限制成长股估值；就业降温则可能缓解利率压力，但过弱也会引出需求担忧。需联合观察美债收益率、美元与科技股，而不是将任何单一就业结果机械视为利好。",
+        "importance": "high",
+        "source_ids": [
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "title": "OPEC+未解决2027年关键配额分歧",
+        "summary": "11月29日路透报道，OPEC+有关2027年产量安排的关键谈判未获实质进展，成员间对产能评估和未来配额存在分歧。伊拉克希望争取更高配额，后续协调结果仍不明确，不能据此认定实际供应已发生确定变化。",
+        "market_impact": "原油供应预期若趋宽松，有助于缓解航空、运输及部分化工企业成本压力；若成员分歧导致供给中断或风险溢价上升，则可能逆转油价走势。今日原油期货快照下跌，但仍需核查合约及观察口径。",
+        "importance": "high",
+        "source_ids": [
+          "S3"
+        ]
+      },
+      {
+        "title": "中东航运不确定性与避险资产走强并存",
+        "summary": "11月29日路透对海湾市场的报道显示，多地股市随全球反弹修复，但地区安全及航运威胁仍受到关注。与此同时，今日早间黄金期货快照较参考值上涨约2%，风险资产修复与避险需求并非互相排斥。",
+        "market_impact": "若航运扰动持续，能源与运输成本存在上行风险，黄金可能获得避险支持；若局势缓和则溢价可能回落。贵金属与工业金属需要分别跟踪，不宜把黄金上涨直接解释为工业需求全面复苏。",
+        "importance": "high",
+        "source_ids": [
+          "S5"
+        ]
+      }
+    ]
+  },
+  "news_sources": [
+    {
+      "id": "S1",
+      "title": "China stocks surge most in two years as Beijing vows stronger market support",
+      "publisher": "Reuters / MarketScreener",
+      "published_at_utc": "2026-11-27T08:12:00Z",
+      "url": "https://uk.marketscreener.com/news/china-stocks-surge-most-in-two-years-as-beijing-vows-stronger-market-support-ce7851d9da81f020",
+      "verification": "核对公开报道检索摘要及时间；未声称全文核验"
+    },
+    {
+      "id": "S2",
+      "title": "Asia shares extend rally, Nvidia remains a risk",
+      "publisher": "Reuters",
+      "published_at_utc": "2026-11-30T00:59:27Z",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-11-30/",
+      "verification": "核对公开报道检索摘要及时间；未声称全文核验"
+    },
+    {
+      "id": "S3",
+      "title": "OPEC+ fails to make progress on key 2027 decisions as rifts emerge",
+      "publisher": "Reuters",
+      "published_at_utc": "2026-11-29T08:28:25Z",
+      "url": "https://www.reuters.com/business/energy/opec-set-keep-oil-output-unchanged-iran-war-capacity-rifts-persist-2026-11-29/",
+      "verification": "核对公开报道检索摘要及时间；未声称全文核验"
+    },
+    {
+      "id": "S4",
+      "title": "Jobs Report, Huang's Testimony, Salesforce Earnings, and More to Watch This Week",
+      "publisher": "Barron's",
+      "published_at_utc": "2026-11-29T19:00:00Z",
+      "url": "https://www.barrons.com/articles/jobs-report-jensen-huang-congress-testimony-salesforce-earnings-what-to-watch-e2326a80",
+      "verification": "核对公开报道检索摘要及时间；未声称全文核验"
+    },
+    {
+      "id": "S5",
+      "title": "Most Gulf equities gain on global rally, gold rebound; Houthi threats keep caution high",
+      "publisher": "Reuters",
+      "published_at_utc": "2026-11-29T13:11:12Z",
+      "url": "https://www.reuters.com/world/middle-east/most-gulf-equities-gain-global-rally-gold-rebound-houthi-threats-keep-caution-2026-11-29/",
+      "verification": "核对公开报道检索摘要及时间；未声称全文核验"
+    },
+    {
+      "id": "S6",
+      "title": "Asian stocks rally as China shares surge on fresh market-support pledges",
+      "publisher": "Investing.com",
+      "published_at_utc": "2026-11-27T07:26:00Z",
+      "url": "https://ng.investing.com/news/stock-market-news/asian-stocks-rise-as-tech-rebound-easing-us-trade-concerns-lift-sentiment-2830873",
+      "verification": "核对公开报道检索摘要及时间；未声称全文核验"
+    }
+  ],
+  "a_share_bias": "positive",
+  "a_share_outlook": "整体偏积极但警惕高开兑现。上周五沪深宽基大幅反弹，政策稳定市场预期与海外科技修复构成支撑，融资规则调整也可能提升交易弹性。不过单日急涨不等于趋势反转，美国长端收益率上行、AI出口政策和能源风险仍有约束。若高开后成交放大、券商与科技共振、上涨家数扩散，可提高修复延续判断；若冲高后量能衰减、券商或核心科技弱于宽基，应警惕获利回吐；若低开但市场宽度改善且主要指数获得承接，可观察低开修复。重点跟踪开盘后30至60分钟成交额、融资资金、人民币与行业相对表现。本分析仅使用晨间快照与此前公开报道，不使用当日A股开盘后行情；实际生成时间见时间戳。",
+  "a_share_sectors": [
+    {
+      "sector": "半导体",
+      "bias": "mixed",
+      "reason": "海外科技反弹和国内稳市政策有利于风险偏好，但先进芯片出口政策仍待检验。观察板块成交和龙头相对宽基表现，警惕高开后分化。"
+    },
+    {
+      "sector": "AI服务器",
+      "bias": "mixed",
+      "reason": "海外AI情绪修复可带动算力估值，但资本开支收益与订单兑现仍是关键约束。若成交扩张且产业链同步走强，修复可信度提高。"
+    },
+    {
+      "sector": "存储芯片",
+      "bias": "watch",
+      "reason": "科技股反弹可能改善存储需求预期，但没有新的现货价格或订单证据支持全面上调盈利判断，重点观察价格与库存及龙头承接。"
+    },
+    {
+      "sector": "券商",
+      "bias": "positive",
+      "reason": "稳市政策与融资保证金规则调整有利于交易活跃预期，但业务增量取决于实际成交和融资需求，关注券商与宽基是否同步放量。"
+    },
+    {
+      "sector": "宽基指数",
+      "bias": "positive",
+      "reason": "上周五政策驱动的宽基大涨形成情绪支撑，今日仍面临获利盘兑现。若成交持续扩大且上涨家数增加，修复有望延续。"
+    },
+    {
+      "sector": "出口制造",
+      "bias": "mixed",
+      "reason": "人民币对美元较参考值走强，可能影响部分出口企业结汇收入，但进口成本也可能降低；观察企业币种敞口与贸易政策。"
+    },
+    {
+      "sector": "新能源",
+      "bias": "watch",
+      "reason": "国内风险偏好回升有助于高弹性板块修复，但美债收益率上行和终端需求不确定性仍约束估值，观察龙头和行业成交。"
+    },
+    {
+      "sector": "有色金属",
+      "bias": "mixed",
+      "reason": "黄金走强可能支持贵金属方向，但工业金属更依赖需求和库存，不能将避险行情外推到全行业，关注分品种价格表现。"
+    },
+    {
+      "sector": "稀土",
+      "bias": "watch",
+      "reason": "海外芯片及贸易政策仍牵动供应链安全预期，但未取得新的稀土政策或价格证据，观察出口许可、价格和板块独立强度。"
+    },
+    {
+      "sector": "光通信",
+      "bias": "mixed",
+      "reason": "AI风险偏好修复与此前国内通信建设规划形成中期线索，但政策目标不等于实际订单；观察光通信龙头放量及资本开支兑现。"
+    }
+  ],
+  "risks": [
+    "上周五宽基急涨，今日关注高开后的量能及市场宽度，防止将政策预期误认作实际持续资金流入。",
+    "美国就业数据及先进芯片出口听证尚未发生，不能将预期当成结果。",
+    "布伦特近月期货日线观察与正式结算口径可能不同，需核对合约及时间。",
+    "汇率报价非同步可成交价；人民币升值对不同企业的影响取决于收入及成本币种。",
+    "本次外部报道核验以公开摘要为主，未能全面核对全文，引用质量应标记受限。"
+  ],
+  "uncertainty": "high",
+  "evidence_urls": [
+    "https://uk.marketscreener.com/news/china-stocks-surge-most-in-two-years-as-beijing-vows-stronger-market-support-ce7851d9da81f020",
+    "https://www.reuters.com/world/china/global-markets-global-markets-2026-11-30/",
+    "https://www.reuters.com/business/energy/opec-set-keep-oil-output-unchanged-iran-war-capacity-rifts-persist-2026-11-29/",
+    "https://www.barrons.com/articles/jobs-report-jensen-huang-congress-testimony-salesforce-earnings-what-to-watch-e2326a80",
+    "https://www.reuters.com/world/middle-east/most-gulf-equities-gain-global-rally-gold-rebound-houthi-threats-keep-caution-2026-11-29/",
+    "https://ng.investing.com/news/stock-market-news/asian-stocks-rise-as-tech-rebound-easing-us-trade-concerns-lift-sentiment-2830873"
+  ]
+}
