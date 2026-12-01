@@ -1,0 +1,186 @@
+{
+  "report_date": "2026-12-01",
+  "generated_at_utc": "2026-12-01T00:25:23.347Z",
+  "market_summary": "北京时间08:24:21采集。美元兑人民币6.64180（较参考日-0.3331%），澳元兑人民币4.40000（-0.4997%），两者行情日期为11月30日，非12月1日同步报价。11月30日美股收盘纳指24479.21（+1.4493%）、标普500 7344.73（+0.6473%）、道指50823.73（+0.0961%），与路透收盘报道一致，科技反弹可能是主要驱动。上证3674.49（+1.8855%）、沪深300 4114.32（+1.2616%）均为11月30日收盘，来源为东方财富非官方接口，观察时间字段缺失。美元指数104.423（+0.3971%），美债10年收益率4.923%，较参考值下降1.3基点；黄金期货3636.60（-0.0824%）。布伦特连续近月报价88（-7.7955%），适逢合约到期，不能认定为同合约跌幅。澳元兑美元0.661726（-0.4579%），为12月1日早间观察。汇率时间及参考日不完全一致，不能直接交叉推算。",
+  "news_digest": {
+    "overview": "今日主线是海外AI资产延续修复、国内宽基反弹与制造业需求不足并存。美元走强和美联储紧缩预期仍制约成长资产，跨境经营风险提示增加贸易政策不确定性；原油供应争议与合约换月使能源报价解读更复杂。盘前应重点观察科技与券商能否延续资金承接，以及人民币、澳元和长端利率变化是否改变风险偏好，不将政策预期或单日反弹等同于盈利趋势改善。",
+    "items": [
+      {
+        "title": "美国科技股延续反弹，利率约束尚未解除",
+        "summary": "11月30日美股收盘继续修复，Alphabet等AI相关企业领涨，纳指明显跑赢道指。路透收盘报道指出，美国区域制造业数据偏强，市场仍关注美联储进一步紧缩的可能性；科技股反弹与美元走强同时发生。",
+        "market_impact": "海外算力估值修复有利于A股科技情绪，但若美国就业数据偏强导致长端利率重新上升，成长股估值可能再受压。关注科技龙头成交和收益率变化，不能把反弹等同于资本开支回报已经改善。",
+        "importance": "high",
+        "source_ids": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "title": "中国制造业PMI小幅回升但仍处收缩区间",
+        "summary": "11月30日公布的11月官方制造业PMI为49.4，较10月49.3微升，仍低于荣枯线。路透报道指出国内需求疲弱和生产成本压力仍制约制造业，出口与先进制造的韧性并未完全抵消内需不足。",
+        "market_impact": "政策支持预期可能维持宽基风险偏好，但需求偏弱限制周期行业盈利上修。观察新订单、工业品价格及消费数据，若后续需求改善才有理由提高顺周期配置判断，不能将PMI环比微升理解为全面扩张。",
+        "importance": "high",
+        "source_ids": [
+          "S3"
+        ]
+      },
+      {
+        "title": "美国发布在华经营风险提示",
+        "summary": "11月30日美国发布面向企业的在华经营风险提示，路透报道其涉及近期中国法规、资产与知识产权保护以及人员风险等问题。该提示本身并非新增制裁，仍需区分风险声明、具体法律执行与后续贸易谈判结果。",
+        "market_impact": "跨境经营不确定性可能提高出口制造和半导体企业的风险折价，同时强化部分自主供应链主题的关注度。若后续没有实际限制措施，情绪冲击可能减弱；重点观察正式政策、出口许可及订单变化。",
+        "importance": "high",
+        "source_ids": [
+          "S4"
+        ]
+      },
+      {
+        "title": "OPEC产能评估争议与原油换月并存",
+        "summary": "11月30日伊拉克石油部门否认有意暂停OPEC成员资格，产能评估与未来配额协调仍有不确定性。路透早间报道中东出口持续，同时指出布伦特1月合约当日到期、2月合约价格不同，跨合约比较需谨慎。",
+        "market_impact": "若同合约油价持续回落，航空运输及部分化工企业成本可能改善；若供给扰动重新推高风险溢价则可能反转。今日近月连续报价的大幅下降不能直接当作同合约跌幅，需以明确合约和结算数据验证。",
+        "importance": "high",
+        "source_ids": [
+          "S5",
+          "S7"
+        ]
+      },
+      {
+        "title": "澳元承压反映货币政策预期分化",
+        "summary": "11月30日纽约交易后段，FXStreet报道澳元兑美元走弱，市场对美联储继续紧缩与澳洲未来宽松的预期存在分化。相关概率属于市场定价而非央行决定，澳元还受到中国需求和全球商品价格预期影响。",
+        "market_impact": "澳元弱势可能降低人民币购买澳元的成本，但并不意味着人民币对所有货币同步升值。若澳洲经济数据改善或美国就业走弱，利差预期可能反转；观察澳元兑美元与美元兑人民币两个独立报价。",
+        "importance": "high",
+        "source_ids": [
+          "S6"
+        ]
+      }
+    ]
+  },
+  "news_sources": [
+    {
+      "id": "S1",
+      "title": "Trading Day: AI trade ends bruising month on a high",
+      "publisher": "Reuters",
+      "published_at_utc": "2026-11-30T22:00:00Z",
+      "url": "https://www.reuters.com/commentary/reuters-open-interest/global-markets-trading-day-graphic-2026-11-30/",
+      "verification": "已核对公开报道正文可见段落或详细摘要及发布时间；未声称完整全文或官方原件核验"
+    },
+    {
+      "id": "S2",
+      "title": "Wall Street ends up, led by rebounding Alphabet, other AI stocks",
+      "publisher": "Reuters / Investing.com",
+      "published_at_utc": "2026-11-30T10:34:00Z",
+      "url": "https://www.investing.com/news/stock-market-news/wall-st-futures-rise-as-ai-trade-steadies-after-volatile-run-5055288",
+      "verification": "已核对公开报道正文可见段落或详细摘要及发布时间；未声称完整全文或官方原件核验"
+    },
+    {
+      "id": "S3",
+      "title": "China's factory sector stays in reverse, contracts for fourth time in five months",
+      "publisher": "Reuters",
+      "published_at_utc": "2026-11-30T01:38:00Z",
+      "url": "https://www.reuters.com/markets/asia/chinas-factory-activity-remains-contraction-november-2026-11-30/",
+      "verification": "已核对公开报道正文可见段落或详细摘要及发布时间；未声称完整全文或官方原件核验"
+    },
+    {
+      "id": "S4",
+      "title": "US issues advisory saying China is riskier for business",
+      "publisher": "Reuters / AOL",
+      "published_at_utc": "2026-11-30T20:08:17Z",
+      "url": "https://www.aol.com/articles/us-issues-advisory-saying-china-200817000.html",
+      "verification": "已核对公开报道正文可见段落或详细摘要及发布时间；未声称完整全文或官方原件核验"
+    },
+    {
+      "id": "S5",
+      "title": "Iraq denies intention to suspend OPEC membership, dispute with Saudi Arabia",
+      "publisher": "Reuters",
+      "published_at_utc": "2026-11-30T11:58:00Z",
+      "url": "https://www.reuters.com/business/energy/iraq-considers-suspending-opec-membership-amid-capacity-clash-sources-say-2026-11-30/",
+      "verification": "已核对公开报道正文可见段落或详细摘要及发布时间；未声称完整全文或官方原件核验"
+    },
+    {
+      "id": "S6",
+      "title": "Australian Dollar caps brutal November as Fed-RBA divide widens",
+      "publisher": "FXStreet",
+      "published_at_utc": "2026-11-30T23:47:53Z",
+      "url": "https://www.fxstreet.com/news/australian-dollar-caps-brutal-november-as-fed-rba-divide-widens-202611302347",
+      "verification": "已核对公开报道正文可见段落或详细摘要及发布时间；未声称完整全文或官方原件核验"
+    },
+    {
+      "id": "S7",
+      "title": "Oil heads for first monthly loss in five on Middle East exports",
+      "publisher": "Reuters / Investing.com",
+      "published_at_utc": "2026-11-30T01:43:00Z",
+      "url": "https://www.investing.com/news/commodities-news/oil-heads-for-first-monthly-loss-in-five-on-middle-east-exports-5054808",
+      "verification": "已核对公开报道正文可见段落或详细摘要及发布时间；未声称完整全文或官方原件核验"
+    }
+  ],
+  "a_share_bias": "mixed",
+  "a_share_outlook": "整体偏震荡修复，海外科技反弹和昨日A股宽基上涨有利于开盘风险偏好，但制造业PMI仍处收缩区间，跨境经营风险提示及美元走强限制追涨空间。若高开后成交额较昨日同期继续扩张、券商和科技龙头同步强于沪深300且上涨家数扩散，可观察修复延续；若高开冲高后成交衰减、核心科技弱于宽基，应防范连续反弹后的兑现。若低开但人民币稳定、市场宽度改善且宽基获得承接，可观察低开修复。重点跟踪开盘后30至60分钟成交额、行业相对强弱及汇率变化。今日不预设新政策落地，也不使用开盘后行情。",
+  "a_share_sectors": [
+    {
+      "sector": "半导体",
+      "bias": "mixed",
+      "reason": "海外AI科技反弹支持估值修复，但美国经营风险提示与芯片出口政策不确定性限制订单预期。观察龙头成交与相对宽基表现，避免将情绪上涨等同于盈利改善。"
+    },
+    {
+      "sector": "AI服务器",
+      "bias": "mixed",
+      "reason": "海外科技企业回升有利于算力链情绪，但利率预期和资本开支回报仍是约束。若服务器龙头与上下游同步放量，修复可信度提高，反之警惕冲高回落。"
+    },
+    {
+      "sector": "存储芯片",
+      "bias": "watch",
+      "reason": "海外AI反弹可能改善存储需求预期，但本轮未取得新的存储现货价格和订单证据。观察价格、库存和龙头相对强度，不直接上调盈利判断。"
+    },
+    {
+      "sector": "券商",
+      "bias": "mixed",
+      "reason": "昨日宽基上涨为交易活跃度提供支撑，但连续反弹后的资金兑现仍可能压制券商。关注成交额较昨日同期变化和券商相对沪深300强度。"
+    },
+    {
+      "sector": "宽基指数",
+      "bias": "mixed",
+      "reason": "昨日上证与沪深300均上涨，海外风险偏好修复提供支撑，但PMI仍低于50。若成交与市场宽度同步改善可观察延续，否则警惕高开兑现。"
+    },
+    {
+      "sector": "出口制造",
+      "bias": "mixed",
+      "reason": "美国在华经营风险提示增加合规不确定性，人民币兑美元较参考日走强也可能影响部分结汇收入。观察实际订单、币种敞口与后续正式政策。"
+    },
+    {
+      "sector": "新能源",
+      "bias": "watch",
+      "reason": "制造业需求偏弱与海外利率预期制约估值，科技情绪修复可能提供短线支持。关注终端订单、行业价格与龙头成交，暂不预判盈利拐点。"
+    },
+    {
+      "sector": "有色金属",
+      "bias": "mixed",
+      "reason": "美元指数走强可能约束美元计价商品，国内需求仍偏弱，黄金与工业金属逻辑不同。观察分品种价格、库存和汇率，不将避险需求外推至全行业。"
+    },
+    {
+      "sector": "稀土",
+      "bias": "watch",
+      "reason": "跨境经营与供应链风险可能提高自主供应关注度，但未核实新增稀土出口许可或现货价格变化。观察正式公告和板块独立强度，不预判实际供给收缩。"
+    },
+    {
+      "sector": "光通信",
+      "bias": "mixed",
+      "reason": "海外AI资产修复可能带动高速互联估值，但订单兑现与资本开支回报仍待验证。关注光通信龙头成交及相对宽基强度，警惕单纯情绪驱动。"
+    }
+  ],
+  "risks": [
+    "布伦特连续近月报价遇合约到期，禁止直接解释为同合约下跌7.8%。",
+    "美国就业数据及后续利率决定尚未公布，市场定价不是政策结果。",
+    "美国经营风险提示不是新增制裁，关注后续实际措施。",
+    "汇率观察时点不同，A股指数观察时间字段缺失；外部报价和原始数据均需保留来源限制。",
+    "公开报道核验以可见正文和详细摘要为主，未全面核对官方原件。"
+  ],
+  "uncertainty": "high",
+  "evidence_urls": [
+    "https://www.reuters.com/commentary/reuters-open-interest/global-markets-trading-day-graphic-2026-11-30/",
+    "https://www.investing.com/news/stock-market-news/wall-st-futures-rise-as-ai-trade-steadies-after-volatile-run-5055288",
+    "https://www.reuters.com/markets/asia/chinas-factory-activity-remains-contraction-november-2026-11-30/",
+    "https://www.aol.com/articles/us-issues-advisory-saying-china-200817000.html",
+    "https://www.reuters.com/business/energy/iraq-considers-suspending-opec-membership-amid-capacity-clash-sources-say-2026-11-30/",
+    "https://www.fxstreet.com/news/australian-dollar-caps-brutal-november-as-fed-rba-divide-widens-202611302347",
+    "https://www.investing.com/news/commodities-news/oil-heads-for-first-monthly-loss-in-five-on-middle-east-exports-5054808"
+  ]
+}
