@@ -24,6 +24,11 @@ jobs:
       - name: Confirm today's preopen freeze and replay yesterday close in isolation
         run: |
           DAY=$(TZ=Asia/Shanghai date +%Y-%m-%d)
+          HOUR=$(TZ=Asia/Shanghai date +%H%M)
+          if [[ "$HOUR" < "0920" ]]; then
+            echo "SKIP: preflight arrived before 09:20 Beijing; forecast not yet due."
+            exit 0
+          fi
           python -m scripts.close_preflight --date "$DAY"
       - name: Verify close fallback regression suite
         run: python -m unittest tests.test_close_facts_fallback -v
