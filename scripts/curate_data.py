@@ -62,7 +62,10 @@ def enrich(q, original, correction, supplement_path, day, collected, raw_hash, l
     price_ok = q.get("status") == "ok" and not any(
         f in flags for f in ("invalid_or_missing_price", "invalid_market_date", "stale_vs_cn_index_peer")
     )
-    return_ok = (price_ok and not unclosed and "missing_return_reference" not in flags
+    live_us = q.get("category") == "us_index" and q.get("value_kind") != "daily_close"
+    if live_us:
+        flags.append("unclosed_us_session_asof")
+    return_ok = (price_ok and not unclosed and not live_us and "missing_return_reference" not in flags
                  and "missing_return_change" not in flags)
     enriched = dict(q)
     if unclosed:

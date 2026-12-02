@@ -90,11 +90,19 @@ def with_supplements(snapshot, root=ROOT):
                 source_url = record.get("source_url", "")
                 old_date = original.get("market_date") or ""
                 new_date = value.get("market_date") or ""
-                if not (source_url.startswith("https://") and old_date < new_date <= date):
-                    raise ValueError(f"Source correction must cite evidence and a newer market date: {path}")
+                same_session_close = False
+                if (original.get("category") == "us_index" and original.get("value_kind") == "daily_bar_live"
+                        and value.get("category") == "us_index" and value.get("value_kind") == "daily_close"
+                        and old_date == new_date and new_date < date):
+                    captured = datetime.fromisoformat(record["collected_at_utc"].replace("Z", "+00:00"))
+                    ny = captured.astimezone(ZoneInfo("America/New_York"))
+                    same_session_close = captured.tzinfo is not None and (ny.date().isoformat() > new_date or
+                        (ny.date().isoformat() == new_date and ny.hour >= 16))
+                if not (source_url.startswith("https://") and (old_date < new_date <= date or same_session_close)):
+                    raise ValueError(f"Source correction must cite evidence and a newer market date or verified same-session US close: {path}")
                 if value.get("source_url") != source_url:
                     raise ValueError(f"Source URL mismatch in correction: {path}")
-                value["correction_note"] = "数据源滞后，采用可核实来源修正"
+                value["correction_note"] = ("美股盘中快照订正为同交易日收盘" if same_session_close else "数据源滞后，采用可核实来源修正")
                 data["quote_revisions"].append({
                     "key": value["key"], "old_market_date": old_date,
                     "old_value": original["value"], "new_market_date": new_date,
