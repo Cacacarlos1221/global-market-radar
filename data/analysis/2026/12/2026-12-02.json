@@ -1,0 +1,177 @@
+{
+  "report_date": "2026-12-02",
+  "generated_at_utc": "2026-12-02T00:53:35.833Z",
+  "market_summary": "原始快照于北京时间12月2日00:33:13采集，明显早于美股收盘。美元人民币6.65190（-0.1816%）、澳元人民币4.40760（-0.5040%）、澳元美元0.663526（-0.1871%）均为12月1日行情日期的盘中观测。纳指24732.86（+1.0362%）、标普7398.23（+0.7284%）、道指50996.07（+0.3391%）均为未收盘日线，不能称为收盘价；独立收盘报道显示三者最终分别上涨约1.31%、0.81%、0.22%，此处仅作带来源的事实补充，不覆盖原始快照。上证3653.22（-0.5789%）、沪深300 4082.27（-0.7790%）为12月1日收盘。美元指数104.656（+0.2548%），美债十年收益率5.050%，较参考值上升12.7基点；黄金3627.90（-1.0339%），布伦特连续近月91.96（-3.8679%），均为原始截点报价，非最终结算，油价还需核实合约连续性。",
+  "news_digest": {
+    "overview": "今日主线是海外AI风险偏好修复与长端利率上升并存，国内制造业调查则呈现扩张放缓和样本分化。美国、日本制造业需求韧性提供外需线索，澳洲央行通胀立场增加汇率波动可能。原始快照采集过早，必须区分美股盘中报价与后续收盘报道；盘前关注国内成交承接、科技相对强弱及利率变化，避免将海外反弹直接等同于国内盈利改善。",
+    "items": [
+      {
+        "title": "海外AI交易延续修复",
+        "summary": "12月1日路透报道，全球AI相关股票连续第三个交易日修复，投资者风险偏好改善。此前11月科技股经历融资结构、企业治理及政治环境等多重扰动。另据当日美股收盘报道，三大指数最终均上涨，但涨幅与凌晨原始盘中快照不同。",
+        "market_impact": "算力与高速互联产业链可能获得情绪支持，但融资成本上升与盈利兑现仍是约束。若A股科技龙头放量且强于宽基，修复更可信；若利率继续上行而成交萎缩，应防范估值回吐。",
+        "importance": "high",
+        "source_ids": [
+          "S1",
+          "S6"
+        ]
+      },
+      {
+        "title": "美国制造业韧性与利率压力",
+        "summary": "12月1日路透报道，美国11月制造业活动接近四年高位，订单增长支持工厂用工，价格压力仍然较高。市场同时等待本周就业数据及下周美联储会议，调查中的就业预期不代表已经公布的结果。",
+        "market_impact": "需求韧性支持出口订单预期，却可能延长紧缩环境并抬升贴现率。成长股和贵金属面临利率约束，银行与周期行业也需区分收益率上升来自增长还是通胀；关注就业数据是否改变政策定价。",
+        "importance": "high",
+        "source_ids": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "title": "中国民间制造业扩张放缓",
+        "summary": "12月1日公布的RatingDog制造业PMI由52.0降至51.6，仍在扩张区间，但新订单与出口订单增长放缓，就业出现下降。该调查与前一日官方制造业PMI处于收缩区间形成对照，反映样本及需求结构差异。",
+        "market_impact": "制造业景气分化限制全面顺周期盈利上修，政策支持预期可能缓冲宽基压力。若后续订单和价格同步改善，工业品与设备企业才有更扎实的修复基础；不能把单一调查扩张视为全面复苏。",
+        "importance": "high",
+        "source_ids": [
+          "S3"
+        ]
+      },
+      {
+        "title": "日本制造业景气改善",
+        "summary": "12月1日路透报道，日本11月制造业PMI由53.3升至53.6，生产与订单增长加快，出口需求提供支持。该结果显示部分亚洲制造环节需求仍有韧性，但不能据此推断中国所有出口企业均获得同等订单增量。",
+        "market_impact": "区域制造业改善有利于设备、电子零部件与跨境供应链预期，实际受益取决于客户结构和汇率敞口。若国内订单指标继续走弱或贸易成本上升，外部景气对盈利的传导可能受阻。",
+        "importance": "high",
+        "source_ids": [
+          "S4"
+        ]
+      },
+      {
+        "title": "澳洲央行强调通胀约束",
+        "summary": "12月1日澳洲媒体报道，央行行长Bullock强调控制通胀仍是政策重点，即使需求放缓带来就业压力也不能忽视价格稳定。其讲话并非新的利率决议，市场仍需等待澳洲经济数据和正式政策会议。",
+        "market_impact": "偏紧政策信号可能支撑澳元利差预期，但增长放缓及美元收益率上行可能抵消支撑。对人民币购买澳元的成本应同时观察澳美汇率和美元人民币报价，不能用不同时点数据直接推算。",
+        "importance": "high",
+        "source_ids": [
+          "S5"
+        ]
+      }
+    ]
+  },
+  "news_sources": [
+    {
+      "id": "S1",
+      "title": "AI stocks rebound, yields rise ahead of jobs data",
+      "publisher": "Reuters",
+      "published_at_utc": "2026-12-01T12:27:00Z",
+      "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-01/",
+      "verification": "核对公开可见正文或详细摘要及报道时间；未声称完整全文或官方原件核验"
+    },
+    {
+      "id": "S2",
+      "title": "Strong demand keeps US manufacturing PMI near four-year high in November",
+      "publisher": "Reuters",
+      "published_at_utc": "2026-12-01T15:04:00Z",
+      "url": "https://www.reuters.com/business/strong-demand-keeps-us-manufacturing-pmi-near-four-year-high-november-2026-12-01/",
+      "verification": "核对公开可见正文或详细摘要及报道时间；未声称完整全文或官方原件核验"
+    },
+    {
+      "id": "S3",
+      "title": "China factory activity expands at slowest pace in 3 months, private PMI shows",
+      "publisher": "Reuters / AOL",
+      "published_at_utc": "2026-12-01T01:48:00Z",
+      "url": "https://www.aol.com/articles/china-factory-activity-expands-slowest-014858000.html",
+      "verification": "核对公开可见正文或详细摘要及报道时间；未声称完整全文或官方原件核验"
+    },
+    {
+      "id": "S4",
+      "title": "Japan manufacturing growth picks up in November, PMI shows",
+      "publisher": "Reuters",
+      "published_at_utc": "2026-12-01T00:33:00Z",
+      "url": "https://www.reuters.com/business/japan-manufacturing-growth-picks-up-november-pmi-shows-2026-12-01/",
+      "verification": "核对公开可见正文或详细摘要及报道时间；未声称完整全文或官方原件核验"
+    },
+    {
+      "id": "S5",
+      "title": "Reserve Bank chief warns against random spending cuts",
+      "publisher": "The Guardian",
+      "published_at_utc": "2026-12-01T10:43:00Z",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/01/reserve-bank-chief-warns-against-random-spending-cuts-to-fight-uncomfortably-high-inflation",
+      "verification": "核对公开可见正文或详细摘要及报道时间；未声称完整全文或官方原件核验"
+    },
+    {
+      "id": "S6",
+      "title": "Stock Market Closing Report – December 1, 2026",
+      "publisher": "STL.News",
+      "published_at_utc": "2026-12-01T22:01:00Z",
+      "url": "https://www.stl.news/stock-market-closing-report-december-1-2026/",
+      "verification": "核对公开可见正文或详细摘要及报道时间；未声称完整全文或官方原件核验"
+    }
+  ],
+  "a_share_bias": "mixed",
+  "a_share_outlook": "整体判断偏震荡修复但不宜追涨。海外AI资产反弹提供科技情绪支持，美国及日本制造业韧性有利于部分外需预期；但昨日国内宽基回落、中国民间PMI扩张放缓、美债收益率上升均限制风险偏好。若高开后成交额较昨日同期扩大、科技与券商同步跑赢沪深300且上涨家数扩散，可观察修复延续；若高开后成交衰减、龙头转弱，应警惕冲高回落。若低开但人民币稳定、宽基获得承接且市场宽度改善，可观察低开修复。重点跟踪开盘后30至60分钟成交、行业相对强弱和汇率，不使用开盘后信息作为本次预测依据。",
+  "a_share_sectors": [
+    {
+      "sector": "半导体",
+      "bias": "mixed",
+      "reason": "海外AI资产修复支持芯片估值，但长端利率上升与出口限制风险仍在。观察龙头成交和相对宽基强度，若仅少数个股上涨而行业宽度不足，谨防反弹兑现。"
+    },
+    {
+      "sector": "AI服务器",
+      "bias": "mixed",
+      "reason": "海外算力交易改善有利于服务器情绪，融资成本与资本开支回报仍限制估值。关注整机、零部件同步放量及真实订单，避免把股价修复直接当成盈利增长。"
+    },
+    {
+      "sector": "存储芯片",
+      "bias": "watch",
+      "reason": "AI需求可能带动存储预期，但未核实新的存储价格或库存数据。观察现货价格、订单及板块相对强度，若缺少基本面验证，不宜直接上调盈利预期。"
+    },
+    {
+      "sector": "券商",
+      "bias": "mixed",
+      "reason": "海外风险偏好改善与昨日国内宽基回落形成对照，券商能否修复取决于成交增量。若开盘后成交额与上涨家数同步扩大，才更支持交易活跃度改善。"
+    },
+    {
+      "sector": "宽基指数",
+      "bias": "mixed",
+      "reason": "昨日上证与沪深300均回落，海外科技上涨提供潜在修复动力，但国内订单放缓及外部利率上行构成约束。观察市场宽度和成交承接，防范高开兑现。"
+    },
+    {
+      "sector": "出口制造",
+      "bias": "mixed",
+      "reason": "美国及日本制造业需求有韧性，但中国民间调查出口订单增长放缓。人民币较参考日走强可能影响结汇收入，需结合实际订单、客户结构和汇率敞口判断。"
+    },
+    {
+      "sector": "新能源",
+      "bias": "watch",
+      "reason": "海外制造业韧性可能支持设备需求，但高利率提高融资成本，国内需求分化限制盈利改善。观察终端订单、产品价格及龙头成交，不预判行业全面反转。"
+    },
+    {
+      "sector": "有色金属",
+      "bias": "mixed",
+      "reason": "原始黄金期货报价下跌且美债收益率上升，贵金属估值面临约束；工业金属则取决于实际需求。观察分品种价格和库存，避免把黄金方向外推到整个行业。"
+    },
+    {
+      "sector": "稀土",
+      "bias": "watch",
+      "reason": "区域制造业需求改善可能支持部分材料需求，但没有核实新的稀土价格或出口许可变化。关注正式政策、订单与板块独立强度，不预判供给突然收缩。"
+    },
+    {
+      "sector": "光通信",
+      "bias": "mixed",
+      "reason": "海外AI交易修复可能改善高速互联估值，但融资成本和订单兑现仍是核心变量。若光模块龙头与算力链同步放量，修复可信度提高，反之防范冲高回落。"
+    }
+  ],
+  "risks": [
+    "原始快照在00:33采集，美股盘中报价不能冒充收盘，外汇也不是08:50同步行情。",
+    "美国就业数据与美联储决议尚未公布，利率预期可能反转。",
+    "连续近月原油报价需核实合约及结算时点。",
+    "国内制造业调查样本不同，不能将民间PMI扩张外推为全面复苏。",
+    "新闻核验限公开可见正文及摘要，独立curated文件尚未取得。"
+  ],
+  "uncertainty": "high",
+  "evidence_urls": [
+    "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-01/",
+    "https://www.reuters.com/business/strong-demand-keeps-us-manufacturing-pmi-near-four-year-high-november-2026-12-01/",
+    "https://www.aol.com/articles/china-factory-activity-expands-slowest-014858000.html",
+    "https://www.reuters.com/business/japan-manufacturing-growth-picks-up-november-pmi-shows-2026-12-01/",
+    "https://www.theguardian.com/australia-news/2026/dec/01/reserve-bank-chief-warns-against-random-spending-cuts-to-fight-uncomfortably-high-inflation",
+    "https://www.stl.news/stock-market-closing-report-december-1-2026/"
+  ]
+}
