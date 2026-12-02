@@ -1,0 +1,45 @@
+{
+  "report_date": "2026-12-02",
+  "recorded_at_utc": "2026-12-02T00:56:22.026Z",
+  "kind": "post_freeze_factual_correction",
+  "raw_snapshot_collected_at_utc": "2026-12-01T16:33:13.666870+00:00",
+  "frozen_at_utc": "2026-12-02T00:53:46.449862+00:00",
+  "analysis_sha256": "abab2b8878d7a6a65326c86be5dc25a8499bc9fc9fe8f3a7ad6170da6ea79077",
+  "note": "Independent closing-price evidence only. No overlay on frozen report or forecast; do not use as an as-of correction to the original snapshot. Original report already discloses live bars and approximate external closing returns. Morning publication quality remains DEGRADED.",
+  "source_urls": [
+    "https://apnews.com/article/wall-street-stocks-dow-nasdaq-75aba9fb5759b3e8046092cf4f69f3f3",
+    "https://www.reuters.com/business/wall-st-futures-gain-ai-stocks-extend-recovery-2026-12-01/"
+  ],
+  "quotes": [
+    {
+      "key": "NASDAQ",
+      "market_date": "2026-12-01",
+      "raw_value": 24732.859375,
+      "raw_value_kind": "daily_bar_live",
+      "verified_close": 24800.05,
+      "point_change": 320.84,
+      "change_pct": 1.3107,
+      "source_url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-75aba9fb5759b3e8046092cf4f69f3f3"
+    },
+    {
+      "key": "SP500",
+      "market_date": "2026-12-01",
+      "raw_value": 7398.22998047,
+      "raw_value_kind": "daily_bar_live",
+      "verified_close": 7404.2,
+      "point_change": 59.47,
+      "change_pct": 0.8097,
+      "source_url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-75aba9fb5759b3e8046092cf4f69f3f3"
+    },
+    {
+      "key": "DOW",
+      "market_date": "2026-12-01",
+      "raw_value": 50996.0703125,
+      "raw_value_kind": "daily_bar_live",
+      "verified_close": 50935.33,
+      "point_change": 111.6,
+      "change_pct": 0.2196,
+      "source_url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-75aba9fb5759b3e8046092cf4f69f3f3"
+    }
+  ]
+}

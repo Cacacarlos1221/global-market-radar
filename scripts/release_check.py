@@ -49,6 +49,8 @@ def verify(date, root=ROOT):
             errors.append(f"Missing core asset {key}")
         elif q.get("status") != "ok":
             warnings.append(f"{key} quote unavailable")
+        elif key in ("NASDAQ", "SP500", "DOW") and q.get("value_kind") == "daily_bar_live":
+            warnings.append(f"{key} US session close unavailable: intraday bar is not a final close")
     if not html_path.exists() or not index.exists():
         errors.append("HTML index or dated report missing")
     else:

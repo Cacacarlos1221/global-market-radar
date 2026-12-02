@@ -49,10 +49,6 @@ jobs:
             echo "SKIP: delayed scheduled run outside morning collection window."
             exit 0
           fi
-          # The forecast is immutable: freeze early if a timestamped pre-open analysis exists.
-          if [ -f "$ANALYSIS_PATH" ]; then
-            python -m scripts.close_review --freeze-only --date "$REPORT_DATE"
-          fi
           if [ ! -f "$REPORT_PATH" ]; then
             echo "No today's snapshot: collect fact layer without incomplete HTML"
             python -m scripts.pipeline --collect-only --date "$REPORT_DATE"
@@ -64,6 +60,12 @@ jobs:
           # Always archive complete corrected research facts, even without AI analysis.
           python -m scripts.curate_data
           if [ -f "$REPORT_PATH" ] && [ -f "$ANALYSIS_PATH" ]; then
+            # Preserve existing freezes; never freeze a new forecast on unclosed US index bars.
+            if python -c 'import json,sys; from pathlib import Path; from scripts.pipeline import with_supplements; q=with_supplements(json.loads(Path(sys.argv[1]).read_text()))["quotes"]; sys.exit(any(x.get("category")=="us_index" and x.get("value_kind")=="daily_bar_live" for x in q))' "$REPORT_PATH"; then
+              python -m scripts.close_review --freeze-only --date "$REPORT_DATE"
+            else
+              echo "DEGRADED: US close not recovered; no new forecast freeze."
+            fi
             python -m scripts.pipeline --render-only
             python -m scripts.release_check --date "$REPORT_DATE"
             python -m scripts.morning_audit --date "$REPORT_DATE" --require-published
