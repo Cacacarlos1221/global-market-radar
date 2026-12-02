@@ -222,7 +222,9 @@
       "label": "纳斯达克综合指数",
       "market_date": "2026-12-01",
       "observed_at_utc": "2026-12-01T14:30:00+00:00",
-      "quality_flags": [],
+      "quality_flags": [
+        "unclosed_us_session_asof"
+      ],
       "raw_market_date": "2026-12-01",
       "raw_snapshot_sha256": "527bdec9e189e967db40d7bfaab72488cf4627394b31ac342b6b2c7e0f32c1c6",
       "raw_source": "Yahoo Finance chart API (unofficial)",
@@ -238,7 +240,7 @@
       "symbol": "^IXIC",
       "unit": "points",
       "usable_for_price_analysis": true,
-      "usable_for_return_analysis": true,
+      "usable_for_return_analysis": false,
       "value": 24732.859375,
       "value_kind": "daily_bar_live"
     },
@@ -251,7 +253,9 @@
       "label": "标普500",
       "market_date": "2026-12-01",
       "observed_at_utc": "2026-12-01T14:30:00+00:00",
-      "quality_flags": [],
+      "quality_flags": [
+        "unclosed_us_session_asof"
+      ],
       "raw_market_date": "2026-12-01",
       "raw_snapshot_sha256": "527bdec9e189e967db40d7bfaab72488cf4627394b31ac342b6b2c7e0f32c1c6",
       "raw_source": "Yahoo Finance chart API (unofficial)",
@@ -267,7 +271,7 @@
       "symbol": "^GSPC",
       "unit": "points",
       "usable_for_price_analysis": true,
-      "usable_for_return_analysis": true,
+      "usable_for_return_analysis": false,
       "value": 7398.22998047,
       "value_kind": "daily_bar_live"
     },
@@ -280,7 +284,9 @@
       "label": "道琼斯工业平均指数",
       "market_date": "2026-12-01",
       "observed_at_utc": "2026-12-01T14:30:00+00:00",
-      "quality_flags": [],
+      "quality_flags": [
+        "unclosed_us_session_asof"
+      ],
       "raw_market_date": "2026-12-01",
       "raw_snapshot_sha256": "527bdec9e189e967db40d7bfaab72488cf4627394b31ac342b6b2c7e0f32c1c6",
       "raw_source": "Yahoo Finance chart API (unofficial)",
@@ -296,7 +302,7 @@
       "symbol": "^DJI",
       "unit": "points",
       "usable_for_price_analysis": true,
-      "usable_for_return_analysis": true,
+      "usable_for_return_analysis": false,
       "value": 50996.0703125,
       "value_kind": "daily_bar_live"
     },
