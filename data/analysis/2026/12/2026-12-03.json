@@ -1,0 +1,180 @@
+{
+  "report_date": "2026-12-03",
+  "generated_at_utc": "2026-12-03T00:30:53.174Z",
+  "market_summary": "行情快照采集于北京时间12月3日06:38:56，12项有效报价与Curated一致。美元人民币6.66050（-0.0525%），澳元人民币4.42330（+0.3842%），均为12月2日市场日期的非同步外汇观测。美股12月2日已收盘：纳指24689.01（-0.4477%）、标普7401.26（-0.0397%）、道指51257.32（+0.6322%），方向及约数涨幅与路透收盘报道一致，科技股相对承压。上证3667.76（+0.3980%）、沪深300 4076.09（-0.1514%）均为12月2日收盘。美元指数104.832（+0.107%），十年期美债收益率5.076%，较参考值上升2.2基点；黄金近月3686.10（+1.6098%）。布伦特连续近月93.01（-1.8778%）与路透报道的95.70及上涨方向不同，尚未核清合约和观察时点，不将两者混为同一结算价，也不擅自订正。澳元美元0.664452（+0.4658%），观察时点不同于两组人民币汇率。",
+  "news_digest": {
+    "overview": "今日主线是美国科技股重新承压、就业韧性维持紧缩定价，而国内稳增长表态为需求预期提供缓冲。航运风险与能源成本增加通胀不确定性，澳洲增长放缓和日本汇率干预警告又使外汇传导更加复杂。美股指数分化而非普跌，国内宽基亦不同步，盘前重点是资金能否从少数主题扩散至更广泛行业，以及政策预期能否转化为成交和订单。",
+    "items": [
+      {
+        "title": "美股科技股回落与芯片合规风险",
+        "summary": "12月2日美股科技板块结束此前连续修复，英伟达股价下跌约3%。美国国会议员继续就AI芯片流向中国等问题询问公司管理层，后续听证仍待观察。道指与纳指方向分化，说明本轮市场并非全面风险偏好改善。",
+        "market_impact": "对A股算力链而言，海外估值回落可能压制开盘情绪，而合规限制也可能强化国产替代预期。两条传导路径并不等价，需看国产芯片与海外供应链敞口较大的企业是否出现相对强弱分化，不能把调查视为已经出台的新禁令。",
+        "importance": "high",
+        "source_ids": [
+          "S1",
+          "S5"
+        ]
+      },
+      {
+        "title": "美国就业韧性与加息定价",
+        "summary": "12月2日ADP公布11月美国私人就业增加7.6万人，较修订后的10月6.7万人有所增加，但低于路透调查的8万人预期。市场仍预期下周美联储加息，正式非农就业报告尚待周五发布，十年期收益率处于约5.08%的高位。",
+        "market_impact": "就业韧性使紧缩预期难以迅速逆转，高贴现率对远期盈利占比较大的科技股形成约束，也可能通过美元和跨境资金影响新兴市场。若正式就业数据明显走弱，利率压力可能缓解，但增长担忧亦可能抵消估值利好。",
+        "importance": "high",
+        "source_ids": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "title": "国内稳增长与扩大内需信号",
+        "summary": "12月2日李强在厦门会见国际经济组织负责人时表示对实现全年发展目标有信心，并强调保持宏观政策力度、适时加强逆周期调节，扩大内需和激发民间投资。相关表态是在消费和投资偏弱的背景下作出，尚非新增量化刺激方案。",
+        "market_impact": "政策方向有助于稳定国内需求预期，消费、设备更新和民营企业融资相关板块可能获得关注。但实际盈利改善取决于资金规模、执行节奏和订单变化，若只有主题交易而没有成交扩散，宽基反弹仍可能缺乏持续性。",
+        "importance": "high",
+        "source_ids": [
+          "S3"
+        ]
+      },
+      {
+        "title": "霍尔木兹航运风险与油价分歧",
+        "summary": "12月2日公开报道继续关注霍尔木兹海峡航运安全及原油供应风险，路透所述布伦特报价上涨至约95.70美元，而仓库连续近月序列显示93.01美元及负涨幅。两者报价时点或合约口径可能不同，当前未完成同合约核对。",
+        "market_impact": "供应风险可能抬升油气生产企业的收入预期，同时增加航空、运输和化工下游成本，并通过通胀预期推高利率。若航运恢复或风险溢价消退，上游交易也可能逆转；在合约口径未核清前，不用仓库负涨幅判断供应风险已经解除。",
+        "importance": "high",
+        "source_ids": [
+          "S1",
+          "S5"
+        ]
+      },
+      {
+        "title": "澳洲增长放缓与汇率政策分化",
+        "summary": "12月2日澳洲公布三季度经济增长弱于预期，澳洲股市仍在能源和金融板块带动下上涨。央行面对增长降温和通胀压力并存的局面，市场对继续加息的必要性出现分歧；同期日元走弱也引发日本官方干预警告。",
+        "market_impact": "澳洲需求放缓可能限制澳元利差支撑，但能源价格和美元走势仍会改变短期方向。对国内资源进口企业，需同时观察商品价格及澳元人民币汇率；若日本实施汇率干预，亚洲货币与风险资产也可能出现短时波动。",
+        "importance": "high",
+        "source_ids": [
+          "S4",
+          "S6",
+          "S2"
+        ]
+      }
+    ]
+  },
+  "news_sources": [
+    {
+      "id": "S1",
+      "title": "Tech stocks lag as traders weigh AI trade, Fed path",
+      "publisher": "Reuters",
+      "published_at_utc": "2026-12-02T02:53:00Z",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-02/",
+      "verification": "已核对正文；页面显示初始发布时间，正文包含当日收盘更新，更新时间未精确显示"
+    },
+    {
+      "id": "S2",
+      "title": "Dollar gains on Fed expectations, yen eyed for intervention",
+      "publisher": "Reuters",
+      "published_at_utc": "2026-12-02T02:34:00Z",
+      "url": "https://www.reuters.com/business/dollar-holds-near-21-month-high-yen-faces-rising-intervention-risk-2026-12-02/",
+      "verification": "已核对正文；页面初始发布时间早于正文所述数据，更新时刻未精确显示"
+    },
+    {
+      "id": "S3",
+      "title": "China confident in achieving 2026 economic targets, premier says",
+      "publisher": "Reuters / Investing.com",
+      "published_at_utc": "2026-12-02T11:35:13Z",
+      "url": "https://www.investing.com/news/economy-news/china-confident-in-achieving-2026-economic-targets-premier-says-5061113",
+      "verification": "核对转载正文；UTC时间采用同报道RSS记录"
+    },
+    {
+      "id": "S4",
+      "title": "ASX shrugs off weak GDP figures as oil bubbles up",
+      "publisher": "ABC News",
+      "published_at_utc": "2026-12-01T20:15:00Z",
+      "url": "https://www.abc.net.au/news/2026-12-02/asx-markets-business-live-news/107449496",
+      "verification": "核对正文及12月2日澳洲东部夏令时更新；初始发布时间换算UTC"
+    },
+    {
+      "id": "S5",
+      "title": "Newsquawk Daily US Opening News - 2nd December 2026",
+      "publisher": "Newsquawk",
+      "published_at_utc": "2026-12-02T10:55:00Z",
+      "url": "https://www.newsquawk.com/headlines/newsquawk-daily-us-opening-news---2nd-december-2026",
+      "verification": "核对正文及明确UTC时间"
+    },
+    {
+      "id": "S6",
+      "title": "Australian shares hit over-two-week high as weak GDP boosts rate-hold bets; Santos jumps",
+      "publisher": "Reuters / Business Recorder",
+      "published_at_utc": "2026-12-02T06:21:00Z",
+      "url": "https://www.brecorder.com/news/amp/40451717",
+      "verification": "检索可见转载正文；页面巴基斯坦当地更新时间换算UTC，直接打开失败"
+    }
+  ],
+  "a_share_bias": "mixed",
+  "a_share_outlook": "整体偏震荡分化，不宜将海外道指上涨直接理解为全面利多。国内扩大内需和逆周期调节表态有助于稳定预期，但尚无新增量化政策；海外科技回落、长端利率高位与航运风险限制成长估值。若高开后沪深300与上证同步走强、成交额较昨日同期增加且上涨家数扩散，可观察政策驱动修复；若高开后科技龙头走弱、成交萎缩，警惕冲高回落。若低开但国产替代板块独立走强、人民币稳定且宽基获得承接，可观察低开修复。重点跟踪开盘30至60分钟成交、市场宽度、科技相对强度和汇率，以上均为盘前条件判断。",
+  "a_share_sectors": [
+    {
+      "sector": "半导体",
+      "bias": "mixed",
+      "reason": "美国芯片合规审查可能压制海外供应链估值，同时强化国产替代关注度。观察设备、设计与制造板块相对强弱，若只有概念股上涨而订单预期未改善，不宜外推行业盈利。"
+    },
+    {
+      "sector": "AI服务器",
+      "bias": "watch",
+      "reason": "纳指回落和长端利率高位约束算力估值，海外资本开支的真实订单仍是关键。观察整机及配套企业是否同步放量，若龙头持续弱于宽基，应警惕前期反弹回吐。"
+    },
+    {
+      "sector": "存储芯片",
+      "bias": "watch",
+      "reason": "海外科技风险偏好下降可能影响存储估值，但没有核实新的现货价格或库存数据。关注价格、客户订单和国产供应链验证，避免仅凭芯片审查推断存储需求变化。"
+    },
+    {
+      "sector": "券商",
+      "bias": "mixed",
+      "reason": "国内逆周期调节表态有助于稳定风险偏好，但昨日沪深300仍下跌。券商修复需要成交额和市场宽度同步扩大，若指数上涨仅靠少数权重股，交易活跃度改善仍待验证。"
+    },
+    {
+      "sector": "宽基指数",
+      "bias": "mixed",
+      "reason": "上证上涨而沪深300回落，显示国内市场结构分化。政策预期与海外科技压力相互抵消，观察两指数能否同步走强及成交承接，防范高开后资金兑现。"
+    },
+    {
+      "sector": "出口制造",
+      "bias": "mixed",
+      "reason": "美元指数走强与人民币对美元小幅升值并存，不能直接推断所有出口企业受益。美国就业韧性支持部分需求预期，但高利率与贸易合规风险仍需结合订单和汇率敞口判断。"
+    },
+    {
+      "sector": "新能源",
+      "bias": "watch",
+      "reason": "扩大内需及新兴产业投资方向可能支持设备需求，但未公布新增补贴额度。海外高利率增加项目融资压力，观察终端销量、设备订单与龙头相对强度后再判断修复持续性。"
+    },
+    {
+      "sector": "有色金属",
+      "bias": "mixed",
+      "reason": "黄金期货上涨与美债收益率上升并存，说明避险及利率因素可能同时作用。澳洲增长放缓也提示工业需求风险，需区分贵金属与工业金属价格、库存及订单。"
+    },
+    {
+      "sector": "稀土",
+      "bias": "watch",
+      "reason": "芯片合规和贸易不确定性可能提高战略材料关注度，但没有核实新增稀土出口政策或供给变化。观察正式公告及实际成交价格，若仅情绪推动则警惕快速回撤。"
+    },
+    {
+      "sector": "光通信",
+      "bias": "mixed",
+      "reason": "海外科技股回落可能压制高速互联估值，国内新兴产业投资表态提供潜在对冲。关注光模块龙头与服务器链是否同步承接，以及订单兑现能否抵消利率压力。"
+    }
+  ],
+  "risks": [
+    "布伦特连续近月序列与外部报价方向不一致，合约及观察时点待核，不据此做单向油价预测。",
+    "美国正式非农及美联储决议尚未公布，紧缩定价可能变化。",
+    "芯片听证不等于新增出口禁令，需核实正式政策。",
+    "国内政策表态尚无新增量化措施，关注落地而非只交易预期。",
+    "外汇为06:38前非同步观测；部分新闻页面仅显示初始发布时间或转载更新时间。"
+  ],
+  "uncertainty": "high",
+  "evidence_urls": [
+    "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-02/",
+    "https://www.reuters.com/business/dollar-holds-near-21-month-high-yen-faces-rising-intervention-risk-2026-12-02/",
+    "https://www.investing.com/news/economy-news/china-confident-in-achieving-2026-economic-targets-premier-says-5061113",
+    "https://www.abc.net.au/news/2026-12-02/asx-markets-business-live-news/107449496",
+    "https://www.newsquawk.com/headlines/newsquawk-daily-us-opening-news---2nd-december-2026",
+    "https://www.brecorder.com/news/amp/40451717"
+  ]
+}
