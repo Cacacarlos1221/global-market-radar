@@ -1,0 +1,5 @@
+{
+  "report_date": "2026-12-03",
+  "reason": "GMR independent rescue: same-day close absent after configured retry window; workflow listing unavailable; idempotent collection subject to market-date gates",
+  "requested_by": "GMR"
+}
