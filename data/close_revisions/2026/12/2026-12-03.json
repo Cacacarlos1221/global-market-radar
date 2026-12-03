@@ -1,0 +1,710 @@
+{
+  "benchmark": {
+    "name": "沪深300",
+    "quote": {
+      "change_pct": -0.3965,
+      "close": 4059.93,
+      "market_date": "2026-12-03",
+      "reference_close": 4076.09,
+      "secid": "1.000300",
+      "source": "东方财富公开行情 API（非官方、可能延迟或限流）",
+      "status": "ok",
+      "value_kind": "daily_close"
+    }
+  },
+  "captured_at_utc": "2026-12-03T08:26:06.693782+00:00",
+  "enriched_at_utc": "2026-12-03T09:28:46.315272+00:00",
+  "forecast_frozen_at_utc": "2026-12-03T00:31:03.402827+00:00",
+  "forecast_generated_at_utc": "2026-12-03T00:30:53.174Z",
+  "forecast_sha256": "f5ec52839115a81ce9ad06626f1b8f663c7fb22360a4db4e538539bc9bd142fc",
+  "forecast_status": "frozen",
+  "hot_sectors": [],
+  "market_date": "2026-12-03",
+  "methodology": "没有冻结也应生成盘后收盘观察报告；只对已冻结的方向性组合研判计分，未冻结晨报只能定性对照。子板块需同日原名指数；代理、watch/mixed/neutral 不计分。",
+  "morning_analysis_sha256": null,
+  "news_clues": [
+    {
+      "event_id": "a46f97da40a92f5c",
+      "headline": "“科特估”概念：最正宗的18家公司（附名单） - Sohu",
+      "published_at_utc": "2026-12-03T05:28:56+00:00",
+      "source": "Sohu",
+      "topic": "a_share",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVXZOdFFyVnlWNm5BYXA1VTllNTB6aFZMd3hBdnUzd1BOM0VQektjd0RkMzdOZjVNUzU2NV9uT1d1ZmNMNF9WZmxEdGdSNGFHaVlvTjdtRk5NY0Q0M1ZtTEc4Y3F3NG1fRnFySllDYThYNjFGY1MxYUk2NXp6ZzdhYW1kdGRyS1c1ckprWA?oc=5",
+      "verification": "rss_headline_unverified"
+    },
+    {
+      "event_id": "6a8fe5ac7fde473d",
+      "headline": "安联投资亚太区股票首席投资总监薛永辉表示，增配亚洲是大趋势，但不会一蹴而就 - 中国基金报",
+      "published_at_utc": "2026-12-03T04:19:00+00:00",
+      "source": "中国基金报",
+      "topic": "a_share",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBweVhsb0VjTk00aDdCUzBBSk85bzdzQ05mRk1iSzJ0QVVacGg4b3JLeWZtclZFMkw2alBxV0lnZ3I0RFpIelVQa29BVWtHeG9TOWR5SDZUS0xveThFOTFiN3ZJUi1VeUpTRU4wbWw1d3hlMGs3SmNqZ3Vn?oc=5",
+      "verification": "rss_headline_unverified"
+    },
+    {
+      "event_id": "b4b3e1b507cabbfd",
+      "headline": "需求+涨价共振！君正NOR Flash高景气，半导体产业链持续验证丨大咖星选 - 手机新浪网",
+      "published_at_utc": "2026-12-03T03:01:00+00:00",
+      "source": "手机新浪网",
+      "topic": "a_share",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMUtmTndNYTh3YkpDZE9XMXZ1LXg1WklUZTVXakw4ajBFVkJ5aWRHbHhwT3dvWHFmT09tUGluWF9BYXpMdldWdkM2eEZ1VXdoS0xhelJUWEhKNjJtVXA2c2lhZXZNYWJScXNnclJEeFNFbFNwTGJlclVBM2NVc1NuOGpn?oc=5",
+      "verification": "rss_headline_unverified"
+    }
+  ],
+  "observed_close_instruments": 2,
+  "original_close_sha256": "67d83a958813ef677e1f320c298125d93be35e054a0ad8e380bb2c972b9522e6",
+  "predicted_groups": [
+    {
+      "aggregated_change_pct": -0.3996,
+      "bias": "mixed",
+      "components": [
+        {
+          "board_code": "BK1036",
+          "board_name": "半导体",
+          "board_type": "industry",
+          "is_proxy": false,
+          "key": "semiconductor",
+          "name": "半导体",
+          "quote": {
+            "change_pct": -0.3996,
+            "close": 2248.11,
+            "identity_mapping_asof": "2026-12-02",
+            "market_date": "2026-12-03",
+            "recovered_at_utc": "2026-12-03T09:28:39.557356+00:00",
+            "reference_close": 2257.13,
+            "secid": "90.BK1036",
+            "source": "东方财富公开行情 API（非官方、可能延迟或限流）",
+            "status": "ok",
+            "value_kind": "daily_close"
+          },
+          "stocks": [
+            {
+              "change_pct": null,
+              "code": "688981",
+              "market": "1",
+              "market_date": null,
+              "name": "中芯国际",
+              "secid": "1.688981",
+              "source": "东方财富公开行情 API（非官方、可能延迟或限流）",
+              "status": "unavailable"
+            },
+            {
+              "change_pct": null,
+              "code": "002371",
+              "market": "0",
+              "market_date": null,
+              "name": "北方华创",
+              "secid": "0.002371",
+              "source": "东方财富公开行情 API（非官方、可能延迟或限流）",
+              "status": "unavailable"
+            },
+            {
+              "change_pct": null,
+              "code": "603986",
+              "market": "1",
+              "market_date": null,
+              "name": "兆易创新",
+              "secid": "1.603986",
+              "source": "东方财富公开行情 API（非官方、可能延迟或限流）",
+              "status": "unavailable"
+            }
+          ]
+        }
+      ],
+      "direction_hit": null,
+      "evaluation": "not_scorable",
+      "excess_vs_csi300_pct": -0.0031,
+      "reason": "美国芯片合规审查可能压制海外供应链估值，同时强化国产替代关注度。观察设备、设计与制造板块相对强弱，若只有概念股上涨而订单预期未改善，不宜外推行业盈利。",
+      "sector": "半导体"
+    },
+    {
+      "aggregated_change_pct": null,
+      "bias": "watch",
+      "components": [
+        {
+          "board_code": "BK1138",
+          "board_name": "液冷服务器",
+          "board_type": "concept",
+          "is_proxy": true,
+          "key": "server",
+          "name": "AI服务器",
+          "quote": {
+            "change_pct": 0.1463,
+            "close": 1717.65,
+            "identity_mapping_asof": "2026-12-02",
+            "market_date": "2026-12-03",
+            "recovered_at_utc": "2026-12-03T09:28:40.330408+00:00",
+            "reference_close": 1715.14,
+            "secid": "90.BK1138",
+            "source": "东方财富公开行情 API（非官方、可能延迟或限流）",
+            "status": "ok",
+            "value_kind": "daily_close"
+          },
+          "stocks": [
+            {
+              "change_pct": null,
+              "code": "000977",
+              "market": "0",
+              "market_date": null,
+              "name": "浪潮信息",
+              "secid": "0.000977",
+              "source": "东方财富公开行情 API（非官方、可能延迟或限流）",
+              "status": "unavailable"
+            },
+            {
+              "change_pct": null,
+              "code": "603019",
+              "market": "1",
+              "market_date": null,
+              "name": "中科曙光",
+              "secid": "1.603019",
+              "source": "东方财富公开行情 API（非官方、可能延迟或限流）",
+              "status": "unavailable"
+            },
+            {
+              "change_pct": null,
+              "code": "002837",
+              "market": "0",
+              "market_date": null,
+              "name": "英维克",
+              "secid": "0.002837",
+              "source": "东方财富公开行情 API（非官方、可能延迟或限流）",
+              "status": "unavailable"
+            }
+          ]
+        }
+      ],
+      "direction_hit": null,
+      "evaluation": "not_scorable",
+      "excess_vs_csi300_pct": null,
+      "reason": "纳指回落和长端利率高位约束算力估值，海外资本开支的真实订单仍是关键。观察整机及配套企业是否同步放量，若龙头持续弱于宽基，应警惕前期反弹回吐。",
+      "sector": "AI服务器"
+    },
+    {
+      "aggregated_change_pct": 0.1524,
+      "bias": "watch",
+      "components": [
+        {
+          "board_code": "BK1137",
+          "board_name": "存储芯片",
+          "board_type": "concept",
+          "is_proxy": false,
+          "key": "memory",
+          "name": "存储芯片",
+          "quote": {
+            "change_pct": 0.1524,
+            "close": 2372.74,
+            "identity_mapping_asof": "2026-12-02",
+            "market_date": "2026-12-03",
+            "recovered_at_utc": "2026-12-03T09:28:41.445746+00:00",
+            "reference_close": 2369.13,
+            "secid": "90.BK1137",
+            "source": "东方财富公开行情 API（非官方、可能延迟或限流）",
+            "status": "ok",
+            "value_kind": "daily_close"
+          },
+          "stocks": [
+            {
+              "change_pct": null,
+              "code": "603986",
+              "market": "1",
+              "market_date": null,
+              "name": "兆易创新",
+              "secid": "1.603986",
+              "source": "东方财富公开行情 API（非官方、可能延迟或限流）",
+              "status": "unavailable"
+            },
+            {
+              "change_pct": null,
+              "code": "300223",
+              "market": "0",
+              "market_date": null,
+              "name": "北京君正",
+              "secid": "0.300223",
+              "source": "东方财富公开行情 API（非官方、可能延迟或限流）",
+              "status": "unavailable"
+            },
+            {
+              "change_pct": null,
+              "code": "688008",
+              "market": "1",
+              "market_date": null,
+              "name": "澜起科技",
+              "secid": "1.688008",
+              "source": "东方财富公开行情 API（非官方、可能延迟或限流）",
+              "status": "unavailable"
+            }
+          ]
+        }
+      ],
+      "direction_hit": null,
+      "evaluation": "not_scorable",
+      "excess_vs_csi300_pct": 0.5489,
+      "reason": "海外科技风险偏好下降可能影响存储估值，但没有核实新的现货价格或库存数据。关注价格、客户订单和国产供应链验证，避免仅凭芯片审查推断存储需求变化。",
+      "sector": "存储芯片"
+    },
+    {
+      "aggregated_change_pct": null,
+      "bias": "mixed",
+      "components": [
+        {
+          "board_code": null,
+          "board_name": null,
+          "board_type": "industry",
+          "is_proxy": false,
+          "key": "brokerage",
+          "name": "券商",
+          "quote": {
+            "change_pct": null,
+            "status": "unavailable"
+          },
+          "stocks": [
+            {
+              "change_pct": null,
+              "code": "600030",
+              "market": "1",
+              "market_date": null,
+              "name": "中信证券",
+              "secid": "1.600030",
+              "source": "东方财富公开行情 API（非官方、可能延迟或限流）",
+              "status": "unavailable"
+            },
+            {
+              "change_pct": null,
+              "code": "300059",
+              "market": "0",
+              "market_date": null,
+              "name": "东方财富",
+              "secid": "0.300059",
+              "source": "东方财富公开行情 API（非官方、可能延迟或限流）",
+              "status": "unavailable"
+            },
+            {
+              "change_pct": null,
+              "code": "601688",
+              "market": "1",
+              "market_date": null,
+              "name": "华泰证券",
+              "secid": "1.601688",
+              "source": "东方财富公开行情 API（非官方、可能延迟或限流）",
+              "status": "unavailable"
+            }
+          ]
+        }
+      ],
+      "direction_hit": null,
+      "evaluation": "not_scorable",
+      "excess_vs_csi300_pct": null,
+      "reason": "国内逆周期调节表态有助于稳定风险偏好，但昨日沪深300仍下跌。券商修复需要成交额和市场宽度同步扩大，若指数上涨仅靠少数权重股，交易活跃度改善仍待验证。",
+      "sector": "券商"
+    },
+    {
+      "aggregated_change_pct": null,
+      "bias": "mixed",
+      "components": [
+        {
+          "board_code": null,
+          "board_name": null,
+          "board_type": "benchmark",
+          "is_proxy": false,
+          "key": "broad",
+          "name": "宽基指数",
+          "quote": {
+            "change_pct": null,
+            "status": "unavailable"
+          },
+          "stocks": []
+        }
+      ],
+      "direction_hit": null,
+      "evaluation": "not_scorable",
+      "excess_vs_csi300_pct": null,
+      "reason": "上证上涨而沪深300回落，显示国内市场结构分化。政策预期与海外科技压力相互抵消，观察两指数能否同步走强及成交承接，防范高开后资金兑现。",
+      "sector": "宽基指数"
+    },
+    {
+      "aggregated_change_pct": null,
+      "bias": "mixed",
+      "components": [
+        {
+          "board_code": null,
+          "board_name": null,
+          "board_type": "none",
+          "is_proxy": false,
+          "key": "export",
+          "name": "出口制造",
+          "quote": {
+            "change_pct": null,
+            "status": "unavailable"
+          },
+          "stocks": []
+        }
+      ],
+      "direction_hit": null,
+      "evaluation": "not_scorable",
+      "excess_vs_csi300_pct": null,
+      "reason": "美元指数走强与人民币对美元小幅升值并存，不能直接推断所有出口企业受益。美国就业韧性支持部分需求预期，但高利率与贸易合规风险仍需结合订单和汇率敞口判断。",
+      "sector": "出口制造"
+    },
+    {
+      "aggregated_change_pct": 0.554,
+      "bias": "watch",
+      "components": [
+        {
+          "board_code": "BK0493",
+          "board_name": "新能源",
+          "board_type": "concept",
+          "is_proxy": false,
+          "key": "new_energy",
+          "name": "新能源",
+          "quote": {
+            "change_pct": 0.554,
+            "close": 15116.5,
+            "identity_mapping_asof": "2026-12-02",
+            "market_date": "2026-12-03",
+            "recovered_at_utc": "2026-12-03T09:28:42.537877+00:00",
+            "reference_close": 15033.22,
+            "secid": "90.BK0493",
+            "source": "东方财富公开行情 API（非官方、可能延迟或限流）",
+            "status": "ok",
+            "value_kind": "daily_close"
+          },
+          "stocks": [
+            {
+              "change_pct": -0.5404,
+              "close": 211.65,
+              "code": "300750",
+              "market": "0",
+              "market_date": "2026-12-03",
+              "name": "宁德时代",
+              "reference_close": 212.8,
+              "secid": "0.300750",
+              "source": "东方财富公开行情 API（非官方、可能延迟或限流）",
+              "status": "ok",
+              "value_kind": "daily_close"
+            },
+            {
+              "change_pct": null,
+              "code": "002594",
+              "market": "0",
+              "market_date": null,
+              "name": "比亚迪",
+              "secid": "0.002594",
+              "source": "东方财富公开行情 API（非官方、可能延迟或限流）",
+              "status": "unavailable"
+            },
+            {
+              "change_pct": null,
+              "code": "601012",
+              "market": "1",
+              "market_date": null,
+              "name": "隆基绿能",
+              "secid": "1.601012",
+              "source": "东方财富公开行情 API（非官方、可能延迟或限流）",
+              "status": "unavailable"
+            }
+          ]
+        }
+      ],
+      "direction_hit": null,
+      "evaluation": "not_scorable",
+      "excess_vs_csi300_pct": 0.9505,
+      "reason": "扩大内需及新兴产业投资方向可能支持设备需求，但未公布新增补贴额度。海外高利率增加项目融资压力，观察终端销量、设备订单与龙头相对强度后再判断修复持续性。",
+      "sector": "新能源"
+    },
+    {
+      "aggregated_change_pct": null,
+      "bias": "mixed",
+      "components": [
+        {
+          "board_code": "BK0478",
+          "board_name": "有色金属",
+          "board_type": "industry",
+          "is_proxy": false,
+          "key": "metals",
+          "name": "有色金属",
+          "quote": {
+            "change_pct": null,
+            "market_date": null,
+            "secid": "90.BK0478",
+            "source": "东方财富公开行情 API（非官方、可能延迟或限流）",
+            "status": "unavailable"
+          },
+          "stocks": [
+            {
+              "change_pct": null,
+              "code": "601899",
+              "market": "1",
+              "market_date": null,
+              "name": "紫金矿业",
+              "secid": "1.601899",
+              "source": "东方财富公开行情 API（非官方、可能延迟或限流）",
+              "status": "unavailable"
+            },
+            {
+              "change_pct": null,
+              "code": "603993",
+              "market": "1",
+              "market_date": null,
+              "name": "洛阳钼业",
+              "secid": "1.603993",
+              "source": "东方财富公开行情 API（非官方、可能延迟或限流）",
+              "status": "unavailable"
+            },
+            {
+              "change_pct": null,
+              "code": "601600",
+              "market": "1",
+              "market_date": null,
+              "name": "中国铝业",
+              "secid": "1.601600",
+              "source": "东方财富公开行情 API（非官方、可能延迟或限流）",
+              "status": "unavailable"
+            }
+          ]
+        }
+      ],
+      "direction_hit": null,
+      "evaluation": "not_scorable",
+      "excess_vs_csi300_pct": null,
+      "reason": "黄金期货上涨与美债收益率上升并存，说明避险及利率因素可能同时作用。澳洲增长放缓也提示工业需求风险，需区分贵金属与工业金属价格、库存及订单。",
+      "sector": "有色金属"
+    },
+    {
+      "aggregated_change_pct": null,
+      "bias": "watch",
+      "components": [
+        {
+          "board_code": "BK0578",
+          "board_name": "稀土永磁",
+          "board_type": "concept",
+          "is_proxy": true,
+          "key": "rare_earth",
+          "name": "稀土",
+          "quote": {
+            "change_pct": -1.3508,
+            "close": 2938.02,
+            "identity_mapping_asof": "2026-12-02",
+            "market_date": "2026-12-03",
+            "recovered_at_utc": "2026-12-03T09:28:46.315153+00:00",
+            "reference_close": 2978.25,
+            "secid": "90.BK0578",
+            "source": "东方财富公开行情 API（非官方、可能延迟或限流）",
+            "status": "ok",
+            "value_kind": "daily_close"
+          },
+          "stocks": [
+            {
+              "change_pct": null,
+              "code": "600111",
+              "market": "1",
+              "market_date": null,
+              "name": "北方稀土",
+              "secid": "1.600111",
+              "source": "东方财富公开行情 API（非官方、可能延迟或限流）",
+              "status": "unavailable"
+            },
+            {
+              "change_pct": null,
+              "code": "000831",
+              "market": "0",
+              "market_date": null,
+              "name": "中国稀土",
+              "secid": "0.000831",
+              "source": "东方财富公开行情 API（非官方、可能延迟或限流）",
+              "status": "unavailable"
+            },
+            {
+              "change_pct": null,
+              "code": "600392",
+              "market": "1",
+              "market_date": null,
+              "name": "盛和资源",
+              "secid": "1.600392",
+              "source": "东方财富公开行情 API（非官方、可能延迟或限流）",
+              "status": "unavailable"
+            }
+          ]
+        }
+      ],
+      "direction_hit": null,
+      "evaluation": "not_scorable",
+      "excess_vs_csi300_pct": null,
+      "reason": "芯片合规和贸易不确定性可能提高战略材料关注度，但没有核实新增稀土出口政策或供给变化。观察正式公告及实际成交价格，若仅情绪推动则警惕快速回撤。",
+      "sector": "稀土"
+    },
+    {
+      "aggregated_change_pct": null,
+      "bias": "mixed",
+      "components": [],
+      "direction_hit": null,
+      "evaluation": "not_scorable",
+      "excess_vs_csi300_pct": null,
+      "reason": "海外科技股回落可能压制高速互联估值，国内新兴产业投资表态提供潜在对冲。关注光模块龙头与服务器链是否同步承接，以及订单兑现能否抵消利率压力。",
+      "sector": "光通信"
+    }
+  ],
+  "recovered_board_names": [
+    "半导体",
+    "存储芯片",
+    "新能源",
+    "液冷服务器",
+    "稀土永磁"
+  ],
+  "report_date": "2026-12-03",
+  "revision_kind": "historically_confirmed_board_identity_with_same_day_kline",
+  "schema_version": "1.1",
+  "source": "东方财富公开行情 API（非官方、可能延迟或限流）",
+  "warnings": [
+    "industry board list page 3: Eastmoney API unavailable: Remote end closed connection without response",
+    "concept board list page 2: Eastmoney API unavailable: Remote end closed connection without response",
+    "半导体: Eastmoney API unavailable: Remote end closed connection without response",
+    "中芯国际: Eastmoney API unavailable: Remote end closed connection without response",
+    "北方华创: Eastmoney API unavailable: Remote end closed connection without response",
+    "兆易创新: Eastmoney API unavailable: Remote end closed connection without response",
+    "液冷服务器: Eastmoney API unavailable: Remote end closed connection without response",
+    "浪潮信息: Eastmoney API unavailable: Remote end closed connection without response",
+    "中科曙光: Eastmoney API unavailable: Remote end closed connection without response",
+    "英维克: Eastmoney API unavailable: Remote end closed connection without response",
+    "存储芯片: Eastmoney API unavailable: Remote end closed connection without response",
+    "北京君正: Eastmoney API unavailable: Remote end closed connection without response",
+    "澜起科技: Eastmoney API unavailable: Remote end closed connection without response",
+    "中信证券: Eastmoney API unavailable: Remote end closed connection without response",
+    "东方财富: Eastmoney API unavailable: Remote end closed connection without response",
+    "华泰证券: Eastmoney API unavailable: Remote end closed connection without response",
+    "新能源: Eastmoney API unavailable: Remote end closed connection without response",
+    "比亚迪: Eastmoney API unavailable: Remote end closed connection without response",
+    "隆基绿能: Eastmoney API unavailable: Remote end closed connection without response",
+    "有色金属: Eastmoney API unavailable: Remote end closed connection without response",
+    "紫金矿业: Eastmoney API unavailable: Remote end closed connection without response",
+    "洛阳钼业: Eastmoney API unavailable: Remote end closed connection without response",
+    "中国铝业: Eastmoney API unavailable: Remote end closed connection without response",
+    "稀土永磁: Eastmoney API unavailable: Remote end closed connection without response",
+    "北方稀土: Eastmoney API unavailable: Remote end closed connection without response",
+    "中国稀土: Eastmoney API unavailable: Remote end closed connection without response",
+    "盛和资源: Eastmoney API unavailable: Remote end closed connection without response",
+    "unmapped morning sector; cannot score: 光通信",
+    "民爆制品: Eastmoney API unavailable: Remote end closed connection without response",
+    "氟化工: Eastmoney API unavailable: Remote end closed connection without response",
+    "民爆概念: Eastmoney API unavailable: Remote end closed connection without response",
+    "电子身份证: Eastmoney API unavailable: Remote end closed connection without response",
+    "氦气概念: Eastmoney API unavailable: Remote end closed connection without response",
+    "其他化学原料: Eastmoney API unavailable: Remote end closed connection without response",
+    "横向通用软件: Eastmoney API unavailable: Remote end closed connection without response",
+    "工业气体: Eastmoney API unavailable: Remote end closed connection without response",
+    "学历教育: Eastmoney API unavailable: Remote end closed connection without response",
+    "量子科技: Eastmoney API unavailable: Remote end closed connection without response",
+    "白银: Eastmoney API unavailable: Remote end closed connection without response",
+    "PVDF概念: Eastmoney API unavailable: Remote end closed connection without response",
+    "熔盐储能: Eastmoney API unavailable: Remote end closed connection without response",
+    "VPN: Eastmoney API unavailable: Remote end closed connection without response",
+    "数字货币: Eastmoney API unavailable: Remote end closed connection without response",
+    "数据安全: Eastmoney API unavailable: Remote end closed connection without response",
+    "钛白粉: Eastmoney API unavailable: Remote end closed connection without response",
+    "氟化工概念: Eastmoney API unavailable: Remote end closed connection without response",
+    "MLOps概念: Eastmoney API unavailable: Remote end closed connection without response",
+    "无机盐: Eastmoney API unavailable: Remote end closed connection without response",
+    "化学原料: Eastmoney API unavailable: Remote end closed connection without response",
+    "昨日打二板以上表现: Eastmoney API unavailable: Remote end closed connection without response",
+    "网络安全: Eastmoney API unavailable: Remote end closed connection without response",
+    "跨境支付: Eastmoney API unavailable: Remote end closed connection without response",
+    "微盘精选: Eastmoney API unavailable: Remote end closed connection without response",
+    "煤化工: Eastmoney API unavailable: Remote end closed connection without response",
+    "金融信息服务: Eastmoney API unavailable: Remote end closed connection without response",
+    "聚氨酯: Eastmoney API unavailable: Remote end closed connection without response",
+    "其他化学制品: Eastmoney API unavailable: Remote end closed connection without response",
+    "化学制品: Eastmoney API unavailable: Remote end closed connection without response",
+    "移动支付: Eastmoney API unavailable: Remote end closed connection without response",
+    "果蔬加工: Eastmoney API unavailable: Remote end closed connection without response",
+    "供销社概念: Eastmoney API unavailable: Remote end closed connection without response",
+    "国资云概念: Eastmoney API unavailable: Remote end closed connection without response",
+    "磷肥及磷化工: Eastmoney API unavailable: Remote end closed connection without response",
+    "软件开发: Eastmoney API unavailable: Remote end closed connection without response",
+    "鞋帽及其他: Eastmoney API unavailable: Remote end closed connection without response",
+    "贵金属: Eastmoney API unavailable: Remote end closed connection without response",
+    "环氧丙烷: Eastmoney API unavailable: Remote end closed connection without response",
+    "华为鲲鹏: Eastmoney API unavailable: Remote end closed connection without response",
+    "氮肥: Eastmoney API unavailable: Remote end closed connection without response",
+    "有机硅概念: Eastmoney API unavailable: Remote end closed connection without response",
+    "钛白粉概念: Eastmoney API unavailable: Remote end closed connection without response",
+    "大宗用纸: Eastmoney API unavailable: Remote end closed connection without response",
+    "橡胶助剂: Eastmoney API unavailable: Remote end closed connection without response",
+    "化工原料: Eastmoney API unavailable: Remote end closed connection without response",
+    "锦纶: Eastmoney API unavailable: Remote end closed connection without response",
+    "涂料油墨: Eastmoney API unavailable: Remote end closed connection without response",
+    "会展服务: Eastmoney API unavailable: Remote end closed connection without response",
+    "微盘股: Eastmoney API unavailable: Remote end closed connection without response",
+    "财税数字化: Eastmoney API unavailable: Remote end closed connection without response",
+    "有机硅: Eastmoney API unavailable: Remote end closed connection without response",
+    "智慧政务: Eastmoney API unavailable: Remote end closed connection without response",
+    "个护小家电: Eastmoney API unavailable: Remote end closed connection without response",
+    "电子车牌: Eastmoney API unavailable: Remote end closed connection without response",
+    "黄金: Eastmoney API unavailable: Remote end closed connection without response",
+    "电子化学品Ⅲ: Eastmoney API unavailable: Remote end closed connection without response",
+    "电子化学品Ⅱ: Eastmoney API unavailable: Remote end closed connection without response",
+    "草甘膦: Eastmoney API unavailable: Remote end closed connection without response",
+    "ETC: Eastmoney API unavailable: Remote end closed connection without response",
+    "粘胶: Eastmoney API unavailable: Remote end closed connection without response",
+    "数据确权: Eastmoney API unavailable: Remote end closed connection without response",
+    "信创: Eastmoney API unavailable: Remote end closed connection without response",
+    "基础化工: Eastmoney API unavailable: Remote end closed connection without response",
+    "垂直应用软件: Eastmoney API unavailable: Remote end closed connection without response",
+    "国产软件: Eastmoney API unavailable: Remote end closed connection without response",
+    "金融控股: Eastmoney API unavailable: Remote end closed connection without response",
+    "农药: Eastmoney API unavailable: Remote end closed connection without response",
+    "纯碱: Eastmoney API unavailable: Remote end closed connection without response",
+    "鸿蒙概念: Eastmoney API unavailable: Remote end closed connection without response",
+    "农化制品: Eastmoney API unavailable: Remote end closed connection without response",
+    "磷化工: Eastmoney API unavailable: Remote end closed connection without response",
+    "计算机: Eastmoney API unavailable: Remote end closed connection without response",
+    "超导概念: Eastmoney API unavailable: Remote end closed connection without response",
+    "IPv6: Eastmoney API unavailable: Remote end closed connection without response",
+    "合成树脂: Eastmoney API unavailable: Remote end closed connection without response",
+    "光刻胶: Eastmoney API unavailable: Remote end closed connection without response",
+    "其他计算机设备: Eastmoney API unavailable: Remote end closed connection without response",
+    "计算机设备: Eastmoney API unavailable: Remote end closed connection without response",
+    "其他化学纤维: Eastmoney API unavailable: Remote end closed connection without response",
+    "安防设备: Eastmoney API unavailable: Remote end closed connection without response",
+    "区块链: Eastmoney API unavailable: Remote end closed connection without response",
+    "炭黑: Eastmoney API unavailable: Remote end closed connection without response",
+    "地面兵装Ⅲ: Eastmoney API unavailable: Remote end closed connection without response",
+    "地面兵装Ⅱ: Eastmoney API unavailable: Remote end closed connection without response",
+    "氯碱: Eastmoney API unavailable: Remote end closed connection without response",
+    "农业综合Ⅲ: Eastmoney API unavailable: Remote end closed connection without response",
+    "农业综合Ⅱ: Eastmoney API unavailable: Remote end closed connection without response",
+    "其他黑色家电: Eastmoney API unavailable: Remote end closed connection without response",
+    "印染: Eastmoney API unavailable: Remote end closed connection without response",
+    "核污染防治: Eastmoney API unavailable: Remote end closed connection without response",
+    "其他专业工程: Eastmoney API unavailable: Remote end closed connection without response",
+    "蓄电池及其他电池: Eastmoney API unavailable: Remote end closed connection without response",
+    "产业地产: Eastmoney API unavailable: Remote end closed connection without response",
+    "教育: Eastmoney API unavailable: Remote end closed connection without response",
+    "通信终端及配件: Eastmoney API unavailable: Remote end closed connection without response",
+    "水泥制品: Eastmoney API unavailable: Remote end closed connection without response",
+    "钼: Eastmoney API unavailable: Remote end closed connection without response",
+    "综合包装: Eastmoney API unavailable: Remote end closed connection without response",
+    "仪器仪表: Eastmoney API unavailable: Remote end closed connection without response",
+    "综合电力设备商: Eastmoney API unavailable: Remote end closed connection without response",
+    "农用机械: Eastmoney API unavailable: Remote end closed connection without response",
+    "钟表珠宝: Eastmoney API unavailable: Remote end closed connection without response",
+    "培训教育: Eastmoney API unavailable: Remote end closed connection without response",
+    "造纸: Eastmoney API unavailable: Remote end closed connection without response",
+    "化学纤维: Eastmoney API unavailable: Remote end closed connection without response",
+    "服装家纺: Eastmoney API unavailable: Remote end closed connection without response",
+    "镍: Eastmoney API unavailable: Remote end closed connection without response",
+    "火电设备: Eastmoney API unavailable: Remote end closed connection without response",
+    "饰品: Eastmoney API unavailable: Remote end closed connection without response",
+    "磨具磨料: Eastmoney API unavailable: Remote end closed connection without response",
+    "铅锌: Eastmoney API unavailable: Remote end closed connection without response",
+    "纺织化学制品: Eastmoney API unavailable: Remote end closed connection without response",
+    "军工电子Ⅲ: Eastmoney API unavailable: Remote end closed connection without response",
+    "军工电子Ⅱ: Eastmoney API unavailable: Remote end closed connection without response",
+    "海洋捕捞: Eastmoney API unavailable: Remote end closed connection without response",
+    "改性塑料: Eastmoney API unavailable: Remote end closed connection without response",
+    "多元金融: Eastmoney API unavailable: Remote end closed connection without response",
+    "仓储物流: Eastmoney API unavailable: Remote end closed connection without response",
+    "林业Ⅲ: Eastmoney API unavailable: Remote end closed connection without response",
+    "有色金属: Eastmoney API unavailable: Remote end closed connection without response",
+    "board index recovered via historical vendor identity and same-day Kline; original snapshot preserved"
+  ]
+}
