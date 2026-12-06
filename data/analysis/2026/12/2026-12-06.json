@@ -1,0 +1,188 @@
+{
+  "report_date": "2026-12-06",
+  "generated_at_utc": "2026-12-06T00:27:13.321Z",
+  "market_summary": "北京时间12月6日08:26:32采集，原始与Curated十二项数值一致。美元人民币6.65480（-0.0781%），澳元人民币4.37570（-0.7625%），上游标记12月5日周六日线，观察时点异常，不能当作新交易日收盘或可靠周末收益。最近美股交易日12月4日：纳指24186.78（-2.3664%）、标普7297.07（-1.4706%）、道指50760.79（-0.7742%），与美联社报道约数一致。上证3618.69（-1.2372%）、沪深300 4005.79（-1.3335%），同为12月4日收盘。美元指数104.90（-0.1333%），布伦特91.63（-1.4095%，与路透结算报价一致），黄金近月3783.30（+0.3288%），十年期美债收益率5.022%，下降5.4基点。科技估值与增长担忧可能共同驱动风险资产走弱。澳元美元0.658588（-0.5214%），同样为上游周六日线，未独立验证，不据此推断周末汇率方向。",
+  "news_digest": {
+    "overview": "周日休市，市场关注点从周五科技股抛售转向周末新增能源、外交及国内产业政策信息。沙特对亚洲原油定价调整与霍尔木兹外交提议提供新的成本观察线索，但尚未形成交易验证。美国就业走弱及AI盈利疑虑是上次交易日背景，国内监管与统一市场建设则提供结构性观察方向。下周需区分增长担忧、估值修复与实际订单改善。",
+    "items": [
+      {
+        "title": "周末能源定价出现新信号",
+        "summary": "12月5日路透报道，沙特阿美下调面向亚洲客户的明年1月原油售价，达到至少2003年以来的低位。报道将调整与争取需求及中东航运困难联系起来；此前周五布伦特期货已跌至91.63美元。",
+        "market_impact": "亚洲炼厂采购成本可能获得缓冲，但实际利润仍取决于运费、裂解价差及交付能力。油价下跌也可能反映需求疲弱，不能直接视为所有制造企业的利好；航运中断仍可能逆转成本改善。",
+        "source_ids": [
+          "S2",
+          "S3"
+        ],
+        "importance": "high"
+      },
+      {
+        "title": "中东外交仍存在条件分歧",
+        "summary": "12月5日联合国秘书长在多哈提出以受监督的民用核活动安排换取霍尔木兹海峡恢复通航的可能路径。报道同时指出美国与伊朗在浓缩活动要求上仍有明显分歧，尚无已达成协议的证据。",
+        "market_impact": "若谈判形成可执行安排，能源运输风险溢价有望回落，航空和化工成本可能缓解；若谈判停滞，保险与运输费用仍可能上升。周末消息尚未经过周一商品市场验证。",
+        "source_ids": [
+          "S7"
+        ],
+        "importance": "high"
+      },
+      {
+        "title": "美国就业与AI估值压力延续",
+        "summary": "作为周末背景，12月4日美国就业报告显示11月就业减少6000人，低于市场预期。美联社报道英伟达当日下跌7.8%，并提及媒体对AI商业化收入目标的担忧；相关收入报道不等于经审计的财务结果。",
+        "market_impact": "就业走弱可能降低进一步紧缩的预期，但增长和盈利风险同步增加。科技股在利率回落时仍下跌，提示盈利兑现的重要性；下周需观察收益率变化能否真正带动风险偏好修复。",
+        "source_ids": [
+          "S1",
+          "S2",
+          "S6"
+        ],
+        "importance": "high"
+      },
+      {
+        "title": "国内市场监管及网络安全主题",
+        "summary": "12月5日新华财经报道证监会前一日就内幕交易等行政处罚规则征求意见。路透周末转载报道指出周五中国宽基下跌，而网络安全股票相对活跃，反映市场对数据安全与加密技术的关注。",
+        "market_impact": "监管规则细化有助于改善长期市场秩序，但征求意见不等于立即实施。网络安全需求可能带动相关企业研发及采购预期，实际收入仍取决于客户预算和订单，不能将主题上涨外推至全部科技股。",
+        "source_ids": [
+          "S4",
+          "S6"
+        ],
+        "importance": "high"
+      },
+      {
+        "title": "统一大市场与先进制造进展",
+        "summary": "12月5日晚新闻联播报道全国统一大市场建设继续推进，并披露CR450动车组完成设计定型等产业进展。相关消息体现跨区域市场建设和先进装备研发方向，但未披露新增刺激规模或商业订单金额。",
+        "market_impact": "市场一体化可能降低企业跨区域经营成本，先进装备研发有望带动配套供应链验证。短期估值反应仍需订单、采购及盈利数据支持，若缺少新增资金与项目落地，主题交易可能难以持续。",
+        "source_ids": [
+          "S5"
+        ],
+        "importance": "high"
+      }
+    ]
+  },
+  "news_sources": [
+    {
+      "id": "S1",
+      "title": "Sharp drops for Nvidia and other AI stocks wipe out Wall Street's gain for the week",
+      "publisher": "AP",
+      "url": "https://apnews.com/article/241e864d287230b0b68d809d508db46d",
+      "published_at_utc": null,
+      "verification": "核对检索详细报道摘要；精确发布时间未取得，不伪造"
+    },
+    {
+      "id": "S2",
+      "title": "Oil falls after US employment declines, crude inventories build",
+      "publisher": "Reuters / AsiaOne",
+      "url": "https://www.asiaone.com/money/oil-falls-after-us-employment-declines-crude-inventories-build",
+      "published_at_utc": "2026-12-04T22:27:00Z",
+      "verification": "核对可见报道正文或详细摘要；转载时间按当地时区换算"
+    },
+    {
+      "id": "S3",
+      "title": "Saudi Arabia cuts January crude prices for Asia to decades low, document shows",
+      "publisher": "Reuters / Business Times",
+      "url": "https://www.businesstimes.com.sg/international/saudi-arabia-cuts-january-crude-prices-asia-decades-low-document-shows",
+      "published_at_utc": "2026-12-05T08:28:00Z",
+      "verification": "核对可见报道正文或详细摘要；转载时间按当地时区换算"
+    },
+    {
+      "id": "S4",
+      "title": "China’s policy-driven rally fades; gains in cybersecurity stocks limit losses",
+      "publisher": "Reuters / Business Recorder",
+      "url": "https://www.brecorder.com/news/amp/40452177",
+      "published_at_utc": "2026-12-05T00:10:00Z",
+      "verification": "核对可见报道正文或详细摘要；转载时间按当地时区换算"
+    },
+    {
+      "id": "S5",
+      "title": "12月5日周六《新闻联播》要闻20条",
+      "publisher": "财联社 / 东方财富",
+      "url": "https://finance.eastmoney.com/a/202612053948448077.html",
+      "published_at_utc": "2026-12-05T12:11:00Z",
+      "verification": "核对可见报道正文或详细摘要；转载时间按当地时区换算"
+    },
+    {
+      "id": "S6",
+      "title": "新华财经早报：12月5日",
+      "publisher": "新华财经 / 新浪",
+      "url": "https://finance.sina.com.cn/money/bond/2026-12-05/doc-inkazrux4879530.shtml",
+      "published_at_utc": "2026-12-05T00:29:00Z",
+      "verification": "核对可见报道正文或详细摘要；转载时间按当地时区换算"
+    },
+    {
+      "id": "S7",
+      "title": "Iran may reopen strait of Hormuz if US accepts its nuclear rights, says UN secretary general",
+      "publisher": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/05/iran-reopen-strait-of-hormuz-us-accepts-nuclear-rights-says-un-secretary-general",
+      "published_at_utc": null,
+      "verification": "核对检索详细报道摘要；精确发布时间未取得，不伪造"
+    }
+  ],
+  "a_share_bias": "watch",
+  "a_share_outlook": "今天周日A股休市，不生成当日可评分预测。以下仅为下周观察框架，不能替代周一盘前更新。周五国内宽基与海外科技股均承压，利率下降尚未抵消增长和盈利担忧；周末能源定价及国内产业进展可能提供局部缓冲，但缺少新交易验证。若周一低开后成交放大、上涨家数扩散且科技龙头不再弱于宽基，可观察修复；若高开但成交不足、海外期货继续下行，警惕冲高回落。若能源运输风险重新升温，关注进口成本和避险资产。周一须重新核对汇率、商品期货、政策公告和开盘30至60分钟成交，不能使用本日异常周六外汇日线作为方向证据。",
+  "a_share_sectors": [
+    {
+      "sector": "半导体",
+      "reason": "海外芯片股周五大幅回落，盈利兑现及合规风险可能压制估值。国产供应链能否独立修复需观察设备与设计企业的订单及相对宽基表现。",
+      "bias": "watch"
+    },
+    {
+      "sector": "AI服务器",
+      "reason": "海外AI商业化收入疑虑可能传导至资本开支预期，但媒体报道不能替代订单。观察整机、供电散热配套是否同步承接及客户采购计划。",
+      "bias": "watch"
+    },
+    {
+      "sector": "存储芯片",
+      "reason": "科技股风险偏好下降可能影响估值，但未核实周末新增存储价格或库存变化。以现货价格、库存周转及客户订单验证需求，不将市场下跌等同于行业衰退。",
+      "bias": "watch"
+    },
+    {
+      "sector": "券商",
+      "reason": "周五国内宽基下跌，监管规则征求意见有助于长期规范交易。短期修复仍需成交额及市场宽度改善，若权重独涨而成交萎缩则持续性有限。",
+      "bias": "watch"
+    },
+    {
+      "sector": "宽基指数",
+      "reason": "上证和沪深300周五同步下跌，海外科技压力可能影响下周情绪。观察低开后成交承接和上涨家数，避免把周末政策报道视作确定反弹。",
+      "bias": "watch"
+    },
+    {
+      "sector": "出口制造",
+      "reason": "统一市场建设与能源价格下降可能缓解部分经营成本，但外需及汇率仍不确定。关注实际出口订单、运费和企业套保情况，区分行业敞口。",
+      "bias": "watch"
+    },
+    {
+      "sector": "新能源",
+      "reason": "油价下降可能降低部分生产运输成本，也可能削弱替代能源经济性。观察终端销量、项目融资及电网投资订单，不能单凭油价判断板块方向。",
+      "bias": "watch"
+    },
+    {
+      "sector": "有色金属",
+      "reason": "黄金近月上涨而油价下跌，反映避险与需求担忧并存。贵金属和工业金属驱动不同，需结合美元、库存及制造业订单判断相对强弱。",
+      "bias": "watch"
+    },
+    {
+      "sector": "稀土",
+      "reason": "海外科技合规不确定性仍在，但本轮未核实周末新增稀土政策。关注正式出口许可、磁材订单及实际报价，避免将供应链主题直接外推为涨价。",
+      "bias": "watch"
+    },
+    {
+      "sector": "光通信",
+      "reason": "海外AI估值下调可能影响高速互联风险偏好，但真实需求仍由数据中心建设决定。观察龙头订单及服务器链同步性，若成交承接不足则修复待验证。",
+      "bias": "watch"
+    }
+  ],
+  "risks": [
+    "周六外汇日线日期和观察时间异常，三组汇率未独立核实，不视为可交易收盘收益。",
+    "中东外交提议尚非协议，航运与保险成本可能反复。",
+    "AI收入报道不等于审计财务数据，关注正式披露。",
+    "就业走弱同时影响利率与增长，不能机械视为利多。",
+    "周日休市，周一须重新更新信息，不进行今日预测评分。"
+  ],
+  "uncertainty": "high",
+  "evidence_urls": [
+    "https://apnews.com/article/241e864d287230b0b68d809d508db46d",
+    "https://www.asiaone.com/money/oil-falls-after-us-employment-declines-crude-inventories-build",
+    "https://www.businesstimes.com.sg/international/saudi-arabia-cuts-january-crude-prices-asia-decades-low-document-shows",
+    "https://www.brecorder.com/news/amp/40452177",
+    "https://finance.eastmoney.com/a/202612053948448077.html",
+    "https://finance.sina.com.cn/money/bond/2026-12-05/doc-inkazrux4879530.shtml",
+    "https://www.theguardian.com/world/2026/dec/05/iran-reopen-strait-of-hormuz-us-accepts-nuclear-rights-says-un-secretary-general"
+  ]
+}
