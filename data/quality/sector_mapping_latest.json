@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "audit_date": "2026-12-05",
-  "generated_at_utc": "2026-12-04T17:10:04.580902+00:00",
+  "audit_date": "2026-12-08",
+  "generated_at_utc": "2026-12-07T21:03:04.817812+00:00",
   "latest_close_snapshot_present": false,
   "verified_close_days_scanned": [
     "2026-11-04",
@@ -23,7 +23,8 @@
     "2026-11-30",
     "2026-12-01",
     "2026-12-02",
-    "2026-12-03"
+    "2026-12-03",
+    "2026-12-07"
   ],
   "pending_count": 16,
   "high_priority_count": 11,
@@ -91,10 +92,11 @@
         "2026-11-30",
         "2026-12-01",
         "2026-12-02",
-        "2026-12-03"
+        "2026-12-03",
+        "2026-12-07"
       ],
-      "observed_days": 10,
-      "last_observed": "2026-12-03",
+      "observed_days": 11,
+      "last_observed": "2026-12-07",
       "seen_today": false,
       "groups": [
         "光通信"
@@ -126,10 +128,11 @@
         "2026-11-30",
         "2026-12-01",
         "2026-12-02",
-        "2026-12-03"
+        "2026-12-03",
+        "2026-12-07"
       ],
-      "observed_days": 10,
-      "last_observed": "2026-12-03",
+      "observed_days": 11,
+      "last_observed": "2026-12-07",
       "seen_today": false,
       "groups": [
         "券商",
@@ -270,6 +273,35 @@
       "existing_proposal": false
     },
     {
+      "topic": "宽基指数",
+      "priority": "high",
+      "status": "needs_mapping_review",
+      "observed_dates": [
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-07"
+      ],
+      "observed_days": 5,
+      "last_observed": "2026-12-07",
+      "seen_today": false,
+      "groups": [
+        "宽基指数"
+      ],
+      "biases": [
+        "mixed",
+        "positive"
+      ],
+      "gap_reasons": [
+        "组合内宽基指数尚未明确口径"
+      ],
+      "candidate_indices": [],
+      "user_question": "请确认「宽基指数」的固定指数代码、供应商与是否仅作代理观察。",
+      "user_reported_recurrent": false,
+      "existing_proposal": false
+    },
+    {
       "topic": "航空与化工",
       "priority": "high",
       "status": "needs_mapping_review",
@@ -325,34 +357,6 @@
       ],
       "candidate_indices": [],
       "user_question": "请确认「黄金概念」的固定指数代码、供应商与是否仅作代理观察。",
-      "user_reported_recurrent": false,
-      "existing_proposal": false
-    },
-    {
-      "topic": "宽基指数",
-      "priority": "high",
-      "status": "needs_mapping_review",
-      "observed_dates": [
-        "2026-11-30",
-        "2026-12-01",
-        "2026-12-02",
-        "2026-12-03"
-      ],
-      "observed_days": 4,
-      "last_observed": "2026-12-03",
-      "seen_today": false,
-      "groups": [
-        "宽基指数"
-      ],
-      "biases": [
-        "mixed",
-        "positive"
-      ],
-      "gap_reasons": [
-        "组合内宽基指数尚未明确口径"
-      ],
-      "candidate_indices": [],
-      "user_question": "请确认「宽基指数」的固定指数代码、供应商与是否仅作代理观察。",
       "user_reported_recurrent": false,
       "existing_proposal": false
     },
@@ -431,10 +435,11 @@
         "2026-11-30",
         "2026-12-01",
         "2026-12-02",
-        "2026-12-03"
+        "2026-12-03",
+        "2026-12-07"
       ],
-      "observed_days": 20,
-      "last_observed": "2026-12-03",
+      "observed_days": 21,
+      "last_observed": "2026-12-07",
       "seen_today": false,
       "groups": [
         "AI服务器",
@@ -479,10 +484,11 @@
         "2026-11-30",
         "2026-12-01",
         "2026-12-02",
-        "2026-12-03"
+        "2026-12-03",
+        "2026-12-07"
       ],
-      "observed_days": 9,
-      "last_observed": "2026-12-03",
+      "observed_days": 10,
+      "last_observed": "2026-12-07",
       "seen_today": false,
       "groups": [
         "出口制造"
