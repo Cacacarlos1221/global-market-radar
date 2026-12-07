@@ -1,0 +1,177 @@
+{
+  "report_date": "2026-12-07",
+  "generated_at_utc": "2026-12-07T00:51:15.442Z",
+  "market_summary": "北京时间12月7日08:25:26采集。美元人民币6.65480（-0.0781%）、澳元人民币4.37770（-0.7171%）、澳元美元0.658892（-0.4755%），均为周一早间日线观测而非收盘。12月4日美股收盘：纳指24186.78（-2.3664%）、标普7297.07（-1.4706%）、道指50760.79（-0.7742%），科技风险偏好承压。上证3618.69（-1.2372%），沪深300 4005.79，原始快照缺少参考收盘与涨跌幅，未取得当日补采文件，不填造涨跌幅。美元指数104.956（+0.0534%）、布伦特91.62（-0.0109%）、黄金3842（+1.5516%）为北京时间周一早间观测，上游市场日期为12月6日，不是周日正式结算。十年期美债收益率5.022%，较参考值下降5.4基点。利率下降与科技股回落并存，增长和盈利担忧可能仍是重要因素。地缘新闻RSS返回429，已另行查阅公开报道。",
+  "news_digest": {
+    "overview": "周一盘前的主要矛盾是海外科技股回撤、出口合规风险与国内产业进展之间的博弈。全球央行决策及中国贸易数据即将检验利率和需求预期；沙特亚洲原油定价调整与港股科技指数扩容则提供成本和资金配置的局部线索。需区分周五收盘、周一早间观测与尚未兑现的政策预期，避免将主题消息直接解释为盈利改善。",
+    "items": [
+      {
+        "title": "全球央行决策与增长风险",
+        "summary": "12月6日周度经济日历显示，本周美国、澳大利亚等多国央行将公布利率决策，中国贸易及通胀数据也将陆续发布。上周美国就业转弱与科技资产下跌形成背景，政策结果仍未公布，不能把市场预期当成已发生的决议。",
+        "market_impact": "若利率路径比预期更紧，高估值成长资产与融资敏感行业可能承压；若政策转向温和，估值压力可能缓解，但需求走弱仍会限制盈利修复。关注美债收益率与美元是否同步确认。",
+        "source_ids": [
+          "S1",
+          "S2"
+        ],
+        "importance": "high"
+      },
+      {
+        "title": "AI服务器出口合规风险升级",
+        "summary": "12月6日晚台湾经济主管部门回应有关AI服务器暂停出货的媒体报道，确认正在研究高阶芯片出口管理配套，并与美国合作调查涉嫌违规转运的案件。官方回应并未证实所有供应商全面停止交付，具体产品及范围仍待企业披露。",
+        "market_impact": "合规审查可能延长交付周期并增加供应链成本，海外算力采购预期承压，国产替代关注度可能提高。但替代能力取决于性能、产能和订单，不能把调查直接等同于国产厂商收入增长。",
+        "source_ids": [
+          "S3"
+        ],
+        "importance": "high"
+      },
+      {
+        "title": "亚洲原油采购定价调整",
+        "summary": "12月5日路透援引文件报道，沙特阿美将明年1月面向亚洲的轻质原油官方售价较上月下调每桶1美元，较阿曼及迪拜基准折价8美元。调整发生在航运困难与争夺需求的背景下，并非所有原油期货合约同步降价。",
+        "market_impact": "炼厂原料成本可能得到缓冲，但运输保险、到岸价格及成品油需求决定实际利润。若航运受阻或供给风险升温，折价带来的成本改善可能被抵消，航空和化工也需观察真实采购成本。",
+        "source_ids": [
+          "S4"
+        ],
+        "importance": "high"
+      },
+      {
+        "title": "国内统一市场及装备研发",
+        "summary": "12月5日晚国内新闻联播报道统一大市场建设继续推进，并披露CR450动车组完成设计定型等进展。12月6日发布的周度日历还提示本周将公布中国外汇储备、贸易等数据，政策方向与实际需求应分别观察。",
+        "market_impact": "跨区域经营效率改善可能支持制造业长期竞争力，装备研发为零部件供应链提供验证机会，但并无新增订单金额或刺激规模证据。短期市场能否持续修复仍需订单、成交及需求数据确认。",
+        "source_ids": [
+          "S5",
+          "S2"
+        ],
+        "importance": "high"
+      },
+      {
+        "title": "港股科技指数调整",
+        "summary": "鉅亨报道恒生科技指数成分调整于12月7日生效，成分数量拟由30增至50，涉及芯片、光通信、服务器及新能源等领域。该报道所述调整属于指数结构变化，实际被动资金规模与成交冲击尚未独立量化。",
+        "market_impact": "指数跟踪资金可能带来相关港股的再配置需求，并通过跨市场情绪影响A股同类企业，但不能视为新增产业订单。若港股科技仍弱于宽基或成交不足，主题联动可能短暂。",
+        "source_ids": [
+          "S6"
+        ],
+        "importance": "high"
+      }
+    ]
+  },
+  "news_sources": [
+    {
+      "id": "S1",
+      "title": "Sharp drops for Nvidia and other AI stocks wipe out Wall Street's gain for the week",
+      "publisher": "AP",
+      "url": "https://apnews.com/article/241e864d287230b0b68d809d508db46d",
+      "published_at_utc": null,
+      "verification": "已读取公开报道正文或可见摘要；未取得精确发布时间者保留null"
+    },
+    {
+      "id": "S2",
+      "title": "Week Ahead: FOMC, BoC, RBA, RBNZ, SNB and BCB Rate Decisions",
+      "publisher": "Christophe Barraud",
+      "url": "https://www.christophe-barraud.com/week-ahead-fomc-boc-rba-rbnz-snb-and-bcb-rate-decisions-u-s-and-china-inflation-reports-u-s-federal-funding-deadline-adb-outlook-iea-montly-report/",
+      "published_at_utc": "2026-12-06T09:10:40Z",
+      "verification": "已读取公开报道正文或可见摘要；未取得精确发布时间者保留null"
+    },
+    {
+      "id": "S3",
+      "title": "輝達急喊卡台廠出貨？嚴防AI伺服器違規轉運中國 經部證實三點",
+      "publisher": "鉅亨網 / TradingView",
+      "url": "https://tw.tradingview.com/news/cnyes:dd2a21be4acdf:0/",
+      "published_at_utc": null,
+      "verification": "已读取公开报道正文或可见摘要；未取得精确发布时间者保留null"
+    },
+    {
+      "id": "S4",
+      "title": "Saudi Arabia cuts January crude prices for Asia to decades low, document shows",
+      "publisher": "Reuters / Business Times",
+      "url": "https://www.businesstimes.com.sg/international/saudi-arabia-cuts-january-crude-prices-asia-decades-low-document-shows",
+      "published_at_utc": "2026-12-05T08:28:00Z",
+      "verification": "已读取公开报道正文或可见摘要；未取得精确发布时间者保留null"
+    },
+    {
+      "id": "S5",
+      "title": "12月5日周六《新闻联播》要闻20条",
+      "publisher": "财联社 / 东方财富",
+      "url": "https://finance.eastmoney.com/a/202612053948448077.html",
+      "published_at_utc": "2026-12-05T12:11:00Z",
+      "verification": "已读取公开报道正文或可见摘要；未取得精确发布时间者保留null"
+    },
+    {
+      "id": "S6",
+      "title": "恒生科技指數大擴容！新增20檔成分股、總數增至50檔",
+      "publisher": "鉅亨網 / TradingView",
+      "url": "https://tw.tradingview.com/news/cnyes:49ac0b5e0acdf:0/",
+      "published_at_utc": null,
+      "verification": "已读取公开报道正文或可见摘要；未取得精确发布时间者保留null"
+    }
+  ],
+  "a_share_bias": "mixed",
+  "a_share_outlook": "今日倾向震荡偏弱、局部修复，主导变量为海外科技风险偏好与国内增量资金。上周五美股和上证下跌，AI出口合规及本周利率决策增加不确定性；国内装备研发、统一市场建设和港股指数调整提供局部缓冲。若低开后成交放大、上涨家数扩散且科技龙头不再弱于宽基，可观察修复；若高开且成交及市场宽度同步改善，关注承接；若高开后缩量、港股科技走弱或海外期货下行，警惕冲高回落。开盘后30至60分钟比较成交额、宽基相对强弱、汇率与行业联动，沪深300原始涨跌幅缺失不作为定量依据。",
+  "a_share_sectors": [
+    {
+      "sector": "半导体",
+      "bias": "mixed",
+      "reason": "出口合规审查增加海外采购不确定性，国产设备与设计存在替代关注度，但海外科技回撤压制估值。观察龙头相对宽基强弱及实际订单，避免将政策预期直接视为利润。"
+    },
+    {
+      "sector": "AI服务器",
+      "bias": "mixed",
+      "reason": "台湾方面研究出口管理配套，交付与合规成本可能上升，海外AI估值回撤也影响风险偏好。观察整机、散热供电与客户采购是否同步改善，若订单延迟则承压。"
+    },
+    {
+      "sector": "存储芯片",
+      "bias": "watch",
+      "reason": "海外科技下跌可能压制估值，尚无本轮独立核实的新增存储现货或库存数据。关注价格、库存周转与客户订单，若需求确认改善才支持独立修复。"
+    },
+    {
+      "sector": "券商",
+      "bias": "mixed",
+      "reason": "上证上周五下跌，指数调整可能增加局部交易活动，但不足以确认全市场增量资金。观察成交额、上涨家数和券商相对宽基表现，缩量反弹需警惕。"
+    },
+    {
+      "sector": "宽基指数",
+      "bias": "mixed",
+      "reason": "海外三大指数下跌与国内上证回撤形成情绪压力，国内产业进展提供局部缓冲。低开后若市场宽度扩大可观察修复，若权重独涨而成交不足则持续性有限。"
+    },
+    {
+      "sector": "出口制造",
+      "bias": "mixed",
+      "reason": "本周中国贸易数据将检验外需，澳元走弱及人民币报价变化提示汇率敞口分化。关注实际订单、套保和运费，不能把单一汇率变化外推至全部出口企业。"
+    },
+    {
+      "sector": "新能源",
+      "bias": "watch",
+      "reason": "港股科技指数调整涉及新能源企业，但资金再配置不等于终端需求改善。关注销量、项目融资与电网订单，高利率若持续将约束资本密集型项目。"
+    },
+    {
+      "sector": "有色金属",
+      "bias": "mixed",
+      "reason": "黄金早间上涨而原油近乎持平，避险与工业需求预期可能分化。关注美元、美债及工业金属库存，若增长担忧加剧则工业金属未必跟随贵金属。"
+    },
+    {
+      "sector": "稀土",
+      "bias": "watch",
+      "reason": "本周关键矿产相关报告与芯片合规议题值得观察，但未核实新增稀土出口政策。以正式许可、磁材订单和报价为验证，避免把科技管制直接等同于稀土涨价。"
+    },
+    {
+      "sector": "光通信",
+      "bias": "mixed",
+      "reason": "港股指数调整涉及光通信企业，可能产生配置联动，但海外AI盈利担忧仍压制估值。观察高速互联订单、服务器链同步性及成交承接，若仅主题拉升则谨慎。"
+    }
+  ],
+  "risks": [
+    "沪深300缺少参考收盘及涨跌幅，未核实有效补采。",
+    "全球央行决策尚未公布，利率预期可能反转。",
+    "AI出口合规调查不等于全面停供，关注正式公告。",
+    "原油折价不等于到岸成本下降，航运保险仍可能反转。",
+    "早间外汇与商品日线并非正式收盘，注意观察时间及市场日期。"
+  ],
+  "uncertainty": "high",
+  "evidence_urls": [
+    "https://apnews.com/article/241e864d287230b0b68d809d508db46d",
+    "https://www.christophe-barraud.com/week-ahead-fomc-boc-rba-rbnz-snb-and-bcb-rate-decisions-u-s-and-china-inflation-reports-u-s-federal-funding-deadline-adb-outlook-iea-montly-report/",
+    "https://tw.tradingview.com/news/cnyes:dd2a21be4acdf:0/",
+    "https://www.businesstimes.com.sg/international/saudi-arabia-cuts-january-crude-prices-asia-decades-low-document-shows",
+    "https://finance.eastmoney.com/a/202612053948448077.html",
+    "https://tw.tradingview.com/news/cnyes:49ac0b5e0acdf:0/"
+  ]
+}
