@@ -1,0 +1,176 @@
+{
+  "report_date": "2026-12-08",
+  "generated_at_utc": "2026-12-08T00:41:46.108Z",
+  "market_summary": "北京时间08:29:18采集。美元人民币6.66560（-0.07%）、澳元人民币4.38230（-0.24%）为早间观测。12月7日美股正式收盘：纳指23826.04（-1.49%）、标普7222.54（-1.02%）、道指50420.61（-0.67%），与美联社报道一致。上证3600.62（-0.50%）、沪深300 3994.11（-0.29%）。美元指数104.675（-0.21%），布伦特89.37（-2.47%）、黄金3808.20（+0.66%）为快照日线口径，非统一结算时点。十年美债收益率5.004%，较参考值下降1.8基点。澳元美元0.657765（-0.13%）为早间观测。海外成长风险与国内政策预期形成对冲。",
+  "news_digest": {
+    "overview": "今日盘前主线是海外科技估值继续调整与国内稳增长政策信号的对冲。美股连续回撤、企业披露风险和全球央行决策增加不确定性；国内消费、就业及资本市场政策方向提供缓冲。油价下行与黄金波动显示需求和避险预期分化，需结合实际订单、贸易数据和开盘资金承接验证，不把政策预期或单日行情直接等同于盈利变化。",
+    "items": [
+      {
+        "title": "海外科技股继续调整",
+        "summary": "12月7日美股三大指数集体下跌，美联社报道英伟达延迟提交季度报告，特斯拉结束与SpaceX的合并讨论。两项公司事件与科技股估值压力同时出现，不能据此推断整个AI行业订单已经下降。",
+        "market_impact": "海外成长股回撤可能通过风险偏好传导至A股算力、芯片及光通信；若国内订单与政策支持足以抵消估值压力，相关企业可能分化。关注龙头相对宽基及成交承接。",
+        "importance": "high",
+        "source_ids": [
+          "S1"
+        ]
+      },
+      {
+        "title": "国内政策释放稳增长信号",
+        "summary": "12月7日政治局会议相关报道指出，2027年财政和货币政策将继续支持增长，扩大消费、稳定就业及房地产预期，并强调资本市场稳定。具体财政规模及执行细则仍待后续会议明确。",
+        "market_impact": "内需及政策敏感行业有望获得情绪缓冲，券商可能受益于风险偏好改善，但实际成交、居民需求和企业盈利才决定持续性，不能提前计入尚未公布的刺激规模。",
+        "importance": "high",
+        "source_ids": [
+          "S2"
+        ]
+      },
+      {
+        "title": "国际油价回落与供给不确定性",
+        "summary": "路透12月7日报道原油结算下跌近2%，市场同时评估供应变化及美国经济需求。仓库布伦特近月日线观测跌幅为2.47%，两者口径不同，不应直接混用。",
+        "market_impact": "油价下降可能缓解航空、运输及部分化工成本，却对上游油气收入形成压力。若地缘冲突扰动航运或终端需求继续减弱，成本利好可能被抵消。",
+        "importance": "high",
+        "source_ids": [
+          "S3"
+        ]
+      },
+      {
+        "title": "黄金与全球央行决策",
+        "summary": "路透12月7日报道黄金在触及逾两周高位后回落，投资者等待美联储决议。本周澳洲联储、加拿大央行等亦有政策安排，今日中国贸易数据在日历中列示，结果尚未确认。",
+        "market_impact": "利率和美元若重新上行，黄金及高估值资产可能承压；若增长担忧加深，避险需求可能支撑黄金。澳元与出口制造需结合政策结果、贸易订单及汇率变化观察。",
+        "importance": "high",
+        "source_ids": [
+          "S4",
+          "S5"
+        ]
+      },
+      {
+        "title": "A股前一交易日成长板块承压",
+        "summary": "12月7日A股上证收跌0.50%，深证成指跌0.95%，创业板跌2.25%。公开收评指出半导体及光通信遭遇抛售，量子相关股票局部活跃，市场内部存在明显分化。",
+        "market_impact": "成长股弱势可能延续至今日开盘，但国内政策消息提供对冲。若上涨家数扩大且科技龙头不再弱于沪深300，才有更强修复证据；局部题材上涨不代表全市场反转。",
+        "importance": "high",
+        "source_ids": [
+          "S6"
+        ]
+      }
+    ]
+  },
+  "news_sources": [
+    {
+      "id": "S1",
+      "publisher": "AP",
+      "title": "How major US stock indexes fared Monday 12/7/2026",
+      "url": "https://apnews.com/article/d6b55f296c12d0c2611bacf28426635b",
+      "published_at_utc": null,
+      "verification": "已核对公开报道摘要及报道日期；精确发布时间未取得时保留null"
+    },
+    {
+      "id": "S2",
+      "publisher": "Financial Times",
+      "title": "China signals loose fiscal policy for 2027",
+      "url": "https://www.ft.com/content/d444a055-9470-40ce-9c34-270a86f2efe4",
+      "published_at_utc": null,
+      "verification": "已核对公开报道摘要及报道日期；精确发布时间未取得时保留null"
+    },
+    {
+      "id": "S3",
+      "publisher": "Reuters",
+      "title": "Oil settles down almost 2% on mixed supply outlook",
+      "url": "https://www.reuters.com/business/energy/oil-slips-third-session-concerns-about-rising-supplies-us-economy-2026-12-07/",
+      "published_at_utc": null,
+      "verification": "已核对公开报道摘要及报道日期；精确发布时间未取得时保留null"
+    },
+    {
+      "id": "S4",
+      "publisher": "Reuters",
+      "title": "Gold retreats from over two-week high, Fed rate decision in focus",
+      "url": "https://www.reuters.com/world/india/gold-retreats-over-two-week-high-fed-decision-focus-2026-12-07/",
+      "published_at_utc": null,
+      "verification": "已核对公开报道摘要及报道日期；精确发布时间未取得时保留null"
+    },
+    {
+      "id": "S5",
+      "publisher": "Newsquawk",
+      "title": "Week in Focus: December 7-11th 2026",
+      "url": "https://www.newsquawk.com/daily/5892-week-in-focus-december-7-11th-2026-fomc-us-cpi-rba-rbnz-snb-boc-and-uk-gdp",
+      "published_at_utc": "2026-12-04T15:00:00Z",
+      "verification": "已核对公开报道摘要及报道日期；精确发布时间未取得时保留null"
+    },
+    {
+      "id": "S6",
+      "publisher": "Aju Press",
+      "title": "Chinese Stock Market Closes Lower Amid Nvidia Risks; Quantum Encryption Stocks Rise",
+      "url": "https://www.ajupress.com/view/20261207161270297",
+      "published_at_utc": null,
+      "verification": "已核对公开报道摘要及报道日期；精确发布时间未取得时保留null"
+    }
+  ],
+  "a_share_bias": "mixed",
+  "a_share_outlook": "今日倾向震荡分化，海外科技股继续下跌对成长估值形成压力，国内稳增长及稳定资本市场信号可能提供承接。若低开后成交放大、上涨家数扩散且科技龙头不再弱于沪深300，可观察修复；若高开且宽基、券商和消费同步改善，关注政策预期的持续性；若高开后缩量、港股科技走弱或海外期货继续下行，警惕冲高回落。今日贸易数据及澳洲联储决策尚未确认，出口制造和汇率敏感行业需观察实际结果。开盘后30至60分钟重点比较成交额、市场宽度、沪深300与成长指数相对强弱，不能将政策方向直接计入盈利或把局部题材上涨当作全面反转。",
+  "a_share_sectors": [
+    {
+      "sector": "半导体",
+      "bias": "mixed",
+      "reason": "海外芯片公司披露风险压制估值，国内政策支持可能缓冲。观察设备、设计龙头相对沪深300表现与订单公告，若缩量反弹则不视为需求反转。"
+    },
+    {
+      "sector": "AI服务器",
+      "bias": "mixed",
+      "reason": "海外AI股下跌影响算力估值，但不等于国内订单下降。观察整机、供电及散热同步性，液冷指数仅为代理观察，不能代表完整服务器产业。"
+    },
+    {
+      "sector": "存储芯片",
+      "bias": "watch",
+      "reason": "尚未核实新增存储报价和库存数据，海外科技回撤构成情绪压力。关注现货价格、客户采购与库存变化，等待产业数据确认。"
+    },
+    {
+      "sector": "券商",
+      "bias": "mixed",
+      "reason": "稳资本市场政策有利于交易预期，但前一交易日宽基下跌。观察成交额、上涨家数和券商相对宽基强弱，缩量拉升难以确认持续性。"
+    },
+    {
+      "sector": "宽基指数",
+      "bias": "mixed",
+      "reason": "国内政策与海外风险偏好形成对冲，沪深300昨日跌0.29%。观察低开承接、市场宽度与权重成长同步性，避免将权重独涨视为全面修复。"
+    },
+    {
+      "sector": "出口制造",
+      "bias": "mixed",
+      "reason": "今日贸易数据待公布，人民币及澳元早间波动提示汇率敞口差异。关注订单、套保和运输成本，不以单一汇率推断全部出口利润。"
+    },
+    {
+      "sector": "新能源",
+      "bias": "watch",
+      "reason": "国内稳增长方向可能支持需求，但海外利率不确定性影响融资成本。观察销量、项目订单及价格竞争，尚无新增行业盈利证据。"
+    },
+    {
+      "sector": "有色金属",
+      "bias": "mixed",
+      "reason": "黄金期货快照上涨而原油下跌，避险与工业需求可能分化。关注美元、利率及工业金属库存，不将贵金属走势外推至整个有色行业。"
+    },
+    {
+      "sector": "稀土",
+      "bias": "watch",
+      "reason": "未核实新增稀土政策或磁材订单，观察报价、出口许可与下游需求。稀土永磁为已批准代理观察，不等于完整稀土行业。"
+    },
+    {
+      "sector": "光通信",
+      "bias": "mixed",
+      "reason": "前一交易日光通信承压，海外AI估值风险仍在。观察高速互联订单及服务器链联动，若仅少数龙头反弹而成交不足则谨慎。"
+    }
+  ],
+  "risks": [
+    "全球央行决议尚未公布，利率与美元可能反转。",
+    "海外科技企业披露风险不等于全行业订单下降。",
+    "国内政策规模与实施细节仍待确认。",
+    "贸易数据尚未公布，出口行业需区分汇率与订单。",
+    "商品日线观测与正式结算口径不同。"
+  ],
+  "uncertainty": "high",
+  "evidence_urls": [
+    "https://apnews.com/article/d6b55f296c12d0c2611bacf28426635b",
+    "https://www.ft.com/content/d444a055-9470-40ce-9c34-270a86f2efe4",
+    "https://www.reuters.com/business/energy/oil-slips-third-session-concerns-about-rising-supplies-us-economy-2026-12-07/",
+    "https://www.reuters.com/world/india/gold-retreats-over-two-week-high-fed-decision-focus-2026-12-07/",
+    "https://www.newsquawk.com/daily/5892-week-in-focus-december-7-11th-2026-fomc-us-cpi-rba-rbnz-snb-boc-and-uk-gdp",
+    "https://www.ajupress.com/view/20261207161270297"
+  ]
+}
