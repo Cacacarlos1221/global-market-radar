@@ -5,6 +5,7 @@ import json
 import os
 from datetime import datetime, time, timezone
 from pathlib import Path
+from urllib.request import Request, urlopen
 from zoneinfo import ZoneInfo
 from .morning_audit import audit
 from .pipeline import ROOT
@@ -54,13 +55,42 @@ def inspect(day, root=ROOT, now=None):
         result["forecast_state"] != "FROZEN")
     return result
 
+def check_pages(result, root, day):
+    """Compare public Pages bytes to the exact committed HTML, fail closed."""
+    if result["stage"] != "REPOSITORY_READY":
+        return
+    base = "https://cacacarlos1221.github.io/global-market-radar/"
+    checks = {}
+    for key, rel in (("home", "index.html"), ("dated", f"reports/{day[:4]}/{day[5:7]}/{day}.html")):
+        expected = sha(root / rel)
+        try:
+            req = Request(base + rel + "?gmr=" + str(int(datetime.now(timezone.utc).timestamp())),
+                          headers={"User-Agent": "GMR delivery watchdog", "Cache-Control": "no-cache"})
+            with urlopen(req, timeout=15) as response:
+                body = response.read(4_000_001)
+                if len(body) > 4_000_000:
+                    raise ValueError("page exceeds verification limit")
+                actual = hashlib.sha256(body).hexdigest()
+                checks[key] = {"http": response.status, "expected_sha256": expected,
+                               "actual_sha256": actual, "matches": response.status == 200 and actual == expected}
+        except Exception as exc:
+            checks[key] = {"matches": False, "error": str(exc)[:300]}
+    result["pages_checks"] = checks
+    result["pages_http_verified"] = all(x["matches"] for x in checks.values())
+
 def main():
     p = argparse.ArgumentParser()
     p.add_argument("--date", required=True)
     p.add_argument("--output", type=Path, required=True)
     p.add_argument("--enforce-deadline", action="store_true")
+    p.add_argument("--check-pages", action="store_true")
     args = p.parse_args()
     result = inspect(args.date)
+    if args.check_pages:
+        check_pages(result, ROOT, args.date)
+    result["delivery_status"] = ("FAILED" if result["stage"] != "REPOSITORY_READY" else
+        "COMPLETE" if result["report_status"] == "COMPLETE" and result["pages_http_verified"] and
+        (result["forecast_state"] == "FROZEN" or datetime.fromisoformat(args.date).weekday() >= 5) else "DEGRADED")
     args.output.parent.mkdir(parents=True, exist_ok=True)
     args.output.write_text(json.dumps(result, ensure_ascii=False, indent=2)+"\n", encoding="utf-8")
     print(json.dumps(result, ensure_ascii=False, indent=2))
