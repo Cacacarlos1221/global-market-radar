@@ -23,6 +23,8 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event_name == 'pull_request' && github.sha || 'main' }}
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -32,7 +34,7 @@ jobs:
         if: github.event_name != 'pull_request'
         run: |
           day=$(TZ=Asia/Shanghai date +%F)
-          python -m scripts.morning_delivery --date "$day" --output /tmp/gmr-morning-status.json
+          python -m scripts.morning_delivery --date "$day" --output /tmp/gmr-morning-status.json --check-pages
           echo "### Morning delivery status" >> "$GITHUB_STEP_SUMMARY"
           echo '~~~json' >> "$GITHUB_STEP_SUMMARY"
           cat /tmp/gmr-morning-status.json >> "$GITHUB_STEP_SUMMARY"
@@ -57,7 +59,9 @@ jobs:
             echo "Outside bounded recovery window"
             exit 0
           fi
-          if [[ "$stage" == "WAITING_FACTS" || "$stage" == "WAITING_RELEASE" ]]; then
+          forecast=$(jq -r .forecast_state /tmp/gmr-morning-status.json)
+          weekday=$(TZ=Asia/Shanghai date +%u)
+          if [[ "$stage" == "WAITING_FACTS" || "$stage" == "WAITING_RELEASE" || ( "$stage" == "REPOSITORY_READY" && "$forecast" == "MISSING" && "$weekday" -le 5 ) ]]; then
             active=$(gh run list --workflow daily.yml --branch main --limit 20 --json status --jq '[.[] | select(.status != "completed")] | length')
             if [[ "$active" == "0" ]]; then
               gh workflow run daily.yml --ref main
@@ -76,4 +80,7 @@ jobs:
           fi
           if [[ "$(jq -r .freeze_deadline_missed /tmp/gmr-morning-status.json)" == "true" ]]; then
             echo "::warning::Forecast freeze absent or invalid; verify trading calendar, never backdate"
+          fi
+          if [[ "$(jq -r .stage /tmp/gmr-morning-status.json)" == "REPOSITORY_READY" && "$(jq -r .pages_http_verified /tmp/gmr-morning-status.json)" != "true" ]]; then
+            echo "::warning::Repository ready but public Pages bytes not verified; delivery remains DEGRADED."
           fi
