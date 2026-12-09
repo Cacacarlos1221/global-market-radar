@@ -1,0 +1,86 @@
+name: Morning delivery watchdog
+on:
+  schedule:
+    - cron: '12 0 * * *'
+    - cron: '37 0 * * *'
+    - cron: '5 1 * * *'
+    - cron: '35 1 * * *'
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - 'scripts/morning_delivery.py'
+      - 'tests/test_morning_delivery.py'
+      - '.github/workflows/morning_watchdog.yml'
+permissions:
+  contents: read
+  actions: write
+concurrency:
+  group: morning-delivery-watchdog-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event_name == 'pull_request' && github.sha || 'main' }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Test delivery state machine
+        run: python -m unittest discover -s tests -p test_morning_delivery.py -v
+      - name: Record independent delivery state
+        if: github.event_name != 'pull_request'
+        run: |
+          day=$(TZ=Asia/Shanghai date +%F)
+          python -m scripts.morning_delivery --date "$day" --output /tmp/gmr-morning-status.json --check-pages
+          echo "### Morning delivery status" >> "$GITHUB_STEP_SUMMARY"
+          echo '~~~json' >> "$GITHUB_STEP_SUMMARY"
+          cat /tmp/gmr-morning-status.json >> "$GITHUB_STEP_SUMMARY"
+          echo '~~~' >> "$GITHUB_STEP_SUMMARY"
+      - name: Persist audit snapshot
+        if: always() && github.event_name != 'pull_request'
+        uses: actions/upload-artifact@v4
+        with:
+          name: morning-delivery-${{ github.run_id }}-${{ github.run_attempt }}
+          path: /tmp/gmr-morning-status.json
+          if-no-files-found: warn
+          retention-days: 30
+      - name: Bounded recovery dispatch
+        if: github.event_name == 'schedule' && (github.event.schedule == '12 0 * * *' || github.event.schedule == '37 0 * * *')
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          stage=$(jq -r .stage /tmp/gmr-morning-status.json)
+          now=$(TZ=Asia/Shanghai date +%H%M)
+          if [[ "$now" < "0615" || "$now" > "0920" ]]; then
+            echo "Outside bounded recovery window"
+            exit 0
+          fi
+          forecast=$(jq -r .forecast_state /tmp/gmr-morning-status.json)
+          weekday=$(TZ=Asia/Shanghai date +%u)
+          if [[ "$stage" == "WAITING_FACTS" || "$stage" == "WAITING_RELEASE" || ( "$stage" == "REPOSITORY_READY" && "$forecast" == "MISSING" && "$weekday" -le 5 ) ]]; then
+            active=$(gh run list --workflow daily.yml --branch main --limit 20 --json status --jq '[.[] | select(.status != "completed")] | length')
+            if [[ "$active" == "0" ]]; then
+              gh workflow run daily.yml --ref main
+            else
+              echo "Existing daily workflow active; no duplicate dispatch"
+            fi
+          elif [[ "$stage" == "WAITING_RESEARCH" ]]; then
+            echo "::warning::Facts are ready but independent AI analysis is absent. Research task must consume current snapshot."
+          fi
+      - name: Enforce publication deadline
+        if: github.event_name != 'pull_request'
+        run: |
+          if [[ "$(jq -r .report_deadline_missed /tmp/gmr-morning-status.json)" == "true" || "$(jq -r .stage /tmp/gmr-morning-status.json)" == "INVALID_INPUT" ]]; then
+            echo "::error::Incomplete morning report; inspect persisted audit artifact"
+            exit 1
+          fi
+          if [[ "$(jq -r .freeze_deadline_missed /tmp/gmr-morning-status.json)" == "true" ]]; then
+            echo "::warning::Forecast freeze absent or invalid; verify trading calendar, never backdate"
+          fi
+          if [[ "$(jq -r .stage /tmp/gmr-morning-status.json)" == "REPOSITORY_READY" && "$(jq -r .pages_http_verified /tmp/gmr-morning-status.json)" != "true" ]]; then
+            echo "::warning::Repository ready but public Pages bytes not verified; delivery remains DEGRADED."
+          fi
