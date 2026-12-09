@@ -195,3 +195,13 @@ python -m scripts.close_review --check --date YYYY-MM-DD
 第一次运行事实版脚本仅在当天已存在有效收盘快照且独立GMR研究缺失时创建审计文件；重复运行幂等。`--check`必须同时看`analysis_mode`和`has_independent_research`，不能只看`published`。2026-11-10上午真实历史快照隔离预检的GitHub run： https://github.com/Cacacarlos1221/global-market-radar/actions/runs/42732642043 。
 
 **风险边界**：这层修复能消除**「收盘行情已被GitHub成功采集，但缺研究就连当天页面都没有」**的故障；它不能保证GitHub或ChatGPT定时器绝不延迟，更不能让确定性脚本代替独立可信的新闻研究。实际完整报告仍以正式`data/close_analysis`和Pages验收为准。
+
+
+## 2026-12-09 晨报可靠性加固
+
+- 直接故障证据：12月9日主总控于北京时间08:22:41启动，08:22:55提交采集请求，08:23:11结束，而快照08:23:14才落库；补救任务08:48:40提交分析。不是25分钟模型推理，也不能据此断言GitHub全站故障。
+- daily.yml 只允许main生产写入，执行时检出最新main，原始快照、有效行情、冻结及HTML分阶段提交。中途失败保留已经提交的成果；不得force push或覆盖已有快照和冻结文件。
+- morning_watchdog.yml 独立于GPT执行，北京时间08:12、08:37、09:05、09:35检查；前两轮可在没有活跃daily run时各发一次恢复dispatch。已有快照不会重复采集。缺研究时发出明确WAITING_RESEARCH，不生成假分析或占位首页。
+- scripts.morning_delivery 状态：WAITING_FACTS / WAITING_RESEARCH / WAITING_RELEASE / INVALID_INPUT / REPOSITORY_READY。每轮Actions artifact保留30天，记录事实、订正、分析、冻结文件SHA256、独立发布与冻结检查。daily内的状态是本地工作区检查；watchdog检出main并核验线上首页、日期页HTTP内容SHA256。线上无法确认则为DEGRADED，不以GitHub绿色运行代替上线验收。09:00后仍缺完整仓库报告则工作流明确失败；09:30后缺冻结单列告警，交易日仍需核实。
+- 研究仍由ChatGPT主总控及独立补救任务提供；目前没有另行配置具备可靠检索能力的API worker，因此不能保证在两个研究任务同时失败时自动生成经核验的新闻。不得用无源摘要或模板绕过质量门禁。若未来启用独立API worker，应单独设置凭证、预算和来源核验，接入同一只新增、不覆盖的分析提交契约。
+- 手工验收：`python -m unittest discover -s tests -v`；`python -m scripts.morning_delivery --date YYYY-MM-DD --output /tmp/gmr-status.json --check-pages`；Actions中可下载morning-delivery或morning-state审计JSON。回滚使用Git revert代码提交，不回退或改写已产生的行情、分析、预测记录。
