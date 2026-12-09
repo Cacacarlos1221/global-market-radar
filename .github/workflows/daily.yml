@@ -1,12 +1,13 @@
 name: Daily market data and HTML
 on:
   schedule:
-    - cron: '5 0 * * *'  # 08:05 Beijing: start facts ahead of GPT total controller
-    - cron: '15 0 * * *' # 08:15 Beijing: original safety trigger
-    - cron: '35 0 * * *' # 08:35 Beijing: bounded fallback, idempotent
-    - cron: '5 1 * * *'  # 09:05 Beijing: last pre-open freeze/release guard
+    - cron: '5 0 * * *'  # 08:05 Beijing: facts first
+    - cron: '15 0 * * *'
+    - cron: '35 0 * * *'
+    - cron: '5 1 * * *'  # 09:05 last pre-open guard
   workflow_dispatch:
   push:
+    branches: [main]
     paths:
       - 'data/analysis/**'
       - 'data/requests/**'
@@ -24,23 +25,30 @@ concurrency:
   cancel-in-progress: false
 jobs:
   generate:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 18
     steps:
       - uses: actions/checkout@v4
         with:
+          ref: main
           fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Collect, repair missing quotes, freeze, and publish verified analysis
+      - name: Initialize production date and writer
+        shell: bash
+        run: |
+          echo "REPORT_DATE=$(TZ=Asia/Shanghai date +%Y-%m-%d)" >> "$GITHUB_ENV"
+          echo "DATE_PATH=$(TZ=Asia/Shanghai date +%Y/%m/%Y-%m-%d)" >> "$GITHUB_ENV"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+      - name: Collect and commit durable facts before analysis or rendering
         shell: bash
         run: |
           set -euo pipefail
-          REPORT_DATE=$(TZ=Asia/Shanghai date +%Y-%m-%d)
-          REPORT_PATH="data/daily/$(TZ=Asia/Shanghai date +%Y/%m/%Y-%m-%d).json"
-          ANALYSIS_PATH="data/analysis/$(TZ=Asia/Shanghai date +%Y/%m/%Y-%m-%d).json"
           HOUR=$(TZ=Asia/Shanghai date +%H%M)
+          REPORT_PATH="data/daily/$DATE_PATH.json"
           if [[ "$HOUR" < "0615" ]]; then
             echo "SKIP: before 06:15 Beijing; US regular session may still be open."
             exit 0
@@ -50,37 +58,100 @@ jobs:
             exit 0
           fi
           if [ ! -f "$REPORT_PATH" ]; then
-            echo "No today's snapshot: collect fact layer without incomplete HTML"
             python -m scripts.pipeline --collect-only --date "$REPORT_DATE"
+            # Save sealed raw facts immediately, even if later enrichment fails.
+            git add -A -- data
+            if ! git diff --cached --quiet; then
+              git commit -m "data: morning raw facts $REPORT_DATE"
+              git pull --rebase origin main
+              git push origin HEAD:main
+            fi
           fi
-          # Original daily snapshot remains sealed. Recover missing core quotes in
-          # separate versioned supplements. Do not render until analysis exists.
           python -m scripts.backfill_missing --date "$REPORT_DATE"
           python -m scripts.recover_us_close --date "$REPORT_DATE"
-          # Always archive complete corrected research facts, even without AI analysis.
           python -m scripts.curate_data
-          if [ -f "$REPORT_PATH" ] && [ -f "$ANALYSIS_PATH" ]; then
-            # Preserve existing freezes; never freeze a new forecast on unclosed US index bars.
-            if python -c 'import json,sys; from pathlib import Path; from scripts.pipeline import with_supplements; q=with_supplements(json.loads(Path(sys.argv[1]).read_text()))["quotes"]; sys.exit(any(x.get("category")=="us_index" and x.get("value_kind")=="daily_bar_live" for x in q))' "$REPORT_PATH"; then
-              python -m scripts.close_review --freeze-only --date "$REPORT_DATE"
-            else
-              echo "DEGRADED: US close not recovered; no new forecast freeze."
-            fi
-            python -m scripts.pipeline --render-only
-            python -m scripts.release_check --date "$REPORT_DATE"
-            python -m scripts.morning_audit --date "$REPORT_DATE" --require-published
-          else
-            echo "PENDING: collecting or awaiting verified AI analysis; no partial HTML published."
-          fi
-      - name: Validate regression tests
-        run: python -m unittest discover -s tests -v
-      - name: Commit generated artifacts
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A -- index.html reports data
+          git add -A -- data
           if ! git diff --cached --quiet; then
-            git commit -m "data: refresh market radar artifacts"
+            git commit -m "data: morning effective facts $REPORT_DATE"
             git pull --rebase origin main
             git push origin HEAD:main
+          fi
+          # A concurrent research task may have committed during fact collection.
+          git pull --ff-only origin main
+      - name: Freeze valid prediction independently of HTML generation
+        shell: bash
+        run: |
+          set -euo pipefail
+          REPORT_PATH="data/daily/$DATE_PATH.json"
+          ANALYSIS_PATH="data/analysis/$DATE_PATH.json"
+          FORECAST_PATH="data/forecasts/$DATE_PATH.json"
+          if [[ ! -f "$REPORT_PATH" || ! -f "$ANALYSIS_PATH" ]]; then
+            echo "::notice::WAITING_RESEARCH or WAITING_FACTS; no partial HTML or freeze."
+            exit 0
+          fi
+          python -c 'import json,sys; from pathlib import Path; from scripts.render import validate_analysis; validate_analysis(json.loads(Path(sys.argv[1]).read_text()))' "$ANALYSIS_PATH"
+          if python -c 'import json,sys; from pathlib import Path; from scripts.pipeline import with_supplements; q=with_supplements(json.loads(Path(sys.argv[1]).read_text()))["quotes"]; sys.exit(any(x.get("category")=="us_index" and x.get("value_kind")=="daily_bar_live" for x in q))' "$REPORT_PATH"; then
+            python -m scripts.close_review --freeze-only --date "$REPORT_DATE"
+            if [ -f "$FORECAST_PATH" ]; then
+              git add -- "$FORECAST_PATH"
+              if ! git diff --cached --quiet; then
+                git commit -m "data: freeze pre-open forecast $REPORT_DATE"
+                git pull --rebase origin main
+                git push origin HEAD:main
+              fi
+            fi
+          else
+            echo "::warning::US close not recovered; no new forecast freeze."
+          fi
+      - name: Render and validate only when today's analysis exists
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [[ ! -f "data/daily/$DATE_PATH.json" || ! -f "data/analysis/$DATE_PATH.json" ]]; then
+            echo "::notice::WAITING_RESEARCH or WAITING_FACTS; no partial HTML published."
+            exit 0
+          fi
+          python -m scripts.pipeline --render-only
+          python -m scripts.release_check --date "$REPORT_DATE"
+          python -m scripts.morning_audit --date "$REPORT_DATE" --require-published
+      - name: Validate regression tests
+        run: python -m unittest discover -s tests -v
+      - name: Commit validated publication
+        shell: bash
+        run: |
+          set -euo pipefail
+          git add -A -- index.html reports
+          if ! git diff --cached --quiet; then
+            git commit -m "data: publish morning report $REPORT_DATE"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
+      - name: Record delivery state even on error
+        if: always()
+        shell: bash
+        run: |
+          day="${REPORT_DATE:-$(TZ=Asia/Shanghai date +%F)}"
+          python -m scripts.morning_delivery --date "$day" --output /tmp/gmr-morning-status.json
+          echo '### Morning delivery state (not a Pages attestation)' >> "$GITHUB_STEP_SUMMARY"
+          echo '~~~json' >> "$GITHUB_STEP_SUMMARY"
+          cat /tmp/gmr-morning-status.json >> "$GITHUB_STEP_SUMMARY"
+          echo '~~~' >> "$GITHUB_STEP_SUMMARY"
+      - name: Preserve run audit
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: morning-state-${{ github.run_id }}-${{ github.run_attempt }}
+          path: /tmp/gmr-morning-status.json
+          if-no-files-found: warn
+          retention-days: 30
+      - name: Enforce report deadline
+        if: always()
+        run: |
+          if [[ ! -f /tmp/gmr-morning-status.json ]]; then
+            echo "::error::Delivery state missing"
+            exit 1
+          fi
+          if [[ "$(jq -r .report_deadline_missed /tmp/gmr-morning-status.json)" == "true" || "$(jq -r .stage /tmp/gmr-morning-status.json)" == "INVALID_INPUT" ]]; then
+            echo "::error::Morning report incomplete; inspect durable audit"
+            exit 1
           fi
