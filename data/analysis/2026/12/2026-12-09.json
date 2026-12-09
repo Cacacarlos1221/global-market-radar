@@ -1,0 +1,168 @@
+{
+  "report_date": "2026-12-09",
+  "generated_at_utc": "2026-12-09T00:48:38.634Z",
+  "market_summary": "北京时间08:23:14采集。美元人民币6.66280（-0.11%）、澳元人民币4.38940（-0.08%）为早间观测，澳元美元0.658025（+0.0038%）。12月8日美股收盘纳指24026.11（+0.84%）、标普7257.08（+0.48%）、道指50738.80（+0.63%），与公开收评一致。上证3639.59（+1.08%）、沪深300 4013.84（+0.49%）。美元指数104.753（+0.11%）、布伦特90.63（+0.82%）、黄金3780.70（-0.11%）为快照日线口径。十年美债收益率指数5.004%，相对参考值持平；路透报道收益率4.996%，观察口径不同。",
+  "news_digest": {
+    "overview": "今日主线是海外科技股修复、国内出口需求与全球利率风险的对冲。美股反弹但小盘及部分AI企业未同步走强，中国贸易顺差接近年度纪录，澳洲联储暂停加息却仍警惕通胀，中东能源风险亦可能增加成本压力。美联储决议尚未公布，需区分已发生事实与市场预期，以成交承接、订单和汇率验证修复持续性。",
+    "items": [
+      {
+        "title": "美股科技反弹但内部仍分化",
+        "summary": "12月8日美股结束连续两日科技抛售后的部分跌势，微软和苹果带动主要指数回升，但部分人工智能相关企业仍下跌，小盘股指数亦未同步上涨。纳指上涨0.84%，标普上涨0.48%，显示修复尚非全面扩散。",
+        "market_impact": "对国内算力及光通信形成情绪缓冲，但海外个股分化意味着不能直接推断订单恢复。若科技龙头成交放大且上涨范围扩散，修复更可信；反之仍需防范短线反弹结束。",
+        "importance": "high",
+        "source_ids": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "title": "美联储决议前利率风险",
+        "summary": "12月8日美联储开始为期两天的政策会议，路透报道市场普遍预期加息25基点，尽管就业数据偏弱。政策决定及未来利率路径仍未公布，投资者需要同时衡量通胀压力和就业放缓，而非把预期当成既成事实。",
+        "market_impact": "若政策路径较预期更紧，美元和实际融资成本可能上升，压制成长估值及新兴市场风险偏好；若指引缓和则有利于估值修复。关注美债收益率与美元同步变化。",
+        "importance": "high",
+        "source_ids": [
+          "S2",
+          "S5"
+        ]
+      },
+      {
+        "title": "澳洲联储暂停加息",
+        "summary": "澳洲联储12月8日正式宣布维持现金利率目标4.85%，声明指出能源及其他商品成本、国内产能约束和科技产品需求仍带来通胀压力。央行预计通胀在2027年大部分时间仍偏高，暂停并非确认宽松周期开始。",
+        "market_impact": "澳元及澳洲需求敏感资产面临利差和增长预期双重影响。对中国资源出口链和进口成本的影响取决于实际汇率、商品需求与企业套保，不能将暂停加息直接理解为需求回升。",
+        "importance": "high",
+        "source_ids": [
+          "S3"
+        ]
+      },
+      {
+        "title": "中国贸易顺差接近年度纪录",
+        "summary": "12月8日公开报道显示，中国前11个月货物贸易顺差约1.16万亿美元，接近2025年全年1.19万亿美元，全球人工智能投资需求为部分出口提供支撑。该数字为累计口径，不能等同于单月出口增速或所有行业订单。",
+        "market_impact": "电子及设备出口链可能获得需求预期支撑，但贸易顺差并不直接代表企业利润改善。需观察出口结构、价格、贸易限制及人民币变化，避免把科技相关出口增长外推至传统制造。",
+        "importance": "high",
+        "source_ids": [
+          "S4"
+        ]
+      },
+      {
+        "title": "中东能源供应风险再现",
+        "summary": "12月8日路透报道沙特天然气设施遭袭后国际油价回升，布伦特结算约90.75美元。仓库近月期货日线观测为90.63美元、上涨0.82%，两者时间及口径不同，不能混作同一结算报价。",
+        "market_impact": "能源供应风险可能支撑油气上游并提高运输、航空和化工成本，同时增加通胀压力。若供应未实际中断或需求走弱，风险溢价可能回吐；关注后续供应公告及油价持续性。",
+        "importance": "high",
+        "source_ids": [
+          "S2"
+        ]
+      }
+    ]
+  },
+  "news_sources": [
+    {
+      "id": "S1",
+      "publisher": "AP",
+      "title": "How major US stock indexes fared Tuesday 12/8/2026",
+      "url": "https://apnews.com/article/6070d27fec8b7d8d78c399395771e57e",
+      "published_at_utc": null,
+      "verification": "已核对公开检索返回的报道内容及日期；未取得精确发布时间保留null"
+    },
+    {
+      "id": "S2",
+      "publisher": "Reuters",
+      "title": "Stocks rise along with tech shares; US dollar up before Fed decision",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-08/",
+      "published_at_utc": null,
+      "verification": "已核对公开检索返回的报道内容及日期；未取得精确发布时间保留null"
+    },
+    {
+      "id": "S3",
+      "publisher": "RBA",
+      "title": "Statement by the Monetary Policy Board: Monetary Policy Decision",
+      "url": "https://www.rba.gov.au/media-releases/2026/mr-26-33.html",
+      "published_at_utc": "2026-12-08T03:30:00Z",
+      "verification": "已核对公开检索返回的报道内容及日期；未取得精确发布时间保留null"
+    },
+    {
+      "id": "S4",
+      "publisher": "CEO.com.pl",
+      "title": "China nears another record trade surplus as AI boom drives exports",
+      "url": "https://ceo.com.pl/en/china-trade-surplus-ai-semiconductor-exports-november-2026/",
+      "published_at_utc": null,
+      "verification": "已核对公开检索返回的报道内容及日期；未取得精确发布时间保留null"
+    },
+    {
+      "id": "S5",
+      "publisher": "Reuters",
+      "title": "Morning Bid: Failure to launch",
+      "url": "https://www.reuters.com/commentary/reuters-open-interest/global-markets-view-usa-2026-12-08/",
+      "published_at_utc": null,
+      "verification": "已核对公开检索返回的报道内容及日期；未取得精确发布时间保留null"
+    }
+  ],
+  "a_share_bias": "mixed",
+  "a_share_outlook": "今日倾向震荡修复但不追认全面反转。昨日国内宽基上涨、隔夜美股反弹及科技出口需求提供正面情绪，然而海外科技内部仍分化，美联储加息预期和能源成本构成约束。若高开后成交额较昨日同期扩大、上涨家数扩散且科技与券商同步走强，修复持续性较高；若高开缩量、港股科技转弱或美元走强，警惕冲高回落；若低开但沪深300企稳且成长相对强度改善，可观察承接。开盘后30至60分钟比较成交额、市场宽度、宽基与行业相对表现及人民币变化，贸易顺差不直接等于盈利增长，央行预期也不等于已公布决议。",
+  "a_share_sectors": [
+    {
+      "sector": "半导体",
+      "bias": "mixed",
+      "reason": "海外科技反弹与中国科技出口需求提供情绪支持，但个股分化及利率风险仍在。观察设备、设计龙头相对宽基强弱和实际订单，缩量反弹不足以确认景气反转。"
+    },
+    {
+      "sector": "AI服务器",
+      "bias": "mixed",
+      "reason": "科技出口与海外科技反弹改善预期，但算力投资回报仍需验证。观察整机、供电及散热链成交同步性，液冷代理指数不能代表整个服务器产业。"
+    },
+    {
+      "sector": "存储芯片",
+      "bias": "watch",
+      "reason": "科技产品需求可能支撑存储采购，但尚未核实新增现货价格和库存数据。观察报价、客户采购与库存周期，避免仅凭纳指反弹判断盈利改善。"
+    },
+    {
+      "sector": "券商",
+      "bias": "mixed",
+      "reason": "昨日上证上涨1.08%，市场风险偏好有所修复，若成交额和上涨家数同步扩张，交易业务预期可能改善；若权重独涨或缩量则持续性不足。"
+    },
+    {
+      "sector": "宽基指数",
+      "bias": "mixed",
+      "reason": "昨日沪深300上涨0.49%，海外指数反弹提供缓冲，但美联储决议临近。观察权重与成长同步性、成交额和市场宽度，防范高开后承接不足。"
+    },
+    {
+      "sector": "出口制造",
+      "bias": "mixed",
+      "reason": "累计贸易顺差接近纪录，科技出口需求形成支持，但汇率和贸易限制影响利润兑现。观察新增订单、出口价格与套保成本，区分行业结构差异。"
+    },
+    {
+      "sector": "新能源",
+      "bias": "watch",
+      "reason": "海外利率偏紧可能抬高项目融资成本，国内需求尚无新增行业证据。观察终端销量、项目招标及价格竞争，油价上涨不必然转化为新能源订单。"
+    },
+    {
+      "sector": "有色金属",
+      "bias": "mixed",
+      "reason": "油价回升而黄金快照微跌，能源通胀和利率预期可能分化。关注美元、美债及工业金属库存，不能把能源供应风险直接外推至全部金属需求。"
+    },
+    {
+      "sector": "稀土",
+      "bias": "watch",
+      "reason": "科技制造需求可能支持磁材，但未核实新增出口许可或订单。观察稀土报价、磁材采购与政策变化，稀土永磁代理指数不代表完整产业链。"
+    },
+    {
+      "sector": "光通信",
+      "bias": "mixed",
+      "reason": "海外科技股反弹有利于高速互联估值，但部分AI企业仍弱。关注光模块订单、服务器链联动及成交承接，若仅少数龙头上涨则警惕回落。"
+    }
+  ],
+  "risks": [
+    "美联储决议及政策路径尚未公布。",
+    "科技反弹内部不均衡，订单尚需验证。",
+    "中东能源供应风险可能推升成本及通胀。",
+    "贸易顺差累计口径不能代表单月行业利润。",
+    "商品及美债不同来源观察时间不一致。"
+  ],
+  "uncertainty": "high",
+  "evidence_urls": [
+    "https://apnews.com/article/6070d27fec8b7d8d78c399395771e57e",
+    "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-08/",
+    "https://www.rba.gov.au/media-releases/2026/mr-26-33.html",
+    "https://ceo.com.pl/en/china-trade-surplus-ai-semiconductor-exports-november-2026/",
+    "https://www.reuters.com/commentary/reuters-open-interest/global-markets-view-usa-2026-12-08/"
+  ]
+}
