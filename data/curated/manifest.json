@@ -1,13 +1,13 @@
 {
-  "daily_files": 36,
+  "daily_files": 37,
   "dataset_type": "curated_history_manifest",
   "history_csv": "data/curated/history/quotes.csv",
-  "price_usable_rows": 431,
+  "price_usable_rows": 443,
   "primary_key": [
     "report_date",
     "asset_key"
   ],
-  "quote_rows": 432,
+  "quote_rows": 444,
   "raw_history_unchanged": true,
   "report_dates": [
     "2026-11-03",
@@ -45,9 +45,10 @@
     "2026-12-05",
     "2026-12-06",
     "2026-12-07",
-    "2026-12-08"
+    "2026-12-08",
+    "2026-12-09"
   ],
-  "return_usable_rows": 419,
+  "return_usable_rows": 431,
   "schema_version": "1.0",
   "source_corrected_rows": 5,
   "supplemented_rows": 1
