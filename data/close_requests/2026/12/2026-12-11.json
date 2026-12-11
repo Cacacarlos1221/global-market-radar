@@ -1,0 +1,6 @@
+{
+  "report_date": "2026-12-11",
+  "requested_at_utc": "2026-12-11T08:24:54.941Z",
+  "requested_by": "chatgpt_close_rescue",
+  "reason": "Same-day close absent on repeated read; schedule listing unavailable; bounded recovery"
+}
