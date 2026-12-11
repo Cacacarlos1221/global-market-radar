@@ -8,7 +8,8 @@ import hashlib
 import json
 from datetime import datetime, timezone
 from pathlib import Path
-from .close_review import ROOT, data_path, effective_close, load_json, usable_close_research
+from .close_review import (DIRECTIONAL_BIASES, ROOT, data_path, effective_close,
+                           load_json, normalize_bias, usable_close_research)
 from .pipeline import dump_json
 
 REPORT_TYPE = "GMR_deterministic_facts_only_fallback"
@@ -52,7 +53,7 @@ def factual_review(day, root=ROOT, clock=None):
         return None
     now = (clock or datetime.now(timezone.utc)).astimezone(timezone.utc)
     benchmark_pct = bench.get("change_pct") if valid_quote(bench, day) else None
-    directional = sum(g.get("bias") in ("positive", "negative") for g in groups)
+    directional = sum(normalize_bias(g.get("bias")) in DIRECTIONAL_BIASES for g in groups)
     scored = [g for g in groups if isinstance(g.get("direction_hit"), bool)]
     hits = sum(g["direction_hit"] is True for g in scored)
     observed = sum(any(valid_quote(c.get("quote"), day) for c in g.get("components", [])) for g in groups)

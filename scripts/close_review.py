@@ -17,6 +17,22 @@ SECTOR_FIELDS = "f12,f14,f3,f2"
 STOCK_FIELDS = "f12,f13,f14,f3,f2"
 BIAS_VALUES = {"positive", "negative", "mixed", "watch", "neutral"}
 
+DIRECTIONAL_BIASES = ("positive", "negative")
+
+
+def normalize_bias(value):
+    if isinstance(value, str):
+        return {"bullish": "positive", "bearish": "negative"}.get(value, value)
+    return value
+
+
+def direction_hit(bias, move):
+    bias = normalize_bias(bias)
+    if bias not in DIRECTIONAL_BIASES or move is None or move == 0:
+        return None
+    return move > 0 if bias == "positive" else move < 0
+
+
 def data_path(root, folder, day):
     return root / "data" / folder / day[:4] / day[5:7] / (day + ".json")
 
@@ -425,8 +441,7 @@ def collect_close(day, root=ROOT, now=None):
             x["quote"].get("status") == "ok" and not x["is_proxy"] for x in components)
         move = round(sum(x["quote"]["change_pct"] for x in components) / len(components), 4) if eligible else None
         bias = str(entry["bias"]).lower()
-        hit = ((move > 0 if bias == "positive" else move < 0)
-               if frozen and eligible and move != 0 and bias in ("positive", "negative") else None)
+        hit = direction_hit(bias, move) if frozen and eligible else None
         groups.append({"sector": entry["sector"], "bias": bias, "reason": entry["reason"],
                        "components": components, "aggregated_change_pct": move,
                        "excess_vs_csi300_pct": round(move - benchmark["change_pct"], 4)
@@ -537,13 +552,11 @@ def enrich_close(day, root=ROOT):
             and c["quote"].get("market_date") == day for c in components)
         move = round(sum(c["quote"]["change_pct"] for c in components) / len(components), 4) if eligible else None
         benchmark = candidate.get("benchmark", {}).get("quote", {})
-        bias = group.get("bias")
         group["aggregated_change_pct"] = move
         group["excess_vs_csi300_pct"] = (round(move - benchmark["change_pct"], 4)
             if move is not None and benchmark.get("status") == "ok" and benchmark.get("market_date") == day else None)
-        group["direction_hit"] = ((move > 0 if bias == "positive" else move < 0)
-            if candidate.get("forecast_sha256") and move is not None and move != 0
-            and bias in ("positive", "negative") else None)
+        group["direction_hit"] = (direction_hit(group.get("bias"), move)
+                                  if candidate.get("forecast_sha256") else None)
         group["evaluation"] = ("directional" if group["direction_hit"] is not None else
                                "unfrozen_observation" if not candidate.get("forecast_sha256") else "not_scorable")
     if not recovered:
