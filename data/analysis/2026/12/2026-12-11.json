@@ -1,0 +1,188 @@
+{
+  "report_date": "2026-12-11",
+  "generated_at_utc": "2026-12-11T00:22:40.103Z",
+  "market_summary": "北京时间08:13:48采集，美元人民币6.67760（+0.0494%）、澳元人民币4.34170（-1.0819%）均为12月10日市场日期的观测。12月10日纳指23334.34（-3.03%）、标普7046.57（-2.91%）、道指49148.59（-3.13%），与美联社正式收盘一致。上证3635.07为12月9日滞后值，不用于昨日走势判断；沪深300为12月10日4016.95，缺参考收盘及涨跌幅。美元指数105.697（+1.00%）、布伦特89.34（-0.40%）、黄金3689.20（-2.96%）为日线快照，十年美债收益率指数4.929%，较参考值下降0.8基点。澳元美元0.649730（-1.57%）为12月11日早间观测。美元走强与美股下跌符合紧缩预期及风险偏好下降的解释，但不构成单一因果证明。",
+  "news_digest": {
+    "overview": "隔夜市场呈现国内政策支持与海外风险资产下跌的明显对冲。中央经济工作会议明确来年扩大需求和稳定经济的方向，美国通胀仍高、进一步加息预期压制全球估值，AI数据中心融资延期与定制芯片需求增长并存。美股跌势广泛、美元走强，国内政策能否形成有效承接需要成交与订单验证；上证滞后及沪深300收益率缺失限制历史宽基判断。",
+    "items": [
+      {
+        "title": "中央经济工作会议部署2027年",
+        "summary": "12月9日至10日中央经济工作会议在北京召开，明确来年经济工作安排，强调稳增长、结构调整与风险防范。会议释放继续扩大国内需求、保持财政支持和适度宽松货币政策的信号，具体预算规模及执行节奏仍待后续公布。",
+        "market_impact": "国内政策有望缓冲海外风险偏好下降，对消费、设备更新和内需相关企业形成预期支持。但政策方向并非即时利润，需观察财政资金落地、终端需求和成交扩散，防止高开后兑现回落。",
+        "source_ids": [
+          "S1",
+          "S5"
+        ],
+        "importance": "high"
+      },
+      {
+        "title": "美国通胀仍高，紧缩预期延续",
+        "summary": "12月10日公布的美国11月消费者价格指数同比上涨3.7%，环比下降0.1%，与路透调查预期一致。汽油价格下降带来月度缓解，但年度通胀仍高，前一日美联储加息后，市场继续评估未来融资条件。",
+        "market_impact": "通胀未明显低于预期，难以消除进一步加息风险，美元走强可能压制新兴市场资金和成长估值。若后续需求放缓使收益率下降，部分压力可缓解，需结合美元和债券而非单看CPI。",
+        "source_ids": [
+          "S2",
+          "S7"
+        ],
+        "importance": "high"
+      },
+      {
+        "title": "美股广泛下跌，风险偏好恶化",
+        "summary": "12月10日美股三大指数均下跌约3%，标普500绝大多数成分股收低，跌势并非集中于单一科技公司。美联储未来利率路径及AI投资回报担忧共同影响市场，宽基下跌与避险需求上升同时出现。",
+        "market_impact": "对A股开盘情绪形成外部压力，尤其是高估值及海外映射较强的行业；国内政策可能形成对冲，但若低开后成交放大而上涨家数仍少，说明承接不足，不能把政策利好直接等同于指数上涨。",
+        "source_ids": [
+          "S3",
+          "S6"
+        ],
+        "importance": "high"
+      },
+      {
+        "title": "AI项目融资与芯片需求出现分化",
+        "summary": "12月10日路透报道，英伟达支持的Nscale暂缓美国西弗吉尼亚州数据中心建设以筹措融资；与此同时博通上调2027财年AI半导体收入预期。两项消息反映终端项目资金约束与部分定制芯片需求并存。",
+        "market_impact": "服务器、供电、散热及光通信的订单兑现取决于项目资金和建设进度，不能仅依靠总资本开支预测。定制芯片需求较强提供结构性缓冲，但若项目延期扩大，设备供应商收入确认可能推迟。",
+        "source_ids": [
+          "S4"
+        ],
+        "importance": "high"
+      },
+      {
+        "title": "中国强调贸易更加平衡",
+        "summary": "12月10日路透根据中央经济工作会议消息报道，中国将推动贸易更加平衡并加强国内需求和进口。该方向出现在中美贸易关系仍需进一步协调的背景下，不能据此确认新增关税减免或具体双边协议已生效。",
+        "market_impact": "出口企业需同时评估海外需求、贸易政策及汇率变化，扩大进口和内需有助于降低单一外部需求依赖。关注正式贸易安排和企业订单，若海外需求走弱，汇率折算收益未必能弥补销量压力。",
+        "source_ids": [
+          "S5",
+          "S1"
+        ],
+        "importance": "high"
+      }
+    ]
+  },
+  "news_sources": [
+    {
+      "id": "S1",
+      "publisher": "新华社/中国政府网",
+      "title": "中央经济工作会议在北京举行",
+      "url": "https://big5.www.gov.cn/gate/big5/www.gov.cn/yaowen/liebiao/202612/content_7088335.htm",
+      "published_at_utc": "2026-12-10T10:09:00Z",
+      "verification": "已核对公开报道内容及日期，未取得精确发布时间保留null"
+    },
+    {
+      "id": "S2",
+      "publisher": "Reuters",
+      "title": "Wall St set to open lower after inflation data fuels rate-hike bets",
+      "url": "https://www.fidelity.com/news/article/us-markets/202612100907RTRSNEWSCOMBINED_L4N47L0WO_1",
+      "published_at_utc": "2026-12-10T14:07:00Z",
+      "verification": "已核对公开报道内容及日期，未取得精确发布时间保留null"
+    },
+    {
+      "id": "S3",
+      "publisher": "AP",
+      "title": "How major US stock indexes fared Thursday 12/10/2026",
+      "url": "https://apnews.com/article/e236400c210bfe20ab0fd642a35c89a8",
+      "published_at_utc": null,
+      "verification": "已核对公开报道内容及日期，未取得精确发布时间保留null"
+    },
+    {
+      "id": "S4",
+      "publisher": "Reuters",
+      "title": "Wall St tumbles almost 3% as AI fears jolt tech, more rate hikes seen",
+      "url": "https://www.marketscreener.com/news/wall-st-tumbles-almost-3-as-ai-fears-jolt-tech-more-rate-hikes-seen-ce7850d8db80ff25",
+      "published_at_utc": "2026-12-10T19:50:00Z",
+      "verification": "已核对公开报道内容及日期，未取得精确发布时间保留null"
+    },
+    {
+      "id": "S5",
+      "publisher": "Reuters",
+      "title": "China says it will aim for more balanced trade",
+      "url": "https://www.reuters.com/world/chinese-leaders-pledge-maintain-proper-levels-fiscal-deficit-spending-agenda-2026-12-10/",
+      "published_at_utc": null,
+      "verification": "已核对公开报道内容及日期，未取得精确发布时间保留null"
+    },
+    {
+      "id": "S6",
+      "publisher": "AP",
+      "title": "The S&P 500 sinks 2.9%, and the Dow drops 1,500",
+      "url": "https://apnews.com/article/2a6a615c765132b891b83eb692974919",
+      "published_at_utc": null,
+      "verification": "已核对公开报道内容及日期，未取得精确发布时间保留null"
+    },
+    {
+      "id": "S7",
+      "publisher": "Reuters",
+      "title": "Stocks fall, dollar rises as rate-hike outlook in focus",
+      "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/",
+      "published_at_utc": null,
+      "verification": "已核对公开报道内容及日期，未取得精确发布时间保留null"
+    }
+  ],
+  "a_share_bias": "mixed",
+  "a_share_outlook": "今日倾向偏弱震荡、关注低开修复，国内政策与海外抛售形成对冲。中央经济工作会议提供内需和产业政策预期，但美股三大指数普跌约3%、美元走强及AI项目融资风险压制成长估值。若低开后沪深300企稳、上涨家数扩散且成交承接改善，政策驱动的修复更可信；若低开放量下跌、科技相对宽基持续走弱，则警惕风险扩散。若高开但成交缩量或人民币承压，需防范冲高回落。开盘后30至60分钟比较成交额、市场宽度、科技与内需行业相对表现及汇率。上证滞后、沪深300缺收益率，不以不完整数据推断昨日涨跌；政策方向不代表即时盈利。",
+  "a_share_sectors": [
+    {
+      "sector": "半导体",
+      "bias": "mixed",
+      "reason": "海外芯片股承压而博通提高收入预期，需求分化明显。国产替代及定制芯片有结构机会，但需观察设备、设计龙头相对宽基强弱和真实订单。"
+    },
+    {
+      "sector": "AI服务器",
+      "bias": "bearish",
+      "reason": "数据中心项目融资延期提示建设节奏风险，可能影响整机、供电及散热订单兑现。观察产业链同步承接和项目融资公告，若资金落实则压力可能缓解。"
+    },
+    {
+      "sector": "存储芯片",
+      "bias": "watch",
+      "reason": "AI建设资金约束可能影响新增采购，但未核实存储报价和库存变化。观察现货价格、客户采购及库存去化，不能把单一项目延期外推至整个存储周期。"
+    },
+    {
+      "sector": "券商",
+      "bias": "mixed",
+      "reason": "国内政策预期与海外抛售形成对冲，成交活跃度决定交易业务预期。观察开盘成交、上涨家数及券商相对宽基表现，放量下跌不等于风险偏好修复。"
+    },
+    {
+      "sector": "宽基指数",
+      "bias": "bearish",
+      "reason": "美股普跌构成外部压力，国内政策提供缓冲。沪深300有效快照缺少收益率，上证日期滞后，不能确认昨日宽基方向；关注今日市场宽度及低开承接。"
+    },
+    {
+      "sector": "出口制造",
+      "bias": "mixed",
+      "reason": "美元走强可能改善部分美元收入折算，但海外紧缩及需求风险仍在。贸易平衡方向尚待细则，观察出口订单、价格、客户结构及套保成本。"
+    },
+    {
+      "sector": "新能源",
+      "bias": "mixed",
+      "reason": "海外融资条件偏紧可能压制项目回报，国内扩大需求方向提供缓冲。观察招标、终端销量和海外项目融资，不能仅凭政策表态确认盈利反转。"
+    },
+    {
+      "sector": "有色金属",
+      "bias": "mixed",
+      "reason": "黄金快照下跌约3%，美元走强增加贵金属压力；工业金属仍取决于国内需求及库存。关注美元回落与实际采购，避免把黄金跌势外推至全部金属。"
+    },
+    {
+      "sector": "稀土",
+      "bias": "watch",
+      "reason": "国内产业升级方向可能支撑磁材长期需求，但未核实新增出口许可或采购数据。观察磁材订单、稀土价格及贸易细则，避免把宏观政策直接折算成利润。"
+    },
+    {
+      "sector": "光通信",
+      "bias": "bearish",
+      "reason": "海外数据中心融资延期及光通信相关股票下跌提示估值和订单风险。关注光模块客户订单、资本开支与成交承接，若项目融资恢复则可能出现修复。"
+    }
+  ],
+  "risks": [
+    "美国通胀及后续加息路径可能继续压制成长估值。",
+    "AI数据中心融资延期可能扩散至设备订单。",
+    "国内政策实施规模与节奏尚未明确。",
+    "上证滞后及沪深300收益率缺失限制宽基判断。",
+    "外汇观测时点不同，商品日线不等于独立核实的结算价。"
+  ],
+  "uncertainty": "high",
+  "evidence_urls": [
+    "https://big5.www.gov.cn/gate/big5/www.gov.cn/yaowen/liebiao/202612/content_7088335.htm",
+    "https://www.fidelity.com/news/article/us-markets/202612100907RTRSNEWSCOMBINED_L4N47L0WO_1",
+    "https://apnews.com/article/e236400c210bfe20ab0fd642a35c89a8",
+    "https://www.marketscreener.com/news/wall-st-tumbles-almost-3-as-ai-fears-jolt-tech-more-rate-hikes-seen-ce7850d8db80ff25",
+    "https://www.reuters.com/world/chinese-leaders-pledge-maintain-proper-levels-fiscal-deficit-spending-agenda-2026-12-10/",
+    "https://apnews.com/article/2a6a615c765132b891b83eb692974919",
+    "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/"
+  ]
+}
