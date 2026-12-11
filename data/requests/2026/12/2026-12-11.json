@@ -1,0 +1,6 @@
+{
+  "report_date": "2026-12-11",
+  "requested_at_utc": "2026-12-11T00:13:19.393Z",
+  "requested_by": "chatgpt_scheduled_orchestrator",
+  "reason": "Daily snapshot absent; no active daily workflow found in recent commit runs"
+}
