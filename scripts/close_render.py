@@ -1,6 +1,7 @@
 """盘后可审计 HTML：行情事实、原始预判与后验新闻严格分层。"""
 from datetime import datetime, timezone
 from html import escape
+from .close_review import DIRECTIONAL_BIASES, normalize_bias
 from .render import shell, safe, bias_tag, valid_url, beijing_time
 
 def pct(value, suffix="%"):
@@ -98,7 +99,7 @@ def observation_overview(groups, benchmark, frozen, day=None):
                               pct(change) + "</span>（超额" + pct(extra, "个百分点") + "）")
         value = "；".join(components) if components else "暂无严格对应的当日板块指数"
         rows.append("<tr><td>" + safe(group.get("sector")) + "</td><td>" +
-                    bias_tag(group.get("bias")) + "</td><td>" + value +
+                    bias_tag(normalize_bias(group.get("bias"))) + "</td><td>" + value +
                     "</td><td>" + safe(forecast_verdict(group, frozen)) + "</td></tr>")
     return ('<div class="table-wrap"><table><thead><tr><th>盘前关注主题</th>'
             '<th>冻结标签</th><th>当日板块表现与相对沪深300</th><th>方向评分状态</th>'
@@ -142,7 +143,7 @@ def predicted_card(group, benchmark=None):
                  '<p class="small">此组合不具备完整、同名的可比板块指数（或包含代理主题）；'
                  '不展示虚构的综合涨跌，下面按各子板块分别与沪深300比较。</p>')
     return ('<details open><summary>' + safe(group.get("sector")) + ' ' +
-            bias_tag(group.get("bias")) + ' · ' + status + '</summary>' +
+            bias_tag(normalize_bias(group.get("bias"))) + ' · ' + status + '</summary>' +
             '<div class="card">' + composite + '<p><strong>原始预测理由：</strong>' + safe(group.get("reason")) +
             '</p><p class="small">单个子板块可以独立观察超额涨跌；组合正式方向评分仍按冻结预测和有效指数规则计算。</p>' +
             "".join(parts) + '</div></details>')
@@ -204,7 +205,7 @@ def render_close_report(raw, analysis, prefix="../../"):
     groups = raw.get("predicted_groups", [])
     evaluable = [x for x in groups if x.get("direction_hit") is not None]
     hits = sum(x.get("direction_hit") is True for x in evaluable)
-    directional = sum(x.get("bias") in ("positive", "negative") for x in groups)
+    directional = sum(normalize_bias(x.get("bias")) in DIRECTIONAL_BIASES for x in groups)
     quote = raw.get("benchmark", {}).get("quote", {})
     observable = sum(any(c.get("quote", {}).get("status") == "ok"
                          and c.get("quote", {}).get("market_date") == raw.get("report_date")
