@@ -1,0 +1,166 @@
+{
+  "report_date": "2026-12-12",
+  "generated_at_utc": "2026-12-12T00:29:14.374Z",
+  "market_summary": "北京时间08:03:48采集，原始与有效行情无订正。美元人民币6.68030（+0.0959%）、澳元人民币4.35760（-1.071%）为12月11日观测。美股11日收盘纳指23587.96（+1.0869%）、标普7066.17（+0.2782%）、道指48993.88（-0.3148%），与美联社一致。上证3629.10（-0.6464%）、沪深300 3989.75（-0.6771%）均为11日收盘。美元指数105.493（-0.1675%）、布伦特82.74（-8.2502%）、黄金3753.40（+0.2029%）为供应商日线，原油与公开报道跌幅口径不同，待核对结算。十年美债收益率4.883%，较4.929%下降4.6基点。澳元美元0.652614（+0.515%）标记12日，参考日11日，周末日期及参考口径异常待核，不与澳元人民币直接比较或视为新交易日涨幅。",
+  "news_digest": {
+    "overview": "周末研究主线是油价风险溢价回落、海外科技局部修复与国内政策落实之间的对冲。美股周五反弹并未消除周线损失，算力融资和出口合规仍有约束。中美贸易磋商提供预期但未形成新协议，工信部部署先进制造方向仍待项目兑现。今日A股休市，重点是下周条件观察而非今日开盘预测。",
+    "items": [
+      {
+        "title": "美股止跌但周线仍弱",
+        "summary": "12月11日美股在前一日大跌后分化修复，纳指上涨约1.1%，标普小幅上涨，道指仍下跌。美联社统计三大指数全周均下跌，说明周五的反弹尚未扭转本周风险偏好下降的趋势。",
+        "market_impact": "科技情绪改善可能缓和下周亚洲成长股压力，但宽基与小盘表现不一致，不能确认资金全面回流。观察下周成交广度、债券收益率和科技龙头相对表现，防范反弹后再次调整。",
+        "source_ids": [
+          "S1"
+        ],
+        "importance": "high"
+      },
+      {
+        "title": "原油风险溢价下降",
+        "summary": "12月11日路透报道，美国众议院限制对伊朗战争的投票及以色列总理更替使部分地缘风险溢价消退，布伦特盘中跌至84.72美元。仓库日线为82.74美元，观察时点不同，不将两者视为同一结算价。",
+        "market_impact": "油价下降有望减轻航空、物流和部分化工成本，并缓和通胀预期；上游油气盈利预期则可能承压。政治变化并不保证供应恢复，若运输或产量再次受扰，成本改善可能逆转。",
+        "source_ids": [
+          "S2"
+        ],
+        "importance": "high"
+      },
+      {
+        "title": "AI芯片反弹与融资风险并存",
+        "summary": "12月11日路透盘中报道博通、美光等芯片股反弹，但此前Nscale暂停美国西弗吉尼亚州数据中心建设，引发对算力项目融资的担忧。英伟达出口合规问题亦受到美国议员关注，行业内部仍有明显差异。",
+        "market_impact": "芯片反弹有利于国内算力链情绪，但项目暂停提醒市场关注资本开支兑现、融资成本和客户集中度。服务器及光通信订单仍需实际交付验证，不能将股价反弹直接折算成收入增长。",
+        "source_ids": [
+          "S3"
+        ],
+        "importance": "high"
+      },
+      {
+        "title": "中美贸易磋商前政策信号",
+        "summary": "12月11日路透报道中国提出促进贸易更加平衡，相关表述来自中央经济工作会议。两国领导人预计在迈阿密二十国集团峰会期间讨论延长贸易休战，现有安排将于1月10日到期，尚无已签署的新协议证据。",
+        "market_impact": "若磋商降低关税不确定性，出口制造与跨境供应链预期可能改善；但先进芯片限制及产能争议仍存。观察双方正式文件、实际关税和企业订单，不提前认定贸易风险解除。",
+        "source_ids": [
+          "S4"
+        ],
+        "importance": "high"
+      },
+      {
+        "title": "工信部部署先进制造方向",
+        "summary": "12月11日晚工信部公布党组会议消息，传达中央经济工作会议精神并研究落实举措，强调新型工业化、先进制造业以及制造强国和网络强国建设。该会议是政策落实方向，尚不能据此确认具体企业获得新增补贴或采购。",
+        "market_impact": "先进制造和通信产业可能获得中长期政策预期支持，但实际收益取决于后续项目、预算、招标和技术成熟度。若政策落实速度低于预期，主题交易可能先于基本面兑现而回落。",
+        "source_ids": [
+          "S5"
+        ],
+        "importance": "high"
+      }
+    ]
+  },
+  "news_sources": [
+    {
+      "id": "S1",
+      "publisher": "AP",
+      "title": "How major US stock indexes fared Friday 12/11/2026",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212529439.html",
+      "published_at_utc": "2026-12-11T21:25:00Z",
+      "verification": "已核对公开报道正文及日期；未确认精确时间保留null"
+    },
+    {
+      "id": "S2",
+      "publisher": "Reuters",
+      "title": "US stocks bounce back as oil prices tumble",
+      "url": "https://www.marketscreener.com/news/us-futures-bounce-but-ai-selloff-knocks-asia-and-europe-ce7850d8d188f327",
+      "published_at_utc": "2026-12-11T12:14:00Z",
+      "verification": "已核对公开报道正文及日期；未确认精确时间保留null"
+    },
+    {
+      "id": "S3",
+      "publisher": "Reuters",
+      "title": "Wall St bounces back as oil price slump powers AI recovery",
+      "url": "https://www.marketscreener.com/news/wall-st-bounces-back-as-oil-price-slump-powers-ai-recovery-ce7850d9d98cf726",
+      "published_at_utc": "2026-12-11T17:29:00Z",
+      "verification": "已核对公开报道正文及日期；未确认精确时间保留null"
+    },
+    {
+      "id": "S4",
+      "publisher": "Reuters",
+      "title": "China says it will aim for more balanced trade, as another Trump-Xi meet looms",
+      "url": "https://www.asiaone.com/world/china-says-it-will-aim-more-balanced-trade-another-trump-xi-meet-looms",
+      "published_at_utc": null,
+      "verification": "已核对公开报道正文及日期；未确认精确时间保留null"
+    },
+    {
+      "id": "S5",
+      "publisher": "工信部",
+      "title": "工业和信息化部党组传达学习中央经济工作会议精神",
+      "url": "https://www.miit.gov.cn/xwfb/bldhd/art/2026/art_bbedf3069e654b9ca9d6c62811ccbb9a.html",
+      "published_at_utc": "2026-12-11T13:52:00Z",
+      "verification": "已核对公开报道正文及日期；未确认精确时间保留null"
+    }
+  ],
+  "a_share_bias": "mixed",
+  "a_share_outlook": "今日周六A股休市，不生成当日可评分开盘预测。下周观察方向暂为震荡分化：海外科技修复和油价下降可能缓和风险偏好与成本压力，国内先进制造政策提供结构性支持；但美股周线仍弱，算力融资、贸易谈判及国内宽基下跌构成约束。若下周高开且成交额、上涨家数与科技相对强度同步改善，可观察修复延续；若高开缩量或汇率承压，警惕冲高回落；若低开但沪深300企稳且市场宽度改善，可观察承接。开盘后30至60分钟比较成交额、宽基和行业相对表现。周末后续信息尚未知，本判断不替代周一盘前更新。",
+  "a_share_sectors": [
+    {
+      "sector": "半导体",
+      "bias": "mixed",
+      "reason": "海外芯片股反弹及国内先进制造方向提供情绪支撑，但出口合规风险仍存。下周观察国产设备、设计企业成交相对强度与交付，避免把单日反弹视为景气反转。"
+    },
+    {
+      "sector": "AI服务器",
+      "bias": "mixed",
+      "reason": "数据中心项目暂停暴露融资约束，海外芯片修复提供缓冲。关注整机、供电、散热订单和客户资金安排，若项目延期扩散则需求预期可能下修。"
+    },
+    {
+      "sector": "存储芯片",
+      "bias": "mixed",
+      "reason": "美光盘中反弹改善情绪，但未核实新增存储现货报价及库存。下周观察采购价格和库存去化，若仅股价上涨而订单不变则持续性有限。"
+    },
+    {
+      "sector": "券商",
+      "bias": "watch",
+      "reason": "周五沪深300下跌0.68%，海外宽基分化，交易活跃度尚待恢复。下周观察成交额及上涨家数是否同步增加，缩量反弹不代表交易业务改善。"
+    },
+    {
+      "sector": "宽基指数",
+      "bias": "mixed",
+      "reason": "国内周五两大宽基均下跌，海外科技反弹但周线仍弱。下周观察权重与成长能否同步企稳、汇率及成交是否改善，周末消息可能改变判断。"
+    },
+    {
+      "sector": "出口制造",
+      "bias": "mixed",
+      "reason": "贸易磋商预期可能降低不确定性，但尚无新协议，澳元人民币与美元人民币方向亦不同。观察客户订单、关税细则及套保成本，区分地区敞口。"
+    },
+    {
+      "sector": "新能源",
+      "bias": "watch",
+      "reason": "油价大幅回落可能影响替代能源经济性，但也可能降低物流成本。国内先进制造政策尚待项目细则，观察终端销量、招标及价格竞争。"
+    },
+    {
+      "sector": "有色金属",
+      "bias": "mixed",
+      "reason": "黄金快照小涨、美债收益率回落提供贵金属缓冲，但原油下跌不代表工业金属需求改善。关注美元、库存及实际金属报价，避免跨品种外推。"
+    },
+    {
+      "sector": "稀土",
+      "bias": "watch",
+      "reason": "中美贸易磋商可能影响关键材料采购预期，但尚无新增许可或订单证据。观察正式政策、磁材报价与客户采购，避免将谈判预期当作需求增长。"
+    },
+    {
+      "sector": "光通信",
+      "bias": "mixed",
+      "reason": "先进制造及网络强国方向有长期支撑，但海外算力融资风险仍存。观察运营商资本开支、光模块交付和服务器链成交共振，防范主题先行。"
+    }
+  ],
+  "risks": [
+    "周末地缘局势可能逆转油价跌势。",
+    "算力项目融资及出口合规风险尚未解除。",
+    "贸易磋商未形成新协议。",
+    "澳元美元周末日期及参考口径待核，原油结算口径待核。",
+    "周末新增政策及消息可能改变下周观察方向。"
+  ],
+  "uncertainty": "high",
+  "evidence_urls": [
+    "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212529439.html",
+    "https://www.marketscreener.com/news/us-futures-bounce-but-ai-selloff-knocks-asia-and-europe-ce7850d8d188f327",
+    "https://www.marketscreener.com/news/wall-st-bounces-back-as-oil-price-slump-powers-ai-recovery-ce7850d9d98cf726",
+    "https://www.asiaone.com/world/china-says-it-will-aim-more-balanced-trade-another-trump-xi-meet-looms",
+    "https://www.miit.gov.cn/xwfb/bldhd/art/2026/art_bbedf3069e654b9ca9d6c62811ccbb9a.html"
+  ]
+}
