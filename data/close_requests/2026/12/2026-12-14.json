@@ -1,0 +1,6 @@
+{
+  "report_date": "2026-12-14",
+  "requested_at_utc": "2026-12-14T08:23:17.383Z",
+  "requested_by": "gmr_independent_close_recovery",
+  "reason": "Same-day close and request absent; recent commit schedule run lookup returned no runs."
+}
