@@ -1,0 +1,149 @@
+{
+  "report_date": "2026-12-14",
+  "generated_at_utc": "2026-12-14T00:43:21.868Z",
+  "market_summary": "北京时间08:04:28采集，原始与有效行情一致。12月11日纳指23587.96（+1.0869%）、标普7066.17（+0.2782%）、道指48993.88（-0.3148%）；上证3629.10（-0.6464%）、沪深300 3989.75（-0.6771%）。美元人民币6.68030（+0.0329%）、澳元美元0.652486（+0.4953%）为12月14日供应商早间日线，澳元人民币4.36120（+0.5908%）仍标记12月13日，不能视为同步成交。美元指数105.488（-0.0209%）、布伦特83.17（-1.8875%）、黄金3758.30（+0.39%）为12月13日标记日线，非正式结算。十年美债收益率指数4.883%，较4.929%低4.6基点。海外成长修复与国内宽基走弱并存，不能把周末新闻倒推为周五收盘原因。",
+  "news_digest": {
+    "overview": "周一盘前重点是G20贸易沟通、美国通胀与利率路径、AI商业化回报以及能源价格波动。海外上周五指数分化，国内宽基仍偏弱，市场需要区分贸易会议预期和实际政策、早间报价与正式结算。此次独立核验取得四项事件证据，国内新增政策原文未取得，不将未经核实的消息写成事实。",
+    "items": [
+      {
+        "title": "美联储紧缩预期",
+        "summary": "12月13日明尼阿波利斯联储主席接受CBS采访，重申控制通胀的必要性。此前一周联储已加息25基点，政策制定者仍关注物价压力，不能将近期能源价格回落直接理解为紧缩周期结束。",
+        "market_impact": "美元与实际利率是成长股估值的关键约束。若长债收益率继续回落，科技股可能获得喘息；若通胀数据重新超预期，估值修复容易逆转，人民币及外资风险偏好也需观察。",
+        "source_ids": [
+          "S1"
+        ],
+        "importance": "high"
+      },
+      {
+        "title": "G20贸易谈判进入观察窗口",
+        "summary": "路透12月13日峰会前瞻指出，中美领导人预计讨论延长明年1月10日到期的贸易休战，期限和具体条款尚未确定。关键矿产供应与先进芯片准入仍是谈判背景，会议安排不是已经达成的协议。",
+        "market_impact": "贸易摩擦缓和预期可降低出口企业风险折价，但实际盈利改善取决于关税、许可证和订单。若会谈缺乏明确成果，出口制造、半导体及稀土相关资产可能出现预期回吐。",
+        "source_ids": [
+          "S2"
+        ],
+        "importance": "high"
+      },
+      {
+        "title": "AI盈利兑现仍受关注",
+        "summary": "12月13日彭博市场前瞻指出，尽管上周五美股有所修复，半导体板块全周仍承压，并转述媒体有关AI企业收入目标未达成的报道。该信息属于媒体报道而非审计财务结果，不能直接外推至整个产业。",
+        "market_impact": "算力需求与商业化回报需要分别验证。若客户收入增长无法支撑资本开支，服务器、光通信及存储链估值可能承压；若采购和盈利指引保持稳定，板块可能出现分化修复。",
+        "source_ids": [
+          "S3"
+        ],
+        "importance": "high"
+      },
+      {
+        "title": "油价下行与供应风险并存",
+        "summary": "12月13日彭博前瞻回顾上周五WTI大幅回落；12月11日的彭博报道还指出，年末流动性偏薄与供应过剩预期加剧价格波动，同时中东运输风险仍未消除。今日仓库布伦特为早间日线报价而非结算价。",
+        "market_impact": "能源成本下降可能缓解运输及制造成本压力，并减轻通胀预期，但上游盈利承压。若运输受阻或供应预期逆转，油价可能反弹；不能将WTI跌幅直接套用至布伦特合约。",
+        "source_ids": [
+          "S3",
+          "S4"
+        ],
+        "importance": "high"
+      }
+    ]
+  },
+  "news_sources": [
+    {
+      "id": "S1",
+      "publisher": "CBS News",
+      "title": "Kashkari interview transcript",
+      "url": "https://www.cbsnews.com/news/neel-kashkari-minneapolis-fed-face-the-nation-transcript-12-13-2026/",
+      "published_at_utc": "2026-12-13T17:28:00Z",
+      "verification": "已读取公开报道或采访正文及日期"
+    },
+    {
+      "id": "S2",
+      "publisher": "Reuters",
+      "title": "What to expect from this week's G20 summit",
+      "url": "https://www.fidelity.com/news/article/company-news/202612130608RTRSNEWSCOMBINED_KCN3XI092-OUSBS_1",
+      "published_at_utc": "2026-12-13T11:08:00Z",
+      "verification": "已读取公开报道或采访正文及日期"
+    },
+    {
+      "id": "S3",
+      "publisher": "Bloomberg",
+      "title": "Asia Stocks Set for Tight Range as AI Fears Linger",
+      "url": "https://www.swissinfo.ch/eng/asia-stocks-set-for-tight-range-as-ai-fears-linger%3A-markets-wrap/92535621",
+      "published_at_utc": "2026-12-13T23:06:00Z",
+      "verification": "已读取公开报道或采访正文及日期"
+    },
+    {
+      "id": "S4",
+      "publisher": "Bloomberg",
+      "title": "Oil prices plummet as investors retreat from risk",
+      "url": "https://www.ttnews.com/articles/oil-prices-investors-retreat",
+      "published_at_utc": "2026-12-11T13:20:00Z",
+      "verification": "已读取公开报道或采访正文及日期"
+    }
+  ],
+  "a_share_bias": "mixed",
+  "a_share_outlook": "今日预计震荡分化，海外纳指反弹及贸易沟通预期构成缓冲，但国内上周五宽基收跌、美国紧缩路径和AI盈利兑现仍约束风险偏好。若高开后沪深300企稳、成交额较上周五同期扩大且科技上涨范围扩散，修复更可信；若高开缩量、人民币走弱或科技龙头冲高回落，警惕风险偏好再度下降。若低开后上涨家数和成长相对强度改善，可观察承接而非直接判断趋势反转。开盘后30至60分钟重点比较成交额、宽基、行业相对收益与实际汇率；贸易会议尚未形成可确认的新协议，油价及外汇早间报价也不等于结算价。",
+  "a_share_sectors": [
+    {
+      "sector": "半导体",
+      "bias": "mixed",
+      "reason": "纳指周五上涨但海外半导体周度表现偏弱，芯片准入仍受贸易政策约束。观察国产设备与设计龙头相对宽基强度、订单兑现及成交扩散，避免单凭海外反弹确认反转。"
+    },
+    {
+      "sector": "AI服务器",
+      "bias": "mixed",
+      "reason": "AI商业化回报受到关注，融资成本仍高。观察整机、供电与散热链是否同步放量及客户资本开支，若仅少数龙头上涨而订单预期走弱，修复持续性有限。"
+    },
+    {
+      "sector": "存储芯片",
+      "bias": "watch",
+      "reason": "海外科技估值分化尚不能证明存储供需变化。关注实际价格、库存与客户采购指引，若需求改善且板块相对强度扩大才支持进一步修复。"
+    },
+    {
+      "sector": "券商",
+      "bias": "mixed",
+      "reason": "上周五沪深300下跌0.68%，市场风险偏好仍待恢复。若开盘成交额较周五同期扩大且上涨家数增加，交易活跃度有望改善，缩量反弹则需谨慎。"
+    },
+    {
+      "sector": "宽基指数",
+      "bias": "mixed",
+      "reason": "国内上周五收跌而海外指数分化，贸易沟通预期提供缓冲但紧缩仍是约束。观察沪深300承接与市场宽度，若人民币走弱且成交萎缩，修复可能受阻。"
+    },
+    {
+      "sector": "出口制造",
+      "bias": "mixed",
+      "reason": "G20会晤可能改变关税预期，但尚无已生效的新协议。关注客户订单、汇率套保成本及双方正式文本，若谈判未取得实质进展则警惕预期回落。"
+    },
+    {
+      "sector": "新能源",
+      "bias": "watch",
+      "reason": "油价回落可能改变传统能源与新能源的相对成本，但不能直接推导销量。观察整车订单、电池价格及海外准入政策，需求兑现比短期商品波动更重要。"
+    },
+    {
+      "sector": "有色金属",
+      "bias": "mixed",
+      "reason": "美债收益率较参考值回落而黄金早间报价上涨，工业品仍需需求验证。观察美元、库存和国内成交，若全球增长预期恶化，贵金属与工业金属可能分化。"
+    },
+    {
+      "sector": "稀土",
+      "bias": "watch",
+      "reason": "关键矿产是贸易谈判背景，尚无新增出口许可或供应承诺可确认。关注正式政策、磁材报价和客户备货，若实际供应限制缓和则风险溢价可能回落。"
+    },
+    {
+      "sector": "光通信",
+      "bias": "mixed",
+      "reason": "AI收入兑现疑虑可能传导至数据中心投资回报预期，但不代表光模块订单已经下降。观察客户采购、交付及服务器链联动，缩量上涨不足以确认趋势。"
+    }
+  ],
+  "risks": [
+    "G20贸易休战延长及芯片准入条款尚未确认。",
+    "美国通胀与利率预期可能重新抬升成长估值折现率。",
+    "AI商业化报道尚不能替代公司正式财务披露。",
+    "周末标记外汇及商品日线不是同步结算报价。",
+    "国内新增政策原文未独立取得，避免将旧政策当作今日新增刺激。"
+  ],
+  "uncertainty": "high",
+  "evidence_urls": [
+    "https://www.cbsnews.com/news/neel-kashkari-minneapolis-fed-face-the-nation-transcript-12-13-2026/",
+    "https://www.fidelity.com/news/article/company-news/202612130608RTRSNEWSCOMBINED_KCN3XI092-OUSBS_1",
+    "https://www.swissinfo.ch/eng/asia-stocks-set-for-tight-range-as-ai-fears-linger%3A-markets-wrap/92535621",
+    "https://www.ttnews.com/articles/oil-prices-investors-retreat"
+  ]
+}
