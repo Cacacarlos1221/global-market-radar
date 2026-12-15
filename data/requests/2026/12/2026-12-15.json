@@ -1,0 +1,6 @@
+{
+  "report_date": "2026-12-15",
+  "requested_at_utc": "2026-12-15T00:43:46.594Z",
+  "requested_by": "chatgpt_scheduled_orchestrator",
+  "reason": "Daily and curated snapshots and request returned 404 on repeated reads"
+}
