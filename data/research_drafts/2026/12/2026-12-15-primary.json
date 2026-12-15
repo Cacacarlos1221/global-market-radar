@@ -1,0 +1,44 @@
+{
+  "report_date": "2026-12-15",
+  "generated_at_utc": "2026-12-15T00:44:01.440Z",
+  "status": "research_draft_only",
+  "reason": "Daily and curated snapshots unavailable; no formal forecast",
+  "news_sources": [
+    {
+      "id": "S1",
+      "publisher": "Reuters",
+      "title": "Wall Street falls with chip stocks; AI concerns persist",
+      "url": "https://www.fidelity.com/news/article/us-markets/202612141517RTRSNEWSCOMBINED_L6N47P12W_1",
+      "published_at_utc": "2026-12-14T20:17:00Z",
+      "summary": "12月14日美股盘中芯片及AI股票承压，美国商务部长预计周四就芯片出口管制问题接受参议院质询。此为盘中报道，不是收盘报价。",
+      "verification": "已核对公开报道文本与显示发布时间"
+    },
+    {
+      "id": "S2",
+      "publisher": "Reuters",
+      "title": "Trading Day: AI gloom thickens",
+      "url": "https://new.streetinsider.com/Reuters/Trading%2BDay%3A%2BAI%2Bgloom%2Bthickens/27470453.html",
+      "published_at_utc": "2026-12-14T22:01:00Z",
+      "summary": "美股三大指数周一均下跌至少1%，报道将AI投资担忧与美元走强列为市场背景。",
+      "verification": "已核对公开报道文本与显示发布时间"
+    },
+    {
+      "id": "S3",
+      "publisher": "经济通",
+      "title": "China releases industrial production and other data, US releases PPI",
+      "url": "https://etnet.com.hk/www/eng/futures/futures_news_detail.php?newsid=2026121456",
+      "published_at_utc": "2026-12-14T11:07:00Z",
+      "summary": "12月15日北京时间10点预计公布中国11月工业生产、零售等指标，晚间公布美国PPI；欧洲和日本央行本周亦有利率决议。数据尚未公布。",
+      "verification": "已核对公开报道文本与显示发布时间"
+    },
+    {
+      "id": "S4",
+      "publisher": "Reuters",
+      "title": "Wall Street falls with chip stocks; AI concerns persist",
+      "url": "https://uk.marketscreener.com/news/wall-street-falls-with-chip-stocks-ai-concerns-persist-ce7850dedd88f32c",
+      "published_at_utc": "2026-12-14T20:18:00Z",
+      "summary": "上周Nscale因融资问题暂停西弗吉尼亚数据中心建设，英伟达延迟披露提及AI融资风险；12月14日市场仍在评估相关影响。",
+      "verification": "已核对公开报道文本与显示发布时间"
+    }
+  ]
+}
