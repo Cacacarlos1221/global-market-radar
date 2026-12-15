@@ -1,0 +1,177 @@
+{
+  "report_date": "2026-12-15",
+  "generated_at_utc": "2026-12-15T00:56:41.532Z",
+  "market_summary": "北京时间08:44:05采集，原始与有效行情一致。12月14日纳指23308.75（-1.1837%）、标普6984.58（-1.1547%）、道指48499.55（-1.009%）；上证3632.59（+0.0962%）、沪深300 3998.25（+0.213%）。12月15日早间美元人民币6.68530（+0.1078%）、澳元人民币4.32080（-0.8127%）、澳元美元0.645161（-1.0993%）。美元指数105.929（+0.3971%）、布伦特84.61（-0.1887%）、黄金3698.10（-1.218%）为供应商日线口径，商品非确认结算价。十年美债收益率指数4.859%，较4.883%下降2.4基点。海外风险偏好下降与国内昨日小幅上涨并存，新闻与行情截点不同，不能将早间事件倒推为昨日收盘原因。",
+  "news_digest": {
+    "overview": "今日重点关注海外科技回撤、美元强势与全球央行利率路径，以及国内稳增长政策和即将公布的经济数据。澳洲央行黄金储备调整与中国实物黄金需求呈现不同方向的信号。海外风险偏好偏弱，但国内昨日宽基小涨提供一定缓冲，需区分已经发生的政策、市场预期及尚未公布的数据。",
+    "items": [
+      {
+        "title": "澳洲央行调整黄金储备",
+        "summary": "12月15日澳洲央行助理行长披露已出售约36吨黄金，所得约72亿澳元保留为外币资产，并将未对冲储备组合黄金基准权重设为10%。此举旨在改善储备流动性与风险分散，并非宣布改变政策利率。",
+        "market_impact": "央行减持消息可能压制黄金风险偏好，但交易已分阶段执行，不能把全部数量视为今日新增卖盘。黄金矿企与贵金属基金面临波动，若美元回落或其他央行需求增加，压力可能缓解。",
+        "source_ids": [
+          "S1"
+        ],
+        "importance": "high"
+      },
+      {
+        "title": "全球利率与美元压力",
+        "summary": "12月14日路透市场评论指出，美股三大指数均跌逾1%，市场关注欧美日央行决策与美国后续加息预期。美元走强与黄金回落同时出现，投资者对跨国利差及高估值资产重新定价。",
+        "market_impact": "美元偏强可能增加人民币及其他非美货币压力，成长股估值受到折现率约束。不过仓库十年美债收益率较参考值下降2.4基点，不能简单归因于当日长端利率上升。",
+        "source_ids": [
+          "S2",
+          "S6"
+        ],
+        "importance": "high"
+      },
+      {
+        "title": "亚洲AI交易面临盈利检验",
+        "summary": "路透12月13日报道，亚洲政策制定者试图稳定投资者信心，但市场仍质疑AI相关盈利及投资持续性。芯片出口对部分亚洲经济体增长的重要性增加，使科技资本开支变化更值得关注。",
+        "market_impact": "海外科技回撤可能传导至国内算力、存储与光通信估值，但不能直接推断订单下滑。若企业采购与盈利指引保持稳定，国产链可能分化；若资本开支削减，压力将扩大。",
+        "source_ids": [
+          "S3"
+        ],
+        "importance": "high"
+      },
+      {
+        "title": "国内稳增长政策与数据窗口",
+        "summary": "12月14日刊载的路透报道回顾上周五国务院会议，强调提前落实已宣布的政策并加强跨年衔接。路透市场评论同时提示周二中国11月经济数据值得关注，当前尚不能把待公布数据当作已知结果。",
+        "market_impact": "内需支持预期可缓冲外部风险，但政策执行、消费与地产实际改善才决定盈利。若数据偏弱且成交不足，宽基修复可能受限；若需求超预期，内需和金融板块相对表现或改善。",
+        "source_ids": [
+          "S5",
+          "S2"
+        ],
+        "importance": "high"
+      },
+      {
+        "title": "中国黄金需求与金融资金分化",
+        "summary": "世界黄金协会12月14日发布月度观察，11月中国黄金ETF转为净流出，而上海黄金交易所提货量为五年来同期最高，反映实物投资及季节性首饰需求与金融资金流向并不完全一致。",
+        "market_impact": "实物需求可能缓冲贵金属价格下跌，但美元强势和ETF流出仍是短期压力。黄金零售与矿企盈利驱动不同，应观察国内溢价、实际销量和国际金价，而非统一判断整个板块。",
+        "source_ids": [
+          "S4"
+        ],
+        "importance": "high"
+      }
+    ]
+  },
+  "news_sources": [
+    {
+      "id": "S1",
+      "publisher": "RBA",
+      "title": "Managing Australia's Official Reserve Assets",
+      "url": "https://www.rba.gov.au/speeches/2026/sp-ag-2026-12-15.html",
+      "published_at_utc": "2026-12-14T22:30:00Z",
+      "verification": "已核验公开来源正文或报道摘要及日期；未确认精确发布时间则留空"
+    },
+    {
+      "id": "S2",
+      "publisher": "Reuters",
+      "title": "Trading Day: AI gloom thickens",
+      "url": "https://www.reuters.com/commentary/reuters-open-interest/global-markets-trading-day-graphic-2026-12-14/",
+      "published_at_utc": null,
+      "verification": "已核验公开来源正文或报道摘要及日期；未确认精确发布时间则留空"
+    },
+    {
+      "id": "S3",
+      "publisher": "Reuters",
+      "title": "Doubt abounds in Asia's once-hot AI trade",
+      "url": "https://www.reuters.com/business/finance/doubt-abounds-asias-once-hot-ai-trade-governments-step-2026-12-13/",
+      "published_at_utc": null,
+      "verification": "已核验公开来源正文或报道摘要及日期；未确认精确发布时间则留空"
+    },
+    {
+      "id": "S4",
+      "publisher": "World Gold Council",
+      "title": "China gold market update",
+      "url": "https://www.gold.org/goldhub/gold-focus/2026/12/china-gold-market-update-strong-wholesale-demand-november",
+      "published_at_utc": null,
+      "verification": "已核验公开来源正文或报道摘要及日期；未确认精确发布时间则留空"
+    },
+    {
+      "id": "S5",
+      "publisher": "Reuters / Gulf Times",
+      "title": "China’s cabinet calls for early action to keep growth stable",
+      "url": "https://www.gulf-times.com/gulftimes/uploads/pdf/2026/12/14/business-20261214-1-1797197782.pdf?ts=1797197782#page=2",
+      "published_at_utc": null,
+      "verification": "已核验公开来源正文或报道摘要及日期；未确认精确发布时间则留空"
+    },
+    {
+      "id": "S6",
+      "publisher": "Reuters / LiveMint",
+      "title": "Gold falls on dollar strength",
+      "url": "https://www.livemint.com/market/gold-falls-on-dollar-strength-higher-energy-prices-stir-hawkish-fed-bets/amp-11797276006963.html",
+      "published_at_utc": "2026-12-14T19:20:00Z",
+      "verification": "已核验公开来源正文或报道摘要及日期；未确认精确发布时间则留空"
+    }
+  ],
+  "a_share_bias": "mixed",
+  "a_share_outlook": "今日预计震荡偏弱、行业分化。海外三大指数跌逾1%、美元走强及澳元回落构成外部压力，AI盈利疑虑可能压制高估值成长；国内昨日宽基小涨及稳增长政策预期提供缓冲。若低开后沪深300收复昨日收盘、上涨家数增加且成交额超过昨日同期，可观察修复；若低开后继续缩量走弱或科技龙头放量下跌，防御情景占优。若高开但人民币继续走弱、科技相对宽基强度下降，警惕冲高回落。开盘后30至60分钟关注成交额、宽基承接、行业扩散及汇率，国内经济数据尚未公布，不能提前假定利好或利空；G20会谈亦不等于已经达成协议。",
+  "a_share_sectors": [
+    {
+      "sector": "半导体",
+      "bias": "negative",
+      "reason": "海外纳指下跌1.18%，亚洲AI盈利疑虑仍在，可能压制高估值芯片设计与设备情绪。观察国产替代订单、板块成交及相对宽基强度，若低开后放量承接则压力可能缓和。"
+    },
+    {
+      "sector": "AI服务器",
+      "bias": "negative",
+      "reason": "海外AI投资回报受到质疑，服务器链估值可能受资本开支预期影响。关注客户采购、供电散热及整机交付是否同步改善，不能把海外股价下跌直接视为订单减少。"
+    },
+    {
+      "sector": "存储芯片",
+      "bias": "mixed",
+      "reason": "科技股普跌增加短期风险折价，但存储供需仍取决于库存和合约价格。观察厂商报价、客户备货及板块相对收益，若价格上行且成交扩散则可能独立修复。"
+    },
+    {
+      "sector": "券商",
+      "bias": "mixed",
+      "reason": "昨日沪深300上涨0.21%，国内市场具备一定缓冲，但外部风险可能降低交易意愿。观察开盘成交额和上涨家数，若放量承接则交易活跃度有望维持。"
+    },
+    {
+      "sector": "宽基指数",
+      "bias": "mixed",
+      "reason": "昨日国内宽基小涨与海外普跌形成反差，稳增长预期提供缓冲。若人民币走弱且沪深300跌破昨日收盘后无承接，防御情景占优；放量收复则改善。"
+    },
+    {
+      "sector": "出口制造",
+      "bias": "mixed",
+      "reason": "美元人民币早间上涨0.11%，汇率对出口收入折算有潜在支持，但海外需求及贸易会议结果尚不确定。关注实际订单、套保成本及正式贸易政策文本。"
+    },
+    {
+      "sector": "新能源",
+      "bias": "watch",
+      "reason": "布伦特日线微跌，能源相对成本变化有限，不能据此推断新能源销量。关注国内需求数据、整车订单和电池价格，若政策落实与销量同步改善才支持修复。"
+    },
+    {
+      "sector": "有色金属",
+      "bias": "negative",
+      "reason": "黄金日线下跌1.22%，美元偏强及澳洲央行储备调整增加贵金属波动。工业金属仍需国内需求验证，观察金价、库存与人民币计价溢价是否企稳。"
+    },
+    {
+      "sector": "稀土",
+      "bias": "watch",
+      "reason": "G20贸易沟通仍是预期而非已生效协议，关键矿产政策不确定性可能造成波动。关注正式许可、磁材报价与客户采购，避免将会谈安排视为供应变化。"
+    },
+    {
+      "sector": "光通信",
+      "bias": "negative",
+      "reason": "亚洲AI盈利疑虑可能影响数据中心投资估值，海外科技普跌增加短期压力。观察光模块订单、交付与服务器链联动，若客户指引稳定且放量承接则可能修复。"
+    }
+  ],
+  "risks": [
+    "国内11月经济数据尚待公布，注意预期差。",
+    "海外央行决策与美国利率路径可能改变美元及估值。",
+    "G20会谈成果及芯片贸易政策尚不确定。",
+    "黄金储备调整已分阶段执行，勿当作当日全部卖盘。",
+    "商品日线与外汇早间报价不是同步结算价。"
+  ],
+  "uncertainty": "high",
+  "evidence_urls": [
+    "https://www.rba.gov.au/speeches/2026/sp-ag-2026-12-15.html",
+    "https://www.reuters.com/commentary/reuters-open-interest/global-markets-trading-day-graphic-2026-12-14/",
+    "https://www.reuters.com/business/finance/doubt-abounds-asias-once-hot-ai-trade-governments-step-2026-12-13/",
+    "https://www.gold.org/goldhub/gold-focus/2026/12/china-gold-market-update-strong-wholesale-demand-november",
+    "https://www.gulf-times.com/gulftimes/uploads/pdf/2026/12/14/business-20261214-1-1797197782.pdf?ts=1797197782#page=2",
+    "https://www.livemint.com/market/gold-falls-on-dollar-strength-higher-energy-prices-stir-hawkish-fed-bets/amp-11797276006963.html"
+  ]
+}
