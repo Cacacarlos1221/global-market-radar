@@ -1,0 +1,6 @@
+{
+  "report_date": "2026-12-16",
+  "requested_at_utc": "2026-12-16T08:22:00Z",
+  "reason": "Independent close audit: same-day snapshot missing; visible scheduled runs occurred before collection window",
+  "requested_by": "GMR independent audit"
+}
