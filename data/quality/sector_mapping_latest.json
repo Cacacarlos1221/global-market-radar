@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "audit_date": "2026-12-16",
-  "generated_at_utc": "2026-12-16T03:48:36.668144+00:00",
+  "audit_date": "2026-12-17",
+  "generated_at_utc": "2026-12-16T18:27:16.524807+00:00",
   "latest_close_snapshot_present": false,
   "verified_close_days_scanned": [
     "2026-11-04",
@@ -28,7 +28,8 @@
     "2026-12-09",
     "2026-12-10",
     "2026-12-11",
-    "2026-12-14"
+    "2026-12-14",
+    "2026-12-16"
   ],
   "pending_count": 16,
   "high_priority_count": 11,
@@ -52,10 +53,11 @@
         "2026-12-09",
         "2026-12-10",
         "2026-12-11",
-        "2026-12-14"
+        "2026-12-14",
+        "2026-12-16"
       ],
-      "observed_days": 15,
-      "last_observed": "2026-12-14",
+      "observed_days": 16,
+      "last_observed": "2026-12-16",
       "seen_today": false,
       "groups": [
         "光通信"
@@ -63,6 +65,7 @@
       "biases": [
         "bearish",
         "mixed",
+        "negative",
         "positive",
         "watch"
       ],
@@ -93,10 +96,11 @@
         "2026-12-09",
         "2026-12-10",
         "2026-12-11",
-        "2026-12-14"
+        "2026-12-14",
+        "2026-12-16"
       ],
-      "observed_days": 15,
-      "last_observed": "2026-12-14",
+      "observed_days": 16,
+      "last_observed": "2026-12-16",
       "seen_today": false,
       "groups": [
         "券商",
@@ -236,10 +240,11 @@
         "2026-12-09",
         "2026-12-10",
         "2026-12-11",
-        "2026-12-14"
+        "2026-12-14",
+        "2026-12-16"
       ],
-      "observed_days": 9,
-      "last_observed": "2026-12-14",
+      "observed_days": 10,
+      "last_observed": "2026-12-16",
       "seen_today": false,
       "groups": [
         "宽基指数"
@@ -247,6 +252,7 @@
       "biases": [
         "bearish",
         "mixed",
+        "negative",
         "positive"
       ],
       "gap_reasons": [
@@ -458,10 +464,11 @@
         "2026-12-09",
         "2026-12-10",
         "2026-12-11",
-        "2026-12-14"
+        "2026-12-14",
+        "2026-12-16"
       ],
-      "observed_days": 25,
-      "last_observed": "2026-12-14",
+      "observed_days": 26,
+      "last_observed": "2026-12-16",
       "seen_today": false,
       "groups": [
         "AI服务器",
@@ -512,10 +519,11 @@
         "2026-12-09",
         "2026-12-10",
         "2026-12-11",
-        "2026-12-14"
+        "2026-12-14",
+        "2026-12-16"
       ],
-      "observed_days": 14,
-      "last_observed": "2026-12-14",
+      "observed_days": 15,
+      "last_observed": "2026-12-16",
       "seen_today": false,
       "groups": [
         "出口制造"
