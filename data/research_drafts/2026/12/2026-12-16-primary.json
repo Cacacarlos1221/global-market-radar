@@ -1,0 +1,29 @@
+{
+  "report_date": "2026-12-16",
+  "generated_at_utc": "2026-12-16T00:22:36.947Z",
+  "status": "research_draft_only",
+  "sources": [
+    {
+      "publisher": "AP via Yahoo Finance",
+      "title": "How major US stock indexes fared Tuesday 12/15/2026",
+      "published_at_utc": "2026-12-15T21:16:00Z",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211621873.html",
+      "fact": "12月15日标普6893.46、道指47713.51、纳指23106.43，分别下跌约1.3%、1.6%、0.9%。批发通胀有所缓和但仍高。"
+    },
+    {
+      "publisher": "Reuters via MarketScreener",
+      "title": "Stocks fall with energy shares, US Treasury yields dip",
+      "published_at_utc": "2026-12-15T23:46:00Z",
+      "url": "https://www.marketscreener.com/news/stocks-fall-with-energy-shares-us-treasury-yields-dip-ce7850dfdd80f72c",
+      "fact": "能源板块跌2.4%，油价下跌约2%；甲骨文上涨9.9%，公布与谷歌和Meta的新合同总额420亿美元。科技板块整体仍跌。"
+    },
+    {
+      "publisher": "Reuters via Fidelity",
+      "title": "GLOBAL MARKETS-Asia stocks hit three-week low as Nvidia, Oracle add to AI worries",
+      "published_at_utc": "2026-12-15T07:07:00Z",
+      "url": "https://www.fidelity.com/news/article/international/202612150207RTRSNEWSCOMBINED_L2N47Q05D_1",
+      "fact": "亚洲股市承压，路透报道英伟达拟暂停部分符合美国出口规则的对华芯片交付；属于媒体报道而非官方禁令。"
+    }
+  ],
+  "limitations": "仓库行情尚未取得；仅供后续独立核验，不构成正式分析或冻结预测。"
+}
