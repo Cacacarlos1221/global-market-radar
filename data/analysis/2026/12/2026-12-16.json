@@ -1,0 +1,176 @@
+{
+  "report_date": "2026-12-16",
+  "generated_at_utc": "2026-12-16T00:43:11.787Z",
+  "market_summary": "北京时间08:22:41采集，原始与有效行情一致，无订正。12月15日纳指23106.43（-0.868%）、标普6893.46（-1.3046%）、道指47713.51（-1.6207%）；上证3627.56（-0.1385%）、沪深300 3991.33（-0.1731%）。美元人民币6.69090（+0.1917%）、澳元人民币4.31060（-1.0468%）为12月15日市场日期的早间观测，澳元美元0.642426（-0.4562%）为12月16日观测，参考日期不同不可直接比较。美元指数105.807（-0.1067%）、布伦特81.74（-3.5858%）、黄金3708.30（+0.5068%）为供应商日线，非独立核实结算价；十年美债收益率4.839%，下降2基点。海外股市普跌与油价回落提示风险偏好偏弱，但美元指数和长端收益率均下降，不能归因于当日利率上升。",
+  "news_digest": {
+    "overview": "今日关注英伟达对华供货变化、国内11月经济数据、海外股市与原油回落，以及G20贸易政策不确定性。国内生产与消费分化，海外个别科技企业业绩改善尚未带动宽基修复。需要区分已公布数据、媒体援引知情人士的消息与尚未落地的政策，尤其关注算力供应链实际交付、人民币汇率和风险偏好是否出现同步变化。",
+    "items": [
+      {
+        "title": "英伟达对华供货不确定性扩大",
+        "summary": "12月15日路透援引知情人士称，英伟达暂停向中国客户供应部分符合美国出口规则的AI芯片，并取消原定12月的新产品小规模交付。相关产品主要用于推理，也用于部分小模型训练；暂停原因和持续时间尚不明确，不能视为新的正式禁令。",
+        "market_impact": "国内算力采购可能面临交付延迟与成本上升，国产芯片适配需求有望增加，但替代速度受软件生态、产能和性能约束。服务器与光模块不能简单按国产替代统一看多，需观察客户实际采购调整。",
+        "source_ids": [
+          "S1"
+        ],
+        "importance": "high"
+      },
+      {
+        "title": "中国11月需求与生产分化",
+        "summary": "国家统计局12月15日公布，11月规模以上工业增加值同比增长4.6%，社会消费品零售总额增长0.5%，装备制造和高技术制造增速分别为10.2%和18.3%。路透调查预期工业增长5%、零售增长0.7%，实际均偏低。",
+        "market_impact": "需求弱于预期可能限制顺周期企业盈利修复，政策支持预期则可能缓冲估值压力。先进制造相对强劲不代表终端需求全面改善，需结合库存、利润及订单验证，避免把产量增长直接等同于收入增长。",
+        "source_ids": [
+          "S2",
+          "S6"
+        ],
+        "importance": "high"
+      },
+      {
+        "title": "美股普跌与AI盈利分化",
+        "summary": "12月15日美股收盘报道显示，甲骨文收入指引高于市场预期，但能源股拖累整体市场，道指、标普及纳指均收跌。仓库有效行情与报道方向及幅度相符，表明个别科技企业的正面业绩尚不足以带动广泛风险偏好修复。",
+        "market_impact": "海外宽基回撤可能通过风险预算与估值比较压制A股成长板块，然而科技并非当日唯一压力来源。若国内算力订单兑现、人民币企稳，部分成长股仍可能独立修复；反之需警惕高估值与流动性共振。",
+        "source_ids": [
+          "S3"
+        ],
+        "importance": "high"
+      },
+      {
+        "title": "原油需求忧虑压过运输风险",
+        "summary": "路透12月15日报道油价跌至四个月低位，需求忧虑压过航运威胁。仓库布伦特近月日线较参考值下跌3.59%，方向一致，但该供应商日线并非独立核实的正式结算价，不能将其绝对价格与报道合约直接混用。",
+        "market_impact": "油价下行可能降低航空运输及部分化工企业投入成本，同时压制上游能源盈利与资源货币；若下跌反映需求收缩，成本利好可能被销量下降抵消。供应中断或运输风险升级亦可能迅速逆转价格方向。",
+        "source_ids": [
+          "S4"
+        ],
+        "importance": "high"
+      },
+      {
+        "title": "G20贸易分歧仍待政策文本验证",
+        "summary": "12月14日路透报道G20开幕期间中美领导人对关税作用表达不同立场，中方强调扩大合作，美方强调关税带来的投资。相关表态是贸易政策背景，不能据此认定后续会谈已经达成协议或关键矿产许可已经改变。",
+        "market_impact": "贸易不确定性可能提高出口制造与跨境科技供应链风险折价；若后续正式文本降低关税或明确许可，订单预期可能改善。稀土及磁材需观察实际出口许可与客户采购，而不是仅依据会谈措辞判断价格。",
+        "source_ids": [
+          "S5"
+        ],
+        "importance": "high"
+      }
+    ]
+  },
+  "news_sources": [
+    {
+      "id": "S1",
+      "publisher": "Reuters / Yahoo Finance",
+      "title": "Nvidia halts China shipments of AI chips",
+      "url": "https://finance.yahoo.com/technology/ai/articles/exclusive-nvidia-halts-china-shipments-050918960.html",
+      "published_at_utc": "2026-12-15T05:09:00Z",
+      "verification": "核验公开正文或报道摘要及日期；未确认精确时间留空"
+    },
+    {
+      "id": "S2",
+      "publisher": "国家统计局",
+      "title": "11月份经济运行总体平稳 向新向优态势明显",
+      "url": "https://www.stats.gov.cn/sj/xwfbh/fbhwd/202612/t20261215_1966084.html",
+      "published_at_utc": "2026-12-15T02:00:00Z",
+      "verification": "核验公开正文或报道摘要及日期；未确认精确时间留空"
+    },
+    {
+      "id": "S3",
+      "publisher": "Reuters",
+      "title": "Oracle jumps but US stocks close down as energy shares weigh",
+      "url": "https://www.reuters.com/business/wall-st-futures-rebound-oracle-results-ease-ai-nervousness-2026-12-15/",
+      "published_at_utc": null,
+      "verification": "核验公开正文或报道摘要及日期；未确认精确时间留空"
+    },
+    {
+      "id": "S4",
+      "publisher": "Reuters",
+      "title": "Oil prices fall to four-month low as demand worries outweigh shipping threats",
+      "url": "https://www.reuters.com/business/energy/oil-slips-surplus-concerns-even-saudi-arabia-cuts-output-2026-12-15/",
+      "published_at_utc": null,
+      "verification": "核验公开正文或报道摘要及日期；未确认精确时间留空"
+    },
+    {
+      "id": "S5",
+      "publisher": "Reuters / Investing.com",
+      "title": "Xi, Trump split on tariffs ahead of trade talks at G20 summit",
+      "url": "https://www.investing.com/news/commodities-news/xi-trump-split-on-tariffs-ahead-of-trade-talks-at-g20-summit-5085759",
+      "published_at_utc": null,
+      "verification": "核验公开正文或报道摘要及日期；未确认精确时间留空"
+    },
+    {
+      "id": "S6",
+      "publisher": "Reuters / The Edge",
+      "title": "China's factory output slows in November, retail sales pick up slightly",
+      "url": "https://theedgemalaysia.com/node/829728",
+      "published_at_utc": "2026-12-15T02:12:00Z",
+      "verification": "核验公开正文或报道摘要及日期；未确认精确时间留空"
+    }
+  ],
+  "a_share_bias": "negative",
+  "a_share_outlook": "今日基准情景为震荡偏弱、行业分化。海外三大指数普跌、国内工业及零售数据低于预期、进口AI芯片供货不确定性构成主要压力；高技术制造增长较快、黄金回升及美债收益率回落提供局部缓冲。若低开后沪深300收复3991.33、上涨家数扩张且成交额超过昨日同期，可观察低开修复；若高开但科技相对宽基走弱、人民币继续承压，则警惕冲高回落。若低开后放量跌破昨日收盘且行业普跌，防御情景占优。开盘30至60分钟重点观察宽基承接、成交额、人民币及国产算力链相对强度，贸易政策须以正式文本为准，不能将媒体消息直接视为新增禁令。",
+  "a_share_sectors": [
+    {
+      "sector": "半导体",
+      "bias": "mixed",
+      "reason": "英伟达部分合规产品暂停供货可能提高国产替代需求，但也增加算力采购不确定性。观察国产芯片适配、交付能力及板块相对沪深300强度，若仅情绪上涨而订单未改善则谨慎。"
+    },
+    {
+      "sector": "AI服务器",
+      "bias": "negative",
+      "reason": "进口芯片供货不确定性叠加海外股市回撤，可能延迟整机交付与资本开支。观察客户采购计划、国产方案验证及服务器成交承接，若交付可替代则压力有望缓解。"
+    },
+    {
+      "sector": "存储芯片",
+      "bias": "mixed",
+      "reason": "海外科技估值承压，但存储需求仍取决于终端备货与合约价格，不能由GPU暂停供货直接推断。关注库存、报价及板块相对强度，价格与订单同步改善才支持修复。"
+    },
+    {
+      "sector": "券商",
+      "bias": "negative",
+      "reason": "昨日沪深300下跌0.17%，海外风险偏好偏弱，可能压制交易活跃度与自营估值。观察开盘成交额、上涨家数和券商龙头承接，若放量修复则悲观预期可缓和。"
+    },
+    {
+      "sector": "宽基指数",
+      "bias": "negative",
+      "reason": "美股三大指数普跌、国内需求数据低于预期，宽基面临风险折价。观察沪深300能否收复3991.33及成交扩散，若人民币企稳并放量收复则低开修复概率提高。"
+    },
+    {
+      "sector": "出口制造",
+      "bias": "mixed",
+      "reason": "美元人民币较参考值上涨0.19%，对外币收入折算可能有利，但关税及海外需求仍不确定。关注新增订单、套保成本与正式贸易文本，避免把汇率变化等同于利润增长。"
+    },
+    {
+      "sector": "新能源",
+      "bias": "mixed",
+      "reason": "统计局披露锂离子电池产量增长27.7%，但油价下行可能削弱部分替代经济性，产量也不等于盈利。关注电池价格、整车销量和库存，需求改善才能验证修复。"
+    },
+    {
+      "sector": "有色金属",
+      "bias": "mixed",
+      "reason": "黄金供应商日线上涨0.51%，但国内需求偏弱及澳元下跌提示工业金属风险。观察金价、库存和人民币计价溢价，贵金属与工业金属应分别判断。"
+    },
+    {
+      "sector": "稀土",
+      "bias": "watch",
+      "reason": "G20关税分歧尚未转化为明确许可变化，关键矿产政策仍有不确定性。关注正式出口许可、磁材报价及订单，若供需未改变则不追认会谈带来的情绪波动。"
+    },
+    {
+      "sector": "光通信",
+      "bias": "negative",
+      "reason": "海外AI投资回报疑虑及芯片供货变化可能影响数据中心建设节奏，但光模块订单不必同步下滑。观察客户资本开支指引、实际交付与板块成交，订单稳定可缓冲压力。"
+    }
+  ],
+  "risks": [
+    "芯片暂停供货持续时间与替代交付能力尚未确认。",
+    "国内需求数据偏弱，关注订单和库存而非仅产量。",
+    "G20后续贸易文本及出口许可存在不确定性。",
+    "油价供应商日线与正式结算价可能不同。",
+    "外汇参考日期不同，注意人民币及澳元报价时点。"
+  ],
+  "uncertainty": "high",
+  "evidence_urls": [
+    "https://finance.yahoo.com/technology/ai/articles/exclusive-nvidia-halts-china-shipments-050918960.html",
+    "https://www.stats.gov.cn/sj/xwfbh/fbhwd/202612/t20261215_1966084.html",
+    "https://www.reuters.com/business/wall-st-futures-rebound-oracle-results-ease-ai-nervousness-2026-12-15/",
+    "https://www.reuters.com/business/energy/oil-slips-surplus-concerns-even-saudi-arabia-cuts-output-2026-12-15/",
+    "https://www.investing.com/news/commodities-news/xi-trump-split-on-tariffs-ahead-of-trade-talks-at-g20-summit-5085759",
+    "https://theedgemalaysia.com/node/829728"
+  ]
+}
