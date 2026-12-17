@@ -1,0 +1,178 @@
+{
+  "report_date": "2026-12-17",
+  "generated_at_utc": "2026-12-17T00:49:23.676Z",
+  "market_summary": "北京时间08:25:37原始及有效快照落库，无订正。纳指12月16日23448.50（+1.4804%）；标普6893.46（-1.3046%）、道指47713.51（-1.6207%）均为12月15日旧值，不能当作隔夜收盘。路透独立报道16日标普6974.08（+1.17%）、道指47916.42（+0.43%），尚未写入有效行情。上证12月15日3627.56为滞后值，沪深300 12月16日3995.20但缺参考收盘及涨跌幅。美元人民币6.70140（+0.0149%）、澳元人民币4.29160（-0.3796%）、澳元美元0.639427（-0.5587%）；美元指数106.586（+0.8191%），十年期收益率4.895%较参考值升5.6基点。布伦特84.87（+2.044%）、黄金3682.60（-1.4847%）为供应商日线而非结算价。路透报道布伦特结算86.18（+3.62%），两者不可混用。",
+  "news_digest": {
+    "overview": "今日市场主要矛盾是海外科技股超跌修复与美元、长端利率同步上升。存储订单及中美芯片合作表态改善局部预期，欧美贸易格局调整和中国内需偏弱则限制全面风险偏好修复。仓库标普、道指及上证存在滞后，沪深300缺涨跌幅，须将独立报道与结构化行情明确区分，并观察开盘后资金是否真正向科技及宽基扩散。",
+    "items": [
+      {
+        "title": "美股科技反弹与存储订单",
+        "summary": "12月16日美股科技股反弹，美光与苹果达成85亿美元美国制造存储芯片协议，美光上涨7.9%，费城半导体指数上涨约6%。纳指收涨1.48%，标普及道指也上涨，但仓库后两者仍为15日旧报价。",
+        "market_impact": "订单提供了存储需求的具体证据，有利于相关设备和材料预期，但美国本土生产并不直接等于中国供应商获得订单。高融资成本仍限制AI资本开支，需观察反弹能否扩散及后续订单兑现。",
+        "source_ids": [
+          "S1",
+          "S2"
+        ],
+        "importance": "high"
+      },
+      {
+        "title": "美元与利率同步上行",
+        "summary": "12月16日美元指数升至约21个月高位，美国十年期收益率接近4.9%。美国11月零售销售环比持平，汽油价格下降抵消其他消费增长；12月商业活动调查显示增长放缓，制造业活动收缩。",
+        "market_impact": "利率上升抬高成长股折现率，强美元增加新兴市场资金压力；需求走弱又可能压低未来加息预期。若美元与收益率继续共振上行，科技反弹持续性需打折，反之估值压力可能缓和。",
+        "source_ids": [
+          "S1",
+          "S2"
+        ],
+        "importance": "high"
+      },
+      {
+        "title": "澳元跌至阶段低位",
+        "summary": "12月16日FXStreet报道澳元兑美元跌至2025年6月以来低位，市场关注澳大利亚就业数据及澳洲央行后续政策。17日早间仓库澳元美元0.63943、澳元人民币4.29160，均较各自参考值下降。",
+        "market_impact": "澳元疲弱反映美元利差与澳洲经济预期共同作用，可能提示资源需求风险，但不能单凭汇率判断中国工业需求。就业数据若超预期或美元回落，澳元可能出现修复，需观察工业金属价格是否同步。",
+        "source_ids": [
+          "S3"
+        ],
+        "importance": "high"
+      },
+      {
+        "title": "中美芯片合作表态与贸易分歧",
+        "summary": "12月16日路透转载报道，中美元首在G20期间会谈后，中方官方媒体称双方同意在芯片领域开展互利合作；现有贸易休战能否在1月10日到期前延长仍不明确，具体出口许可尚待正式政策确认。",
+        "market_impact": "供货预期改善有利于算力设备交付与科技风险偏好，但不代表出口限制已取消。国产替代与进口设备链可能出现分化，需观察许可、交付及客户采购，而非将外交表态直接计入盈利。",
+        "source_ids": [
+          "S4"
+        ],
+        "importance": "high"
+      },
+      {
+        "title": "欧印贸易协议与国内需求压力",
+        "summary": "12月16日欧盟与印度签署自由贸易协议，仍需批准及实施程序，预计2027年中生效。此前15日路透报道中国出口韧性尚未充分转化为家庭消费，房地产和就业压力仍限制内需恢复。",
+        "market_impact": "欧印贸易成本下降可能逐步改变纺织、汽车及制造业竞争格局，但短期订单不会立即转移。国内需求偏弱使出口企业更依赖外部市场，需关注实际关税清单、订单和国内政策落地。",
+        "source_ids": [
+          "S5",
+          "S6"
+        ],
+        "importance": "high"
+      }
+    ]
+  },
+  "news_sources": [
+    {
+      "id": "S1",
+      "publisher": "Reuters",
+      "title": "US stocks jump with tech; US yields, dollar also rise",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-16/",
+      "published_at_utc": null,
+      "verification": "已核验公开正文及报道日期；未确认精确发布时间留空"
+    },
+    {
+      "id": "S2",
+      "publisher": "AP",
+      "title": "Wall Street rallies to its best day in weeks as AI chip stocks lead the way",
+      "url": "https://apnews.com/article/stock-markets-ai-earnings-oil-d65efabbc76f71cb4bac8486137c0aaf",
+      "published_at_utc": null,
+      "verification": "已核验公开正文及报道日期；未确认精确发布时间留空"
+    },
+    {
+      "id": "S3",
+      "publisher": "FXStreet",
+      "title": "Australian Dollar slides to 18-month low ahead of employment data",
+      "url": "https://www.fxstreet.com//news/australian-dollar-slides-to-18-month-low-ahead-of-employment-data-202612161555",
+      "published_at_utc": null,
+      "verification": "已核验公开正文及报道日期；未确认精确发布时间留空"
+    },
+    {
+      "id": "S4",
+      "publisher": "Reuters / Devdiscourse",
+      "title": "G20 leaders diverge from Trump, US and China discuss trade",
+      "url": "https://www.devdiscourse.com/article/international/4022166-g20-leaders-diverge-from-trump-us-and-china-discuss-trade",
+      "published_at_utc": "2026-12-16T14:03:00Z",
+      "verification": "已核验公开正文及报道日期；未确认精确发布时间留空"
+    },
+    {
+      "id": "S5",
+      "publisher": "Reuters / Euronext",
+      "title": "EU and India sign free trade agreement",
+      "url": "https://live.euronext.com/en/financial-news/eu-and-india-sign-free-trade-agreement",
+      "published_at_utc": null,
+      "verification": "已核验公开正文及报道日期；未确认精确发布时间留空"
+    },
+    {
+      "id": "S6",
+      "publisher": "Reuters / MarketScreener",
+      "title": "China's economy limps towards year-end as trade risks mount",
+      "url": "https://in.marketscreener.com/news/china-s-economy-limps-towards-year-end-as-trade-risks-mount-ce7850dedc80ff2c",
+      "published_at_utc": "2026-12-15T02:21:00Z",
+      "verification": "已核验公开正文及报道日期；未确认精确发布时间留空"
+    }
+  ],
+  "a_share_bias": "mixed",
+  "a_share_outlook": "基准情景为震荡分化、科技存在修复窗口而宽基承接待验证。隔夜美股反弹及存储订单、中美芯片合作表态提供利多；美元指数上升、十年美债收益率接近4.9%、国内需求偏弱构成约束。标普道指最新收盘来自独立报道而非仓库有效报价，上证滞后且沪深300涨跌缺失，降低整体判断置信度。若高开后沪深300守住3995.20且科技相对强度与成交额同步提升，修复情景占优；若高开缩量、人民币走弱且上涨家数收窄，警惕冲高回落。低开后若宽基收复昨日点位且成交扩散，可观察低开修复；若放量跌破且行业普跌，则防御情景占优。关注澳洲就业数据及芯片许可实际进展。",
+  "a_share_sectors": [
+    {
+      "sector": "半导体",
+      "bias": "positive",
+      "reason": "美股半导体反弹及中美芯片合作表态有利于风险偏好，但许可未落实且国产替代逻辑可能分化。观察设备材料与设计板块相对宽基强度及真实交付。"
+    },
+    {
+      "sector": "AI服务器",
+      "bias": "mixed",
+      "reason": "芯片供货预期改善可能缩短交付周期，但美债收益率接近4.9%增加融资压力。观察客户资本开支和采购确认，若仅高开无成交承接则警惕回落。"
+    },
+    {
+      "sector": "存储芯片",
+      "bias": "positive",
+      "reason": "美光苹果协议提供终端存储需求线索，但美国本土生产不直接惠及国内供应商。关注国内合约报价、库存及设备订单，若价格未改善则不外推盈利。"
+    },
+    {
+      "sector": "券商",
+      "bias": "mixed",
+      "reason": "海外科技反弹可能提升交易情绪，但国内宽基涨跌数据不完整，强美元亦限制风险预算。观察成交额和上涨家数，放量扩散才支持券商持续修复。"
+    },
+    {
+      "sector": "宽基指数",
+      "bias": "mixed",
+      "reason": "海外反弹与高利率形成对冲，沪深300昨日点位可用但涨跌缺失。观察3995.20附近承接及市场广度，若成交缩量且人民币承压则修复难持续。"
+    },
+    {
+      "sector": "出口制造",
+      "bias": "mixed",
+      "reason": "欧印协议带来中长期竞争压力，美元人民币小幅上涨可能改善部分外币收入折算。关注关税实施时间、订单及套保，不能直接推断利润增加。"
+    },
+    {
+      "sector": "新能源",
+      "bias": "mixed",
+      "reason": "原油反弹可能改善替代能源相对经济性，但国内终端需求与高融资成本仍是约束。关注整车销量、电池价格和库存，若订单未增则不追认情绪修复。"
+    },
+    {
+      "sector": "有色金属",
+      "bias": "mixed",
+      "reason": "黄金日线下跌、美元走强与澳元疲弱提示贵金属及工业需求风险，原油反弹并非金属需求证据。观察金属库存、现货升贴水和美元是否回落。"
+    },
+    {
+      "sector": "稀土",
+      "bias": "watch",
+      "reason": "中美会谈未确认关键矿产许可调整，欧印贸易协议亦非即时供给变化。关注正式出口许可、磁材价格和客户订单，避免将政策表态等同供需变化。"
+    },
+    {
+      "sector": "光通信",
+      "bias": "mixed",
+      "reason": "海外AI芯片反弹利于数据中心建设预期，但融资成本及资本开支回报仍制约订单。关注云厂商指引、光模块交付及相对成交强度，防止高开回落。"
+    }
+  ],
+  "risks": [
+    "标普、道指及上证报价滞后，沪深300涨跌缺失，等待可靠订正。",
+    "美元与美债收益率继续上升可能压制成长估值。",
+    "芯片合作表态尚未落实为出口许可或交付。",
+    "原油供应商日线与正式结算存在差异，运输风险可能推高成本。",
+    "澳洲就业数据及国内订单变化可能改变汇率与资源需求判断。"
+  ],
+  "uncertainty": "high",
+  "evidence_urls": [
+    "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-16/",
+    "https://apnews.com/article/stock-markets-ai-earnings-oil-d65efabbc76f71cb4bac8486137c0aaf",
+    "https://www.fxstreet.com//news/australian-dollar-slides-to-18-month-low-ahead-of-employment-data-202612161555",
+    "https://www.devdiscourse.com/article/international/4022166-g20-leaders-diverge-from-trump-us-and-china-discuss-trade",
+    "https://live.euronext.com/en/financial-news/eu-and-india-sign-free-trade-agreement",
+    "https://in.marketscreener.com/news/china-s-economy-limps-towards-year-end-as-trade-risks-mount-ce7850dedc80ff2c"
+  ]
+}
