@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0",
   "audit_date": "2026-12-17",
-  "generated_at_utc": "2026-12-16T19:00:08.918075+00:00",
-  "latest_close_snapshot_present": false,
+  "generated_at_utc": "2026-12-17T14:39:51.188567+00:00",
+  "latest_close_snapshot_present": true,
   "verified_close_days_scanned": [
     "2026-11-04",
     "2026-11-05",
@@ -29,7 +29,8 @@
     "2026-12-10",
     "2026-12-11",
     "2026-12-14",
-    "2026-12-16"
+    "2026-12-16",
+    "2026-12-17"
   ],
   "pending_count": 16,
   "high_priority_count": 11,
@@ -54,11 +55,12 @@
         "2026-12-10",
         "2026-12-11",
         "2026-12-14",
-        "2026-12-16"
+        "2026-12-16",
+        "2026-12-17"
       ],
-      "observed_days": 16,
-      "last_observed": "2026-12-16",
-      "seen_today": false,
+      "observed_days": 17,
+      "last_observed": "2026-12-17",
+      "seen_today": true,
       "groups": [
         "光通信"
       ],
@@ -97,11 +99,12 @@
         "2026-12-10",
         "2026-12-11",
         "2026-12-14",
-        "2026-12-16"
+        "2026-12-16",
+        "2026-12-17"
       ],
-      "observed_days": 16,
-      "last_observed": "2026-12-16",
-      "seen_today": false,
+      "observed_days": 17,
+      "last_observed": "2026-12-17",
+      "seen_today": true,
       "groups": [
         "券商",
         "券商与宽基",
@@ -118,6 +121,43 @@
       ],
       "candidate_indices": [],
       "user_question": "请确认「券商」的固定指数代码、供应商与是否仅作代理观察。",
+      "user_reported_recurrent": false,
+      "existing_proposal": false
+    },
+    {
+      "topic": "宽基指数",
+      "priority": "high",
+      "status": "needs_mapping_review",
+      "observed_dates": [
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-07",
+        "2026-12-09",
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-14",
+        "2026-12-16",
+        "2026-12-17"
+      ],
+      "observed_days": 11,
+      "last_observed": "2026-12-17",
+      "seen_today": true,
+      "groups": [
+        "宽基指数"
+      ],
+      "biases": [
+        "bearish",
+        "mixed",
+        "negative",
+        "positive"
+      ],
+      "gap_reasons": [
+        "组合内宽基指数尚未明确口径"
+      ],
+      "candidate_indices": [],
+      "user_question": "请确认「宽基指数」的固定指数代码、供应商与是否仅作代理观察。",
       "user_reported_recurrent": false,
       "existing_proposal": false
     },
@@ -226,42 +266,6 @@
       "user_question": "请定义「券商与宽基」：拆成券商、沪深300两条独立观察，还是保留组合并明确两个指数及合成权重？",
       "user_reported_recurrent": false,
       "existing_proposal": true
-    },
-    {
-      "topic": "宽基指数",
-      "priority": "high",
-      "status": "needs_mapping_review",
-      "observed_dates": [
-        "2026-11-30",
-        "2026-12-01",
-        "2026-12-02",
-        "2026-12-03",
-        "2026-12-07",
-        "2026-12-09",
-        "2026-12-10",
-        "2026-12-11",
-        "2026-12-14",
-        "2026-12-16"
-      ],
-      "observed_days": 10,
-      "last_observed": "2026-12-16",
-      "seen_today": false,
-      "groups": [
-        "宽基指数"
-      ],
-      "biases": [
-        "bearish",
-        "mixed",
-        "negative",
-        "positive"
-      ],
-      "gap_reasons": [
-        "组合内宽基指数尚未明确口径"
-      ],
-      "candidate_indices": [],
-      "user_question": "请确认「宽基指数」的固定指数代码、供应商与是否仅作代理观察。",
-      "user_reported_recurrent": false,
-      "existing_proposal": false
     },
     {
       "topic": "出口与外贸",
@@ -465,11 +469,12 @@
         "2026-12-10",
         "2026-12-11",
         "2026-12-14",
-        "2026-12-16"
+        "2026-12-16",
+        "2026-12-17"
       ],
-      "observed_days": 26,
-      "last_observed": "2026-12-16",
-      "seen_today": false,
+      "observed_days": 27,
+      "last_observed": "2026-12-17",
+      "seen_today": true,
       "groups": [
         "AI服务器",
         "AI服务器与算力",
@@ -520,11 +525,12 @@
         "2026-12-10",
         "2026-12-11",
         "2026-12-14",
-        "2026-12-16"
+        "2026-12-16",
+        "2026-12-17"
       ],
-      "observed_days": 15,
-      "last_observed": "2026-12-16",
-      "seen_today": false,
+      "observed_days": 16,
+      "last_observed": "2026-12-17",
+      "seen_today": true,
       "groups": [
         "出口制造"
       ],
