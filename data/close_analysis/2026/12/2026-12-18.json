@@ -38,10 +38,10 @@
     },
     {
       "title": "核技术产业政策需避免与核聚变概念混同",
-      "finding": "国家原子能机构等十三部门于12月17日发布《核技术应用产业发展指导意见》，涵盖工业、医疗、农业、环境及公共安全等非动力核技术应用，并提及核聚变中间技术转化。它是中长期产业政策，不等于核聚变发电项目订单，也不足以确认当天相关股票的涨跌归因。",
+      "finding": "财联社12:12与新浪财经/智通财经11:52报道，国家原子能机构等十三部门于12月17日印发《核技术应用产业发展指导意见》，提出到2030年核技术应用产业发展质量效益显著跃升。该政策是产业背景，不等于核聚变发电项目订单，也不能单独解释当天个股涨跌。",
       "source_ids": [
-        "caea_guidance",
-        "cls_noon"
+        "cls_noon",
+        "sina_zhitong"
       ]
     },
     {
@@ -126,15 +126,6 @@
       ]
     },
     {
-      "title": "十三部门发布《核技术应用产业发展指导意见》",
-      "summary": "国家原子能机构等十三部门发布核技术应用产业指导意见，提出2030年和2035年发展目标，覆盖工业检测、核医疗、农业、环境和公共安全等应用，并提及核聚变中间技术转化。该文件聚焦非动力核技术应用，不能简单等同于核聚变电站建设或上市公司订单。",
-      "published_at_utc": null,
-      "published_date": "2026-12-17",
-      "source_ids": [
-        "caea_guidance"
-      ]
-    },
-    {
       "title": "财联社午报记录海南自贸、旅游酒店、机器人、核聚变和电力盘中活跃",
       "summary": "财联社12:12午报记录海南本地股、旅游酒店、可控核聚变、机器人和电力方向的盘中表现。该来源为午间报道，GMR仅将其作为盘中主题线索，不视为收盘板块排名。",
       "published_at_utc": "2026-12-18T04:12:00Z",
@@ -181,15 +172,6 @@
       "title": "国家移民管理局关于实施支持高标准建设海南自由贸易港6项政策措施的公告",
       "url": "https://www.nia.gov.cn/n741440/n741542/c1832135/content.html",
       "publisher": "国家移民管理局",
-      "published_at_utc": null,
-      "published_date": "2026-12-17",
-      "verification": "official_notice_full_text_date_known_time_not_published"
-    },
-    {
-      "id": "caea_guidance",
-      "title": "国家原子能机构等十三部门关于印发《核技术应用产业发展指导意见》的通知",
-      "url": "https://www.caea.gov.cn/n6760339/n6760347/c10827940/content.html",
-      "publisher": "国家原子能机构",
       "published_at_utc": null,
       "published_date": "2026-12-17",
       "verification": "official_notice_full_text_date_known_time_not_published"
