@@ -127,7 +127,7 @@ jobs:
           commit_stage "data: persist immutable A-share close $DAY" data/close data/close_diagnostics
           python -m scripts.close_review --enrich-only --date "$DAY"
           commit_stage "data: persist A-share close revisions $DAY" data/close_revisions
-          if [[ ! -f "$ANALYSIS_PATH" && ! -f "$FACTS_PATH" ]]; then
+          if [[ ! -f "$FACTS_PATH" ]]; then
             python -m scripts.close_facts_fallback --date "$DAY"
           fi
           commit_stage "data: persist A-share facts fallback $DAY" data/close_fact_analysis
