@@ -46,7 +46,7 @@ class TestCloseRecoveryReliability(unittest.TestCase):
         self.assertEqual(saved["market_date"], day)
 
     def test_kline_endpoint_fails_over_across_hosts(self):
-        payload = {"data":{"klines":[]}}
+        payload = {"data":{"klines":["2026-12-17,99,99","2026-12-18,100,100"]}}
         called = []
         def fake_read(url, timeout):
             called.append(url)
@@ -55,7 +55,7 @@ class TestCloseRecoveryReliability(unittest.TestCase):
             return json.dumps(payload).encode()
         with patch("scripts.close_review.read_url", side_effect=fake_read), \
              patch("scripts.close_review.time.sleep"):
-            result = json_api("stock/kline/get", {"secid":"1.000300"})
+            result = json_api("stock/kline/get", {"secid":"1.000300","end":"20261218"})
         self.assertEqual(result, payload["data"])
         self.assertEqual(len(called), 3)
         self.assertIn("push2his.eastmoney.com", called[0])
