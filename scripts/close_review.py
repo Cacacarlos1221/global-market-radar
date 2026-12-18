@@ -52,7 +52,7 @@ def resolve_collection_day(root=ROOT, now=None):
     """Resolve the latest bounded pending A-share session after a delayed cron."""
     local = (now or utc_now()).astimezone(BJ)
     today = local.date()
-    if local.time() >= clock(15, 30):
+    if local.weekday() < 5 and local.time() >= clock(15, 30):
         return today.isoformat()
     earliest = today - timedelta(days=4)
     candidates = set()
