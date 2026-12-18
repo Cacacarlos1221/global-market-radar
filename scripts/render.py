@@ -307,7 +307,8 @@ def render_report(data, analysis=None, home="index.html"):
     disputed = [q["label"] for q in data.get("quotes", []) if disputed_return(q)]
     if disputed:
         summary = ('<div class="notice">' + safe("、".join(disputed)) +
-                   "的涨跌幅待核实；下文如引用这些数值，请勿视为已确认收益。</div>" + summary)
+                   "的涨跌幅待核实。参考价与先前观测不一致时，先前值也可能是暂定报价；"
+                   "正文如引用相关涨跌幅，请勿视为已确认收益或据此判断涨跌方向。</div>" + summary)
     supplement_note = (" · 补采： " + ", ".join(safe(x["key"]) + "@" + safe(x["collected_at_utc"])
                                           for x in data.get("supplements", []))) if data.get("supplements") else ""
     issues = quality_flags
