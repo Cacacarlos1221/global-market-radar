@@ -2,7 +2,7 @@ name: CI checks
 on:
   pull_request:
   push:
-    branches: [main]
+    branches: [main, 'fix/**']
     paths:
       - 'scripts/**'
       - 'tests/**'
