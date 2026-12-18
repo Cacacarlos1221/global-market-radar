@@ -23,13 +23,13 @@ def read_url(url, timeout=18):
     with urllib.request.urlopen(req, timeout=timeout) as response:
         return response.read()
 
-def yahoo_chart(symbol, interval="1d", period="14d"):
+def yahoo_chart(symbol, interval="1d", period="14d", timeout=18):
     params = urllib.parse.urlencode({"interval": interval, "range": period})
     escaped = urllib.parse.quote(symbol, safe="")
     last_error = None
     for host in ("query1.finance.yahoo.com", "query2.finance.yahoo.com"):
         try:
-            data = json.loads(read_url(f"https://{host}/v8/finance/chart/{escaped}?{params}"))
+            data = json.loads(read_url(f"https://{host}/v8/finance/chart/{escaped}?{params}", timeout=timeout))
             result = data.get("chart", {}).get("result")
             if not result:
                 raise ValueError(str(data.get("chart", {}).get("error")))
