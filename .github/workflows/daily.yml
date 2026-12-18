@@ -54,8 +54,8 @@ jobs:
             exit 0
           fi
           if [[ "${{ github.event_name }}" == "schedule" && "$HOUR" > "0930" && ! -f "$REPORT_PATH" ]]; then
-            echo "SKIP: delayed scheduled run outside morning collection window."
-            exit 0
+            echo "::warning::Late scheduled recovery: persist today's raw facts with the true collected_at_utc; never create or backdate a pre-open forecast after 09:30."
+            echo "⚠️ Late facts recovery: report quality will be DEGRADED and forecast freeze remains closed." >> "$GITHUB_STEP_SUMMARY"
           fi
           if [ ! -f "$REPORT_PATH" ]; then
             python -m scripts.pipeline --collect-only --date "$REPORT_DATE"
