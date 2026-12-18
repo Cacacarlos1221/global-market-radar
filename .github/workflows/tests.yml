@@ -28,7 +28,7 @@ jobs:
                 (job["steps"] || []).each do |step|
                   script = step["run"]
                   next unless script.is_a?(String)
-                  script = script.gsub(/\\$\\{\\{.*?\\}\\}/m, "GMR_EXPR")
+                  script = script.gsub(/\$\{\{.*?\}\}/m, "GMR_EXPR")
                   _out, err, status = Open3.capture3("bash", "-n", stdin_data: script)
                   abort "#{path} job #{job_name} step #{step["name"]}: #{err}" unless status.success?
                 end
