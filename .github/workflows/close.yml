@@ -55,13 +55,13 @@ jobs:
           import json, os, re
           event = json.load(open(os.environ["GITHUB_EVENT_PATH"], encoding="utf-8"))
           days = set()
-          pattern = re.compile(r"data/(?:close_requests|close|close_revisions|close_analysis|close_fact_analysis|forecasts)/(\\d{4})/(\\d{2})/(\\d{4}-\\d{2}-\\d{2})\\.json$")
+          pattern = re.compile(r"data/(?:close_requests|close|close_revisions|close_analysis|close_fact_analysis|forecasts)/(\d{4})/(\d{2})/(\d{4}-\d{2}-\d{2})\.json$")
           for commit in event.get("commits", []):
-              for field in ("added", "modified", "removed"):
-                  for path in commit.get(field, []):
-                      match = pattern.fullmatch(path)
-                      if match and match.group(1) == match.group(3)[:4] and match.group(2) == match.group(3)[5:7]:
-                          days.add(match.group(3))
+            for field in ("added", "modified", "removed"):
+              for path in commit.get(field, []):
+                match = pattern.fullmatch(path)
+                if match and match.group(1) == match.group(3)[:4] and match.group(2) == match.group(3)[5:7]:
+                  days.add(match.group(3))
           print(max(days) if days else "")
           PY
             )
@@ -80,13 +80,11 @@ jobs:
           set -euo pipefail
           DAY="$GMR_DAY"
           TODAY=$(TZ=Asia/Shanghai date +%F)
-          REQUEST_PATH="data/close_requests/$DAY.json"
           REQUEST_PATH="data/close_requests/${DAY:0:4}/${DAY:5:2}/$DAY.json"
           FORECAST_PATH="data/forecasts/${DAY:0:4}/${DAY:5:2}/$DAY.json"
           ANALYSIS_PATH="data/close_analysis/${DAY:0:4}/${DAY:5:2}/$DAY.json"
           CLOSE_PATH="data/close/${DAY:0:4}/${DAY:5:2}/$DAY.json"
           FACTS_PATH="data/close_fact_analysis/${DAY:0:4}/${DAY:5:2}/$DAY.json"
-          REVISION_PATH="data/close_revisions/${DAY:0:4}/${DAY:5:2}/$DAY.json"
           commit_stage() {
             message="$1"; shift
             for path in "$@"; do
@@ -106,11 +104,8 @@ jobs:
           import json, sys
           from datetime import datetime, timezone
           day, path = sys.argv[1:]
-          data = {"schema_version":"1.0","report_date":day,
-                  "created_at_utc":datetime.now(timezone.utc).isoformat(),
-                  "reason":"bounded_late_schedule_recovery",
-                  "note":"仅请求核验该日期真实收盘K线；无同日K线不得生成收盘快照。"}
-          open(path,"w",encoding="utf-8").write(json.dumps(data,ensure_ascii=False,indent=2)+"\\n")
+          data = {"schema_version":"1.0","report_date":day,"created_at_utc":datetime.now(timezone.utc).isoformat(),"reason":"bounded_late_schedule_recovery","note":"仅请求核验该日期真实收盘K线；无同日K线不得生成收盘快照。"}
+          open(path,"w",encoding="utf-8").write(json.dumps(data,ensure_ascii=False,indent=2)+"\n")
           PY
           fi
           if [[ ! -f "$CLOSE_PATH" ]]; then
@@ -118,8 +113,7 @@ jobs:
             python -m scripts.close_review --collect-only --date "$DAY" --allow-late-recovery
             collect_rc=$?
             set -e
-            # Commit raw facts/attempt diagnostics immediately, even when the collector
-            # reports that no same-day K-line exists.
+            # Commit raw facts/attempt diagnostics immediately, even when no same-day K-line exists.
             commit_stage "data: checkpoint A-share close attempt $DAY" data/close data/close_diagnostics data/close_requests
             if [[ "$collect_rc" -ne 0 ]]; then
               echo "::error::No valid same-day close snapshot for $DAY; diagnostic attempt was checkpointed."
