@@ -229,6 +229,12 @@ def json_api(endpoint, params):
                     raise ValueError("接口返回缺失data: " + endpoint)
                 if board_list and int(params.get("pn", 1)) == 1 and not data.get("diff"):
                     raise ValueError("板块排行接口返回空列表")
+                if kline:
+                    bars = data.get("klines") or []
+                    expected = str(params.get("end") or "")
+                    latest = str(bars[-1]).split(",")[0].replace("-", "") if bars else ""
+                    if len(bars) < 2 or not expected or latest != expected:
+                        raise ValueError("K线接口未返回目标日及前一交易日有效日K")
                 return data
             except Exception as exc:
                 last_error = exc
