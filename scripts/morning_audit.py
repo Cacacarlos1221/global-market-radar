@@ -42,6 +42,16 @@ def audit(day, root=ROOT, now=None):
             result["errors"].append("snapshot report_date mismatch")
         if not data.get("collected_at_utc"):
             result["warnings"].append("no snapshot collected_at_utc provenance")
+        else:
+            try:
+                collected = parsed_utc(data["collected_at_utc"])
+                collected_local = collected.astimezone(BJ)
+                if collected_local.date().isoformat() != day or collected > now:
+                    result["errors"].append("snapshot collected_at_utc is inconsistent with report date or audit time")
+                elif collected_local.time() >= time(9, 30):
+                    result["warnings"].append("late recovery snapshot collected after pre-open deadline; do not treat it as a pre-open data freeze")
+            except (TypeError, ValueError) as exc:
+                result["errors"].append("invalid snapshot collected_at_utc: " + str(exc))
         mapping = {q.get("key"): q for q in data.get("quotes", [])}
         for key in CORE:
             q = mapping.get(key, {})
@@ -109,7 +119,7 @@ def audit(day, root=ROOT, now=None):
     result["errors"] = list(dict.fromkeys(result["errors"]))
     result["report_status"] = ("FAILED" if not result["report_published"] or result["errors"]
                                else "DEGRADED" if any(
-                                   "unavailable" in w or "not generated before" in w
+                                   "unavailable" in w or "not generated before" in w or "late recovery" in w
                                    for w in result["warnings"]) else "COMPLETE")
     result["pages_http_verified"] = False  # Local audit cannot verify external Pages.
     return result
