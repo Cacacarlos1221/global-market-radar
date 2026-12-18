@@ -4,7 +4,7 @@ import hashlib
 import json
 import time
 import urllib.parse
-from datetime import datetime, time as clock, timezone
+from datetime import datetime, time as clock, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 from .pipeline import ROOT, dump_json
@@ -47,6 +47,54 @@ def as_utc(value):
     if dt.tzinfo is None:
         raise ValueError("时间必须包含时区")
     return dt.astimezone(timezone.utc)
+
+def resolve_collection_day(root=ROOT, now=None):
+    """Resolve the latest bounded pending A-share session after a delayed cron."""
+    local = (now or utc_now()).astimezone(BJ)
+    today = local.date()
+    if local.weekday() < 5 and local.time() >= clock(15, 30):
+        return today.isoformat()
+    earliest = today - timedelta(days=4)
+    candidates = set()
+    for folder in ("close_requests", "forecasts", "analysis"):
+        base = root / "data" / folder
+        if not base.exists():
+            continue
+        for path in base.glob("*/*/*.json"):
+            try:
+                candidate = datetime.strptime(path.stem, "%Y-%m-%d").date()
+            except ValueError:
+                continue
+            if (earliest <= candidate < today and candidate.weekday() < 5
+                    and not data_path(root, "close", candidate.isoformat()).exists()):
+                candidates.add(candidate)
+    if candidates:
+        return max(candidates).isoformat()
+    candidate = today - timedelta(days=1)
+    while candidate.weekday() >= 5:
+        candidate -= timedelta(days=1)
+    return candidate.isoformat() if (today - candidate).days <= 4 else today.isoformat()
+
+def record_collection_attempt(day, root, now, status, observed_count, benchmark, warnings):
+    """Persist a price-free audit record even when no valid same-day K-line exists."""
+    path = data_path(root, "close_diagnostics", day)
+    previous = {}
+    if path.exists():
+        try:
+            previous = load_json(path)
+        except (OSError, ValueError, TypeError):
+            previous = {}
+    attempts = list(previous.get("attempts", []))
+    attempts.append({
+        "attempted_at_utc": now.astimezone(timezone.utc).isoformat(),
+        "status": status,
+        "observed_close_instruments": int(observed_count),
+        "benchmark_status": benchmark.get("status") if isinstance(benchmark, dict) else "unknown",
+        "warning_count": len(warnings),
+        "warnings": list(warnings[:100])
+    })
+    dump_json(path, {"schema_version": "1.0", "report_date": day,
+                     "latest_status": status, "attempts": attempts[-10:]})
 
 def approved_watchlist(root, day, now):
     """Apply only user-confirmed sector tracks with a strictly future effective day."""
@@ -137,11 +185,12 @@ def freeze_forecast(day, root=ROOT, now=None):
 API_LAST_REQUEST = 0.0
 # Public price endpoints may hang; the after-close workflow has a 26 minute job timeout.
 # Keep per-call waits bounded and prefer a flagged partial snapshot over losing the whole run.
-API_TIMEOUT_SECONDS = 7
-MAX_COLLECTION_SECONDS = 480
+API_TIMEOUT_SECONDS = 4
+MAX_COLLECTION_SECONDS = 360
+MAX_CONSECUTIVE_BOARD_FAILURES = 3
 
 def json_api(endpoint, params):
-    """Rate-limit public quotes; fail over across documented board-list endpoints."""
+    """Rate-limit public quotes and fail over across independent Eastmoney hosts."""
     global API_LAST_REQUEST
     params = dict(params)
     kline = endpoint.startswith("stock/kline/")
@@ -153,12 +202,21 @@ def json_api(endpoint, params):
                       "push2.eastmoney.com")
         hosts = [BASE, "https://push2delay.eastmoney.com/api/qt/",
                  "https://" + board_host + "/api/qt/"]
+        attempts = 1
+    elif kline:
+        # GitHub runners can be disconnected by push2his. Try independent public
+        # Eastmoney front doors, but never fall back to a stale bar.
+        hosts = ["https://push2his.eastmoney.com/api/qt/",
+                 "https://push2.eastmoney.com/api/qt/",
+                 "https://push2delay.eastmoney.com/api/qt/"]
+        attempts = 1
     else:
-        hosts = ["https://push2his.eastmoney.com/api/qt/" if kline else BASE]
+        hosts = [BASE]
+        attempts = 2
     last_error = None
     for host in dict.fromkeys(hosts):
         url = host + endpoint + "?" + urllib.parse.urlencode(params)
-        for attempt in range(1 if board_list else 2):
+        for attempt in range(attempts):
             pause = 1.1 - (time.monotonic() - API_LAST_REQUEST)
             if pause > 0:
                 time.sleep(pause)
@@ -171,13 +229,19 @@ def json_api(endpoint, params):
                     raise ValueError("接口返回缺失data: " + endpoint)
                 if board_list and int(params.get("pn", 1)) == 1 and not data.get("diff"):
                     raise ValueError("板块排行接口返回空列表")
+                if kline:
+                    bars = data.get("klines") or []
+                    expected = str(params.get("end") or "")
+                    latest = str(bars[-1]).split(",")[0].replace("-", "") if bars else ""
+                    if len(bars) < 2 or not expected or latest != expected:
+                        raise ValueError("K线接口未返回目标日及前一交易日有效日K")
                 return data
             except Exception as exc:
                 last_error = exc
                 if attempt == 0 and not board_list:
-                    time.sleep(1)
-        if board_list:
-            print(f"GMR_CLOSE board-list host fallback after {host}: {str(last_error)[:110]}", flush=True)
+                    time.sleep(0.2)
+        if board_list or kline:
+            print(f"GMR_CLOSE host fallback after {host}: {str(last_error)[:110]}", flush=True)
     raise RuntimeError("Eastmoney API unavailable: " + str(last_error)[:180])
 
 def get_diff(data):
@@ -242,7 +306,7 @@ def yahoo_benchmark_fallback(day, warnings):
     """Use CSI300 Yahoo daily bars only when Eastmoney benchmark is unavailable."""
     from .sources import yahoo_chart, parse_bars
     try:
-        bars = parse_bars(yahoo_chart("000300.SS", "1d", "14d"))
+        bars = parse_bars(yahoo_chart("000300.SS", "1d", "14d", timeout=API_TIMEOUT_SECONDS))
         if len(bars) < 2 or bars[-1]["market_date"] != day:
             raise ValueError("Yahoo benchmark has no same-day close")
         previous, close = bars[-2]["value"], bars[-1]["value"]
@@ -257,12 +321,37 @@ def yahoo_benchmark_fallback(day, warnings):
         return {"status": "unavailable", "change_pct": None, "market_date": None,
                 "source": "Yahoo Finance chart API (unofficial)", "secid": "000300.SS"}
 
+def yahoo_stock_fallback(secid, day):
+    """Use a same-day Yahoo daily bar for a single A-share only; never for board indices."""
+    market, code = secid.split(".", 1)
+    if market not in ("0", "1") or len(code) != 6 or not code.isdigit():
+        raise ValueError("not an A-share stock secid")
+    symbol = code + (".SZ" if market == "0" else ".SS")
+    from .sources import yahoo_chart, parse_bars
+    bars = parse_bars(yahoo_chart(symbol, "1d", "14d", timeout=API_TIMEOUT_SECONDS))
+    if len(bars) < 2 or bars[-1]["market_date"] != day:
+        raise ValueError(f"Yahoo {symbol} has no same-day close")
+    previous, close = bars[-2]["value"], bars[-1]["value"]
+    if previous <= 0 or close <= 0:
+        raise ValueError(f"Yahoo {symbol} has invalid close")
+    return {"market_date": day, "close": close, "reference_close": previous,
+            "change_pct": round((close / previous - 1) * 100, 4),
+            "value_kind": "daily_close", "source": "Yahoo Finance chart API (unofficial)",
+            "secid": symbol}
+
 def safe_bar(secid, day, warnings, label):
     try:
         result = close_bar(secid, day)
         return {"status": "ok", **result}
     except Exception as exc:
         warnings.append(f"{label}: {str(exc)[:170]}")
+        if secid not in ("1.000300", "1.000001"):
+            try:
+                fallback = yahoo_stock_fallback(secid, day)
+                warnings.append(f"{label}: same-day Yahoo fallback used after Eastmoney failure")
+                return {"status": "ok", **fallback}
+            except Exception as fallback_exc:
+                warnings.append(f"{label} Yahoo fallback: {str(fallback_exc)[:150]}")
         return {"status": "unavailable", "change_pct": None, "market_date": None,
                 "source": SOURCE, "secid": secid}
 
@@ -345,16 +434,23 @@ def effective_close(root, day):
     version = data_path(root, "close_revisions", day)
     return load_json(version if version.exists() else data_path(root, "close", day))
 
-def collect_close(day, root=ROOT, now=None):
+def collect_close(day, root=ROOT, now=None, allow_late_recovery=False):
     now = now or utc_now()
     local = now.astimezone(BJ)
-    if local.date().isoformat() != day or local.time() < clock(15, 30):
-        return "not_collection_window"
-    if local.weekday() >= 5:
-        return "weekend"
+    target = datetime.strptime(day, "%Y-%m-%d").date()
     out = data_path(root, "close", day)
     if out.exists():
         return "already_collected"
+    if target.weekday() >= 5:
+        return "weekend"
+    same_day_window = local.date() == target and local.time() >= clock(15, 30)
+    late_anchor = (data_path(root, "close_requests", day).exists()
+                   or data_path(root, "forecasts", day).exists()
+                   or data_path(root, "analysis", day).exists())
+    late_window = (allow_late_recovery and local.date() > target
+                   and (local.date() - target).days <= 4 and late_anchor)
+    if not (same_day_window or late_window):
+        return "not_collection_window"
     warnings = []
     started = time.monotonic()
     def past_budget():
@@ -379,14 +475,27 @@ def collect_close(day, root=ROOT, now=None):
     board_by_kind_name = {(b["kind"], b["name"]): b for b in boards}
     selected = find_tracks(plan)
     observed_board_cache, stock_cache = {}, {}
+    board_failures, board_circuit_open = 0, False
     def board_price(board):
+        nonlocal board_failures, board_circuit_open
         key = board["code"]
         if key not in observed_board_cache:
-            if past_budget():
+            if board_circuit_open:
+                observed_board_cache[key] = {"status": "unavailable", "change_pct": None, "market_date": None}
+            elif past_budget():
                 warnings.append("time budget exhausted before board: " + board["name"])
-                return {"status": "unavailable", "change_pct": None, "market_date": None}
-            observed_board_cache[key] = safe_bar("90." + key, day, warnings, board["name"])
-            time.sleep(0.2)
+                observed_board_cache[key] = {"status": "unavailable", "change_pct": None, "market_date": None}
+            else:
+                quote = safe_bar("90." + key, day, warnings, board["name"])
+                observed_board_cache[key] = quote
+                if quote.get("status") == "ok":
+                    board_failures = 0
+                else:
+                    board_failures += 1
+                    if board_failures >= MAX_CONSECUTIVE_BOARD_FAILURES:
+                        board_circuit_open = True
+                        warnings.append("board quote circuit breaker opened after consecutive source failures; remaining hot-sector scan skipped")
+                time.sleep(0.2)
         return observed_board_cache[key]
     def stock_price(item):
         code, market, name = item
@@ -452,6 +561,8 @@ def collect_close(day, root=ROOT, now=None):
     print(f"GMR_CLOSE stage=hot elapsed={time.monotonic()-started:.1f}s groups={len(groups)}", flush=True)
     hot = []
     for board in sorted(live_boards, key=lambda b: b["change_pct_indicative"] if isinstance(b["change_pct_indicative"], (int, float)) else -999, reverse=True):
+        if board_circuit_open:
+            break
         if past_budget():
             warnings.append("time budget exhausted; remaining hot sector scan skipped")
             break
@@ -483,6 +594,7 @@ def collect_close(day, root=ROOT, now=None):
         + [b["quote"] for b in hot]
     )
     if not observed_count:
+        record_collection_attempt(day, root, now, "no_same_day_close_data", observed_count, benchmark, warnings)
         return "no_same_day_close_data: " + "; ".join(warnings)
     print(f"GMR_CLOSE stage=saving elapsed={time.monotonic()-started:.1f}s confirmed_quotes={observed_count}", flush=True)
     result = {"schema_version": "1.1", "report_date": day, "market_date": day,
@@ -499,6 +611,7 @@ def collect_close(day, root=ROOT, now=None):
               "methodology": "没有冻结也应生成盘后收盘观察报告；只对已冻结的方向性组合研判计分，未冻结晨报只能定性对照。子板块需同日原名指数；代理、watch/mixed/neutral 不计分。"
              }
     dump_json(out, result)
+    record_collection_attempt(day, root, now, "collected", observed_count, benchmark, warnings)
     return "collected"
 
 def enrich_close(day, root=ROOT):
@@ -675,12 +788,16 @@ def main():
     mode.add_argument("--render-only", action="store_true")
     mode.add_argument("--enrich-only", action="store_true")
     mode.add_argument("--check", action="store_true")
+    mode.add_argument("--resolve-target-date", action="store_true")
+    p.add_argument("--allow-late-recovery", action="store_true",
+                   help="仅工作流用于近期且有明确请求/预测锚点的延迟补采；普通 --date 不启用")
     args = p.parse_args()
     day = args.date or utc_now().astimezone(BJ).date().isoformat()
     datetime.strptime(day, "%Y-%m-%d")
-    if args.freeze_only: print(freeze_forecast(day))
+    if args.resolve_target_date: print(resolve_collection_day())
+    elif args.freeze_only: print(freeze_forecast(day))
     elif args.collect_only:
-        result = collect_close(day)
+        result = collect_close(day, allow_late_recovery=args.allow_late_recovery)
         print(result)
         if result not in ("collected", "already_collected", "weekend", "not_collection_window"):
             raise SystemExit(1)

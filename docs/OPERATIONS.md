@@ -205,3 +205,11 @@ python -m scripts.close_review --check --date YYYY-MM-DD
 - scripts.morning_delivery 状态：WAITING_FACTS / WAITING_RESEARCH / WAITING_RELEASE / INVALID_INPUT / REPOSITORY_READY。每轮Actions artifact保留30天，记录事实、订正、分析、冻结文件SHA256、独立发布与冻结检查。daily内的状态是本地工作区检查；watchdog检出main并核验线上首页、日期页HTTP内容SHA256。线上无法确认则为DEGRADED，不以GitHub绿色运行代替上线验收。09:00后仍缺完整仓库报告则工作流明确失败；09:30后缺冻结单列告警，交易日仍需核实。
 - 研究仍由ChatGPT主总控及独立补救任务提供；目前没有另行配置具备可靠检索能力的API worker，因此不能保证在两个研究任务同时失败时自动生成经核验的新闻。不得用无源摘要或模板绕过质量门禁。若未来启用独立API worker，应单独设置凭证、预算和来源核验，接入同一只新增、不覆盖的分析提交契约。
 - 手工验收：`python -m unittest discover -s tests -v`；`python -m scripts.morning_delivery --date YYYY-MM-DD --output /tmp/gmr-status.json --check-pages`；Actions中可下载morning-delivery或morning-state审计JSON。回滚使用Git revert代码提交，不回退或改写已产生的行情、分析、预测记录。
+
+## 2026-12-18 生产恢复补充
+
+- 盘后行情源异常时，先看 `data/close_diagnostics/YYYY/MM/YYYY-MM-DD.json` 和对应 Actions artifact；只有 `data/close` 存在且内部 `market_date` 等于报告日才算取得收盘行情。诊断文件不等于行情快照或可发布报告。
+- 盘后采集已增加 K 线多域名切换、个股同日 Yahoo 备用源、板块连续失败熔断，以及采集/修订/事实版/HTML 分阶段提交。原始收盘快照仍不可覆盖；后续补数只能写入带 SHA256 的修订层。
+- 延迟到次日的 schedule 会优先从 push 数据路径或最近待处理请求/冻结文件确定目标日期；跨日补采仅在工作流显式启用且存在同日锚点、日期不超过 4 天时开放。不得用 `--date` 单独回补历史价格。
+- 晨报 GitHub schedule 即使超过 09:30 也会保存带真实采集时间的原始事实，但不会补冻。迟到事实不能被伪装为盘前快照，报告质量标记 DEGRADED；watchdog 可在北京时间 16:30 前对缺失事实做一次有界补触发。
+- `close_preflight` 的预测冻结检查与历史事实版回归测试分离；无冻结时显示 DEGRADED，但继续执行回归测试，避免评分门禁阻断盘后安全网。

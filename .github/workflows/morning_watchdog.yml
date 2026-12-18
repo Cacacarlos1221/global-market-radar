@@ -48,15 +48,15 @@ jobs:
           if-no-files-found: warn
           retention-days: 30
       - name: Bounded recovery dispatch
-        if: github.event_name == 'schedule' && (github.event.schedule == '12 0 * * *' || github.event.schedule == '37 0 * * *')
+        if: github.event_name == 'schedule'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
           stage=$(jq -r .stage /tmp/gmr-morning-status.json)
           now=$(TZ=Asia/Shanghai date +%H%M)
-          if [[ "$now" < "0615" || "$now" > "0920" ]]; then
-            echo "Outside bounded recovery window"
+          if [[ "$now" < "0615" || "$now" > "1630" ]]; then
+            echo "Outside bounded recovery window (06:15-16:30 Beijing)"
             exit 0
           fi
           forecast=$(jq -r .forecast_state /tmp/gmr-morning-status.json)

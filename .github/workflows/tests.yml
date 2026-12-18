@@ -2,7 +2,7 @@ name: CI checks
 on:
   pull_request:
   push:
-    branches: [main]
+    branches: [main, 'fix/**']
     paths:
       - 'scripts/**'
       - 'tests/**'
@@ -19,4 +19,20 @@ jobs:
         with:
           python-version: '3.12'
       - run: python -m unittest discover -s tests -v
+      - name: Validate workflow YAML and embedded shell
+        run: |
+          ruby -ryaml -ropen3 -e '
+            ARGV.each do |path|
+              document = YAML.load_file(path)
+              (document["jobs"] || {}).each do |job_name, job|
+                (job["steps"] || []).each do |step|
+                  script = step["run"]
+                  next unless script.is_a?(String)
+                  script = script.gsub(/\$\{\{.*?\}\}/m, "GMR_EXPR")
+                  _out, err, status = Open3.capture3("bash", "-n", stdin_data: script)
+                  abort "#{path} job #{job_name} step #{step["name"]}: #{err}" unless status.success?
+                end
+              end
+            end
+          ' .github/workflows/close.yml .github/workflows/daily.yml .github/workflows/morning_watchdog.yml .github/workflows/close_preflight.yml
       - run: python -m scripts.pipeline --render-only

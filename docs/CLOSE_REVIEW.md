@@ -147,3 +147,16 @@ GitHub scheduled 工作流存在排队和延误，不承诺准点完成或无限
 - `--check`若返回`published=true, status=DEGRADED, has_independent_research=false, analysis_mode=facts_only_fallback`，说明**当天有真实行情报告，但完整盘后研究仍然缺失**；不能称COMPLETE。仅当研究JSON存在且通过验证时才可标记独立研究已完成；另外行情自身的质量异常仍可能使最终状态DEGRADED。
 - GitHub收盘采集工作流在行情有效且研究缺失时生成事实版+HTML，连同原始数据一起提交`main`；若行情没有任何有效同日K线，绝不发布假报告。
 - 每个交易日09:20前后调用`python -m scripts.close_preflight --date YYYY-MM-DD`，从最近一份真实历史行情复制到临时目录，验证无研究事实版发布以及正式研究优先切换。2026-11-10早上的实际GitHub演练通过。预检不修改历史数据，不保证GitHub schedule的触发准点。
+
+## 2026-12-18 盘后采集与延迟调度恢复修复
+
+**已核验的故障根因**：2026-12-18 的 GitHub Actions 日志显示，`push2his.eastmoney.com` 对沪深300、板块及个股日K请求连续返回连接关闭；旧采集器只使用该 K 线域名，且在无行情时仍继续扫描数百个热门板块，最终耗尽采集预算。由于所有候选报价均无有效同日 K 线，采集器按契约没有写入 `data/close`。同日晨报主工作流延迟到 09:30 后启动时又直接跳过缺失原始快照；watchdog 的恢复步骤只允许 08:12/08:37 事件且 09:20 后禁用，导致迟到运行无法补采事实。
+
+**恢复规则**：
+- `close.yml` 对日期只解析一次：push 事件优先从具体数据路径提取报告日；手动运行可显式输入 `target_date`；schedule 事件使用 `scripts.close_review --resolve-target-date` 解析最近 4 个自然日内尚未落库的请求/冻结/晨报日期。
+- 普通 `--date` 仍不是历史回补开关。只有工作流显式传入 `--allow-late-recovery`，且目标日距当前不超过 4 天并存在同日报告请求、预测冻结或晨报分析锚点，才允许跨午夜补采。目标日期必须为工作日，保存仍要求行情源返回完全相同的 `market_date`。
+- K 线请求依次尝试 `push2his`、`push2`、`push2delay`；个股可用 Yahoo 日K作为第二来源，但必须核验市场日期完全等于目标日。板块指数不以个股或旧指数替代。连续板块报价失败触发熔断，停止无意义的数百项扫描。
+- 没有任何有效同日行情时，不生成 `data/close`，而是将不含价格的失败原因、尝试时间和错误写入 `data/close_diagnostics` 并保留 Actions artifact。
+- `close.yml` 在采集后立即提交原始行情/诊断；补充修订、事实版、渲染报告分别单独提交。bot 的持久化 push 不会再次启动自身工作流，避免递归；feature branch push 不得写入 main。
+- 晨报定时任务即使在 09:30 后才启动，也继续持久化带真实 `collected_at_utc` 的原始事实；不会补造或回填预测冻结。迟到快照在审计中标记 DEGRADED。watchdog 在 16:30 前可对缺失原始事实做有界补触发。
+- 盘前冻结缺失只影响预测评分资格，不得阻止盘后事实版 smoke test；`close_preflight` 仍会运行历史事实版回归，缺冻结时明确输出 `preflight_status=DEGRADED`。
