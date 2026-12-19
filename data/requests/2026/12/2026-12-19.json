@@ -1,0 +1,6 @@
+{
+  "report_date": "2026-12-19",
+  "requested_at_utc": "2026-12-19T00:07:19.667Z",
+  "requested_by": "chatgpt_scheduled_orchestrator",
+  "reason": "Daily and curated missing; request absent; active runs not enumerable via connector; idempotent fallback per 2026-12-18 rule."
+}
