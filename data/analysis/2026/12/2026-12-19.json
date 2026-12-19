@@ -1,0 +1,169 @@
+{
+  "report_date": "2026-12-19",
+  "generated_at_utc": "2026-12-19T00:49:53.175Z",
+  "market_summary": "北京时间08:07:39原始与有效行情落库，未见订正。12月18日纳指24888.18（+1.9164%）、标普7301.33（+1.4553%）、道指49574.63（+1.2269%），科技修复与广泛反弹得到外部报道支持。美元人民币6.6950（-0.2384%）、澳元人民币4.3334（+1.0226%）、澳元美元0.646245（+0.2553%，19日早间日线）；美元指数106.441（+0.3687%），十年美债收益率4.979%，较参考值升0.8基点。布伦特88.23（-1.5949%）、黄金3675.10（-1.5932%）均为供应商日线，不等于正式结算。上证仍为17日滞后值，不用于最新涨跌判断；沪深300为18日3990.70，缺参考收盘与涨跌幅。今日周六，A股休市。",
+  "news_digest": {
+    "overview": "全球市场呈现科技股修复与货币紧缩并存的格局。日本央行加息、美国利率预期及中美贸易休战延长信号共同影响跨境资金配置。黄金走弱而能源运输风险仍存，说明风险资产反弹并不意味着宏观压力消失。周末应重点跟踪正式贸易安排、下周通胀数据及科技企业订单，而非把隔夜涨幅直接外推为A股表现。",
+    "items": [
+      {
+        "title": "科技反弹与美光逆势承压",
+        "summary": "12月18日美国股市延续反弹，纳指上涨约1.92%。路透报道半导体板块近期从大幅调整中修复，但美光当日逆势下跌，市场对中国需求、出口限制及数据中心建设约束仍有顾虑。",
+        "market_impact": "科技风险偏好回升可能带动亚洲算力产业链估值修复，但个股分化表明盈利兑现仍是关键。若订单与资本开支指引未改善，反弹可能仅是仓位回补。",
+        "source_ids": [
+          "S1",
+          "S2"
+        ],
+        "importance": "high"
+      },
+      {
+        "title": "美联储紧缩预期与消费调查",
+        "summary": "12月18日纽约联储主席威廉姆斯接受采访，指出当前经济前景意味着需要更高利率。密歇根大学12月消费者信心终值上修至56.4，一年通胀预期为3.5%，显示需求与物价压力仍需观察。",
+        "market_impact": "紧缩预期通过美元和长端收益率提高成长资产折现率，也可能增加新兴市场融资压力。若下周PCE低于预期，利率压力有望缓和；反之科技反弹面临考验。",
+        "source_ids": [
+          "S2"
+        ],
+        "importance": "high"
+      },
+      {
+        "title": "日本央行继续加息",
+        "summary": "12月18日日本央行以7比2投票加息25基点至1.5%，并保留进一步加息的政策方向。日元在决议后出现双向波动，央行没有给出下一次调整的明确时间。",
+        "market_impact": "日本融资成本上升可能影响套息交易和跨境资金配置，但汇率反应取决于美日利差及市场预期。若日元快速升值，需警惕高杠杆资产同步减仓。",
+        "source_ids": [
+          "S2",
+          "S5"
+        ],
+        "importance": "high"
+      },
+      {
+        "title": "中美贸易休战延长信号",
+        "summary": "12月18日前后英国金融时报报道，中方释放进一步延长中美贸易休战安排的信号，原安排到期日为1月10日。延长期限尚未披露，美国先进芯片出口限制并未因此自动解除。",
+        "market_impact": "关税不确定性下降有助于出口订单规划及风险偏好，但关键矿产与先进芯片许可仍可能形成摩擦。只有正式文件和实际订单改善才能支持盈利上修。",
+        "source_ids": [
+          "S3"
+        ],
+        "importance": "high"
+      },
+      {
+        "title": "黄金承压与能源运输风险",
+        "summary": "12月18日路透报道黄金在美元和利率压力下继续走弱；同期中东油轮遇袭消息仍引发运输担忧。仓库布伦特日线下跌1.59%，与部分报道的油价口径不同，不应混同为同一结算时点。",
+        "market_impact": "黄金面临持有机会成本上升，能源则同时受到供应风险与需求预期影响。油价若因运输中断反弹，可能增加航空化工成本并重新推高通胀预期。",
+        "source_ids": [
+          "S4",
+          "S5"
+        ],
+        "importance": "high"
+      }
+    ]
+  },
+  "news_sources": [
+    {
+      "id": "S1",
+      "publisher": "Reuters",
+      "title": "Stocks jump more than 1%; yen briefly strengthens after BOJ hike",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-18/",
+      "published_at_utc": null,
+      "verification": "已核验公开报道摘要及日期，精确发布时间未确认"
+    },
+    {
+      "id": "S2",
+      "publisher": "Newsquawk",
+      "title": "US Market Wrap: Stocks continue to rebound while Dollar jumps on quad witching",
+      "url": "https://www.newsquawk.com/headlines/us-market-wrap-stocks-continue-to-rebound-while-dollar-jumps-on-quad-witching",
+      "published_at_utc": "2026-12-18T21:41:00Z",
+      "verification": "已核验公开正文及明确UTC发布时间"
+    },
+    {
+      "id": "S3",
+      "publisher": "Financial Times",
+      "title": "China signals extension of US trade war truce",
+      "url": "https://www.ft.com/content/3c0ab26b-4e82-4f1a-ac42-af2f9279d9ea",
+      "published_at_utc": null,
+      "verification": "已核验公开报道摘要及日期，精确发布时间未确认"
+    },
+    {
+      "id": "S4",
+      "publisher": "Reuters",
+      "title": "Gold set for second weekly fall as hawkish Fed keeps investors wary",
+      "url": "https://www.reuters.com/world/india/gold-poised-second-weekly-fall-fed-rate-concerns-loom-2026-12-18/",
+      "published_at_utc": null,
+      "verification": "已核验公开报道摘要及日期，精确发布时间未确认"
+    },
+    {
+      "id": "S5",
+      "publisher": "Newsquawk",
+      "title": "Daily European Opening News - 18th December 2026",
+      "url": "https://www.newsquawk.com/headlines/newsquawk-daily-european-opening-news---18th-december-2026",
+      "published_at_utc": "2026-12-18T06:28:00Z",
+      "verification": "已核验公开正文及明确UTC发布时间"
+    }
+  ],
+  "a_share_bias": "mixed",
+  "a_share_outlook": "今日为周六，A股休市，以下仅为下一交易日条件观察，不作为今日盘前预测或评分。海外科技反弹及贸易休战延长信号提供情绪支持，但美元指数上涨、十年美债收益率接近5%、美光逆势走弱构成约束。上证报价滞后、沪深300缺涨跌幅，国内市场基准置信度有限。若下一交易日高开后宽基守住3990.70附近且科技相对强度、成交额和上涨家数同步扩张，修复情景更可信；若高开缩量且人民币走弱，警惕冲高回落。若低开后成交扩散并收复参考点位，可观察低开修复；若放量下行则防御情景占优。周末新增政策及海外消息须在下个交易日重新核验。",
+  "a_share_sectors": [
+    {
+      "sector": "半导体",
+      "bias": "positive",
+      "reason": "美股芯片反弹改善风险偏好，但美光逆势下跌说明需求和出口约束仍在。下个交易日观察设备材料与设计板块相对强度及订单兑现。"
+    },
+    {
+      "sector": "AI服务器",
+      "bias": "mixed",
+      "reason": "海外算力估值修复有利于情绪，长端利率接近5%却提高项目融资成本。观察云厂商资本开支、服务器交付和成交承接。"
+    },
+    {
+      "sector": "存储芯片",
+      "bias": "mixed",
+      "reason": "美光财报后承压提示市场重视需求质量而非单纯业绩超预期。观察国内存储报价、库存及客户采购，若订单走弱则修复受限。"
+    },
+    {
+      "sector": "券商",
+      "bias": "mixed",
+      "reason": "海外风险偏好改善可能促进交易活跃，但国内宽基回报数据不完整。下个交易日须以成交额、上涨家数及宽基承接验证。"
+    },
+    {
+      "sector": "宽基指数",
+      "bias": "mixed",
+      "reason": "美股普涨与美元利率压力并存，沪深300点位可参考但缺涨跌幅。观察下一交易日市场广度与3990.70附近承接，避免直接外推。"
+    },
+    {
+      "sector": "出口制造",
+      "bias": "mixed",
+      "reason": "贸易休战延长信号降低部分关税风险，但人民币相对美元升值可能影响外币收入折算。关注正式条款、订单与套保情况。"
+    },
+    {
+      "sector": "新能源",
+      "bias": "mixed",
+      "reason": "高利率抑制融资需求，油价波动改变替代能源相对成本，但不能直接推断销量。关注电池价格、整车订单及终端库存。"
+    },
+    {
+      "sector": "有色金属",
+      "bias": "mixed",
+      "reason": "黄金下跌反映利率压力，澳元人民币上涨不等于工业需求改善。观察美元、金属库存及现货升贴水，区分贵金属与工业金属。"
+    },
+    {
+      "sector": "稀土",
+      "bias": "watch",
+      "reason": "贸易休战信号尚未落实为关键矿产许可变更，供给预期可能反复。关注正式出口文件、磁材报价及下游订单变化。"
+    },
+    {
+      "sector": "光通信",
+      "bias": "mixed",
+      "reason": "海外科技反弹改善数据中心产业链情绪，但建设规则与融资成本仍有约束。关注光模块订单、交付及板块成交相对强度。"
+    }
+  ],
+  "risks": [
+    "上证滞后及沪深300缺参考收盘，不能作为完整国内回报证据。",
+    "下周美国PCE及利率预期变化可能压制成长估值。",
+    "贸易休战期限及芯片出口许可尚未确认。",
+    "中东运输风险与油价口径差异需持续核验。",
+    "周末新增信息可能改变下一交易日情景，不冻结今日预测。"
+  ],
+  "uncertainty": "high",
+  "evidence_urls": [
+    "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-18/",
+    "https://www.newsquawk.com/headlines/us-market-wrap-stocks-continue-to-rebound-while-dollar-jumps-on-quad-witching",
+    "https://www.ft.com/content/3c0ab26b-4e82-4f1a-ac42-af2f9279d9ea",
+    "https://www.reuters.com/world/india/gold-poised-second-weekly-fall-fed-rate-concerns-loom-2026-12-18/",
+    "https://www.newsquawk.com/headlines/newsquawk-daily-european-opening-news---18th-december-2026"
+  ]
+}
