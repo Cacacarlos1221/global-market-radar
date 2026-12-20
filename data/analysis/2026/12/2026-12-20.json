@@ -1,0 +1,176 @@
+{
+  "report_date": "2026-12-20",
+  "generated_at_utc": "2026-12-20T00:46:47.950Z",
+  "market_summary": "北京时间08:08:41采集，原始与有效行情无订正。12月18日纳指24888.18（+1.9164%）、标普7301.33（+1.4553%）、道指49574.63（+1.2269%）；上证3619.74（+0.1023%），沪深300为3990.70但缺参考收盘及涨跌幅。12月19日供应商外汇日线美元人民币6.6950（-0.1521%）、澳元人民币4.3192（-0.0688%）、澳元美元0.646245（+0.2553%），参考时点不同，不强行解释交叉汇率差异。美元指数106.29（+0.2263%），十年美债收益率4.979%，较参考值升0.8基点；布伦特90.02（+0.4015%）、黄金3677.90（-1.5182%）为供应商日线而非正式结算。今日周日休市。",
+  "news_digest": {
+    "overview": "周末市场研究聚焦下一周美国通胀与消费数据、科技投资回报及国内开放政策的实际进展。美股周五继续修复，但长端利率仍高，海外央行紧缩与假期流动性可能放大波动。海南封关周年数据提供区域需求观察依据，澳洲储备调整则属于已披露背景而非新增冲击。应区分最新行情、已发生事实和待公布数据，不将海外反弹直接外推为下个交易日A股涨幅。",
+    "items": [
+      {
+        "title": "美国通胀与假期流动性",
+        "summary": "路透12月18日展望指出，12月23日将公布11月PCE，调查预期核心指标同比3.3%，仍高于联储目标。圣诞节缩短交易周，年末交易量可能下降；市场对明年进一步加息已有预期，但数据尚未公布。",
+        "market_impact": "通胀超预期可能抬高长端收益率与美元，压缩高估值科技股空间并增加跨境融资压力；若通胀缓和，估值压力可能减轻。假期流动性不足会放大两种方向的波动。",
+        "source_ids": [
+          "S1"
+        ],
+        "importance": "high"
+      },
+      {
+        "title": "美国消费与增长结构分化",
+        "summary": "美联社周末展望显示，下周将公布消费者信心、三季度GDP终值及失业申请数据。三季度增长预期仍为年化4.3%，但AI基础设施投资和高收入家庭支出贡献较大，11月就业数据已出现净减少。",
+        "market_impact": "总量增长不必然意味着大众消费复苏，出口消费品与工业订单需分别观察。若信心回升但就业继续疲软，耐用品需求可能仍承压；实际数据强于预期则可能缓和需求担忧。",
+        "source_ids": [
+          "S2"
+        ],
+        "importance": "high"
+      },
+      {
+        "title": "科技修复与日本加息",
+        "summary": "12月18日路透亚洲时段报道，日本央行加息25基点至1.5%，美光收入展望受到中国需求、出口管制及数据中心监管约束。当天最终美股收盘按仓库快照仍上涨，不能将早盘期货跌幅当作收盘结果。",
+        "market_impact": "海外科技反弹利于算力链情绪，但融资成本与订单兑现仍制约估值。日本利率上升也可能改变套息资金配置；若日元急升或芯片订单下修，风险偏好修复可能逆转。",
+        "source_ids": [
+          "S3"
+        ],
+        "importance": "high"
+      },
+      {
+        "title": "海南封关周年与入境便利化",
+        "summary": "新华社12月19日报道，海南封关至11月底零关税享惠货值386.4亿元，离岛免税销售315.9亿元、同比增长9.9%。国家移民管理局公布六项便利措施，其中新增20国海南免签政策自18日起实施。",
+        "market_impact": "通关和人员往来便利有望降低物流摩擦并增加旅游、零售与会展需求，但政策红利向利润传导取决于客单价、客流和企业成本。需避免将区域性政策直接外推为全国消费全面复苏。",
+        "source_ids": [
+          "S4",
+          "S5"
+        ],
+        "importance": "high"
+      },
+      {
+        "title": "澳洲储备调整与黄金风险",
+        "summary": "澳洲央行12月15日演讲披露已出售约36吨黄金，将约72亿澳元所得保留为外汇，并将未对冲组合黄金基准配置设为10%。这是此前已公布的储备管理调整，并非周末新发生的交易。",
+        "market_impact": "储备再平衡提示高金价下官方持仓也存在风险管理约束，但不能据此推断其他央行同步抛售。当前美元偏强、黄金日线下跌，后续仍需观察实际利率和避险需求是否反转。",
+        "source_ids": [
+          "S6"
+        ],
+        "importance": "high"
+      }
+    ]
+  },
+  "news_sources": [
+    {
+      "id": "S1",
+      "publisher": "Reuters",
+      "title": "Wall St Week Ahead: Inflation data headlines holiday-shortened week",
+      "url": "https://www.reuters.com/business/wall-st-week-ahead-inflation-data-headlines-holiday-shortened-week-investors-2026-12-18/",
+      "published_at_utc": null,
+      "verification": "已核验正文及日期，精确UTC发布时间未确认"
+    },
+    {
+      "id": "S2",
+      "publisher": "AP",
+      "title": "Inflation and how consumers feel about the economy remain the big focus this week",
+      "url": "https://apnews.com/article/496590756f9fb0e0e5685204a1f4de36",
+      "published_at_utc": null,
+      "verification": "已核验正文及日期，精确UTC发布时间未确认"
+    },
+    {
+      "id": "S3",
+      "publisher": "Reuters via Fidelity",
+      "title": "Asian stocks rise after US tech rally, yen steady as BOJ hikes",
+      "url": "https://www.fidelity.com/news/article/default/202612172341RTRSNEWSCOMBINED_L2N47T02L_1",
+      "published_at_utc": "2026-12-18T04:41:00Z",
+      "verification": "已核验正文及页面发布时间（转载时间按页面时区转换）"
+    },
+    {
+      "id": "S4",
+      "publisher": "新华社（云南网转载）",
+      "title": "海南自贸港封关一年：封关展新程 开放向未来",
+      "url": "https://news.yunnan.cn/system/2026/12/19/034225584.shtml",
+      "published_at_utc": "2026-12-19T07:49:47Z",
+      "verification": "已核验正文及页面发布时间（转载时间按页面时区转换）"
+    },
+    {
+      "id": "S5",
+      "publisher": "国家移民管理局",
+      "title": "国家移民管理局新推6项政策措施支持高标准建设海南自由贸易港",
+      "url": "https://www.nia.gov.cn/n794014/n794021/c1832164/content.html",
+      "published_at_utc": null,
+      "verification": "已核验正文及日期，精确UTC发布时间未确认"
+    },
+    {
+      "id": "S6",
+      "publisher": "RBA",
+      "title": "Managing Australia’s Official Reserve Assets",
+      "url": "https://www.rba.gov.au/speeches/2026/sp-ag-2026-12-15.html",
+      "published_at_utc": null,
+      "verification": "已核验正文及日期，精确UTC发布时间未确认"
+    }
+  ],
+  "a_share_bias": "mixed",
+  "a_share_outlook": "今日周日休市，以下仅为下一交易日条件展望，不冻结、不评分。美股三大指数继续修复、海南开放措施提供局部情绪支持，但美元指数上涨、十年美债收益率接近5%、海外芯片需求约束及美国通胀待公布限制风险偏好。上证已更新至18日，沪深300缺涨跌幅，国内回报基准仍不完整。若下个交易日高开后成交额、上涨家数及科技相对强度同步扩张，且宽基守住参考点位，修复情景较可信；若高开缩量、人民币转弱或科技冲高回落，则警惕承接不足。若低开后放量收复参考点位，可观察修复；若宽基与行业同步放量下行，则防御情景占优。周末后续信息与周一行情必须重新核验。",
+  "a_share_sectors": [
+    {
+      "sector": "半导体",
+      "bias": "positive",
+      "reason": "纳指与标普最新收盘继续上涨，海外芯片风险偏好修复有利于国内设备材料情绪，但美光需求约束未消失，需以订单和板块相对成交确认。"
+    },
+    {
+      "sector": "AI服务器",
+      "bias": "mixed",
+      "reason": "美国增长仍受AI投资支撑，但美债收益率接近5%，融资和回报要求提高。观察云厂商资本开支、服务器交付及高开后的成交承接。"
+    },
+    {
+      "sector": "存储芯片",
+      "bias": "mixed",
+      "reason": "美光展望提示出口限制及终端需求风险，海外指数上涨不能替代存储价格证据。观察现货报价、库存周转与国内客户采购是否改善。"
+    },
+    {
+      "sector": "券商",
+      "bias": "mixed",
+      "reason": "上证最新交易日小幅上涨，海外风险偏好回升可能增加交易意愿，但沪深300缺回报数据，需以实际成交额、上涨家数和券商相对强度确认。"
+    },
+    {
+      "sector": "宽基指数",
+      "bias": "mixed",
+      "reason": "上证收于3619.74，沪深300点位3990.70但缺参考收盘。观察下一交易日宽基承接与市场广度，若高开缩量则不宜外推海外涨势。"
+    },
+    {
+      "sector": "出口制造",
+      "bias": "mixed",
+      "reason": "美元人民币日线回落而美国消费结构分化，出口企业收入折算及订单影响不一。关注客户订单、套保比例和贸易政策实际执行。"
+    },
+    {
+      "sector": "新能源",
+      "bias": "mixed",
+      "reason": "布伦特日线回升但高利率仍限制融资和耐用品需求，能源替代逻辑不等于销量改善。观察整车终端订单、电池报价与库存变化。"
+    },
+    {
+      "sector": "有色金属",
+      "bias": "mixed",
+      "reason": "黄金日线下跌且美元指数上行，贵金属估值受利率约束；澳元人民币小幅回落不能单独代表工业需求，关注库存与现货升贴水。"
+    },
+    {
+      "sector": "稀土",
+      "bias": "watch",
+      "reason": "海外芯片出口约束仍在，但本轮未核实新的关键矿产许可政策，不能据此判断供给收紧。观察正式公告、磁材报价与下游订单。"
+    },
+    {
+      "sector": "光通信",
+      "bias": "mixed",
+      "reason": "AI基础设施投资支撑光通信需求预期，但高融资成本及数据中心监管可能延缓建设，关注光模块实际交付、订单与板块成交强度。"
+    }
+  ],
+  "risks": [
+    "沪深300缺参考收盘及涨跌幅，不能推断最新回报。",
+    "美国PCE及假期低流动性可能放大利率与科技估值波动。",
+    "外汇供应商日线参考时点不同，不能强行用交叉汇率归因。",
+    "油价供应风险与需求变化可能改变通胀预期。",
+    "周末后续信息可能改变下一交易日展望，不冻结今日预测。"
+  ],
+  "uncertainty": "high",
+  "evidence_urls": [
+    "https://www.reuters.com/business/wall-st-week-ahead-inflation-data-headlines-holiday-shortened-week-investors-2026-12-18/",
+    "https://apnews.com/article/496590756f9fb0e0e5685204a1f4de36",
+    "https://www.fidelity.com/news/article/default/202612172341RTRSNEWSCOMBINED_L2N47T02L_1",
+    "https://news.yunnan.cn/system/2026/12/19/034225584.shtml",
+    "https://www.nia.gov.cn/n794014/n794021/c1832164/content.html",
+    "https://www.rba.gov.au/speeches/2026/sp-ag-2026-12-15.html"
+  ]
+}
