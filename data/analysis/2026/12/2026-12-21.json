@@ -1,0 +1,244 @@
+{
+  "report_date": "2026-12-21",
+  "generated_at_utc": "2026-12-21T00:52:05.736Z",
+  "market_summary": "北京时间08:08:26采集、有效行情无订正，12项报价状态均为ok。美元/人民币6.6950（-0.1521%），澳元/人民币4.3388（+0.3847%）；12月18日纳指24888.18（+1.9164%）、标普7301.33（+1.4553%）、道指49574.63（+1.2269%），三大指数同步修复，纳指领先，与科技股风险偏好改善相符，周末新事件不是周五涨幅原因。上证3619.74（+0.1023%），沪深300 3990.70（-0.0461%），同为12月18日收盘、参考涨跌幅已齐全，宽基表现略有分化。美元指数106.34（+0.0470%），十年美债收益率4.979%，较前值升0.8基点；布伦特88.29（-1.9218%）、黄金3689.70（+0.3208%）为供应商最新日线，非统一收盘时点。澳元/美元0.647082（+0.3850%）。日线时间与前一可用参考日不同，不能机械进行交叉汇率归因；外汇及商品非统一实时结算价。",
+  "news_digest": {
+    "overview": "周末新增变量以美国芯片出口管制立法和中国财政政策信号为主线：海外科技股周五反弹之后，先进芯片供应仍面临政策不确定性；国内财政稳增长方向明确，但近期实际支出与未来政策力度存在时间差。中东海运风险、美国通胀与假期低流动性及澳洲央行纪要构成跨资产扰动。关注正式立法、财政落地与开盘市场承接，区分已发生事实、当前行情和条件推演。",
+    "items": [
+      {
+        "title": "美参议院通过芯片出口管制法案组合",
+        "summary": "路透和美联社12月20日报道，美国参议院通过加强AI芯片出口监管的组合立法，涉及出口许可审查、芯片去向追踪及盟友设备管制协调。众议院预计周一审议，尚须完成后续立法程序，故不能将其视为已经生效的新限制，也不应将周末事件归因于周五美股收盘。",
+        "market_impact": "海外先进芯片及设备供货不确定性可能抬高国内算力扩容成本、扰动供应链订单；国产设备与材料的替代预期可能增强，但产能和验证周期约束仍在。以众议院正式表决、法规文本、许可细则和上市公司订单变化验证，不把情绪反弹等同盈利改善。",
+        "source_ids": [
+          "S1",
+          "S2"
+        ],
+        "importance": "high"
+      },
+      {
+        "title": "2027年财政政策强调支出力度与效率",
+        "summary": "12月20日中国经济年会上，韩文秀表示明年财政政策将兼顾支出力度与资金效率，合理安排赤字及债务；地方隐性债务清零和融资平台退出仍有明确时间节点，要求防止新增或变相举债。相关表态增强稳增长预期，但并非已公布的新增财政额度。",
+        "market_impact": "化债有望缓释地方支付及金融资产质量压力，重点项目资金支持可能改善基建、制造和消费服务预期；但政策支出结构及实际拨付进度决定收益传导，若融资平台转型及民间需求修复偏慢，相关资产的预期改善可能先于基本面。",
+        "source_ids": [
+          "S3",
+          "S4"
+        ],
+        "importance": "high"
+      },
+      {
+        "title": "11月财政支出约束与政策预期分化",
+        "summary": "财政部12月18日公布1—11月财政数据，一般公共预算收入同比增长4.5%。彭博12月20日报道援引该类数据测算，11月广义政府支出同比下降4.2%，此前10月增长4.7%。单月广义口径为媒体测算，不等于官方直接发布的全年预算支出增长率。",
+        "market_impact": "积极政策的方向与现阶段支出节奏应分开判断。企业回款、地方项目招标及消费补贴落地可能需要时间；若明年初财政支出提速，顺周期链条有望受益，若支出继续收缩则盈利预期可能落空。",
+        "source_ids": [
+          "S5",
+          "S6"
+        ],
+        "importance": "high"
+      },
+      {
+        "title": "中东海运风险与能源供应扰动",
+        "summary": "12月20日路透报道伊朗议会批准新任石油部长，伊方石油生产及出口仍受到冲突和封锁影响，政府提出替代出口及国内加工安排。同日金融时报报道，部分亚洲船东转向其他港口进行货物转运，反映航运风险与物流摩擦加大。供应恢复计划尚不能视为已实现。",
+        "market_impact": "绕行、保险及转运成本上升可能影响原油进口及石化成本，并通过通胀预期传导至利率；若供应恢复或运输风险缓和，油价溢价或回落。仓库布伦特最新日线下跌1.92%，与风险事件并存，不把新闻直接当作该报价的已证实上涨原因。",
+        "source_ids": [
+          "S7",
+          "S8"
+        ],
+        "importance": "high"
+      },
+      {
+        "title": "圣诞缩短交易周与美国通胀数据",
+        "summary": "芝商所及路透12月18日的周度展望指出，圣诞假期使本周交易时段缩短，12月23日将迎来美国11月PCE和第三季度GDP第三次估值；此前10月核心PCE同比3.3%，GDP先前估值为4.3%。上述数据尚未发布，市场对未来政策路径仍存分歧。",
+        "market_impact": "若通胀高于预期，长端利率及美元可能再度走强，高估值AI、互联网及跨境资本流动承压；若通胀回落且增长韧性尚在，风险偏好可能获得支撑。假期成交变薄会放大价格变化，不能把周五反弹直接外推为本周趋势。",
+        "source_ids": [
+          "S9",
+          "S10"
+        ],
+        "importance": "high"
+      },
+      {
+        "title": "澳元短线修复面临澳洲利率与需求考验",
+        "summary": "澳洲央行12月8日维持现金利率4.85%，强调价格压力持续，12月22日将公布会议纪要。12月18日FXStreet报道澳元随股市修复，但澳洲综合PMI降至42.4，需求偏弱与通胀约束并存。今日仓库澳元兑美元、人民币均较参考日线升约0.38%，不代表中期趋势已反转。",
+        "market_impact": "高利率可能支撑澳元相对利差，但经济活动走弱和中国商品需求不确定限制持续性。关注澳洲央行纪要、美债收益率、美元及中国政策信号的实际变化；汇率报价参考时点不同，避免从未同步的交叉汇率推导确定性归因。",
+        "source_ids": [
+          "S11",
+          "S12"
+        ],
+        "importance": "high"
+      }
+    ]
+  },
+  "news_sources": [
+    {
+      "id": "S1",
+      "publisher": "Reuters",
+      "title": "US Senate passes export-control legislation amid Nvidia concerns",
+      "url": "https://www.reuters.com/legal/government/us-senate-passes-export-control-legislation-amid-nvidia-concerns-2026-12-20/",
+      "published_at_utc": "2026-12-20T19:55:36Z",
+      "verification": "已核验报道正文及发布时间；转载来源采用页面公开时间"
+    },
+    {
+      "id": "S2",
+      "publisher": "AP",
+      "title": "Congress rushes to tighten AI export controls in aftermath of Nvidia investigations",
+      "url": "https://apnews.com/article/154d0d0aa1d72b540fdd49ca5e1e7cac",
+      "published_at_utc": "2026-12-20T19:46:38Z",
+      "verification": "已核验报道正文及发布时间；转载来源采用页面公开时间"
+    },
+    {
+      "id": "S3",
+      "publisher": "央视新闻客户端（证券时报转载）",
+      "title": "韩文秀：2027年财政政策要从量和质两方面更好发力",
+      "url": "https://egs.stcn.com/news/detail/2375560.html",
+      "published_at_utc": "2026-12-20T03:42:00Z",
+      "verification": "已核验报道正文及发布时间；转载来源采用页面公开时间"
+    },
+    {
+      "id": "S4",
+      "publisher": "央视新闻客户端（中国青年网转载）",
+      "title": "韩文秀：要扎实有序化解地方政府债务风险",
+      "url": "https://news.youth.cn/gn/202612/t20261220_17024234.htm",
+      "published_at_utc": "2026-12-20T04:25:00Z",
+      "verification": "已核验报道正文及发布时间；转载来源采用页面公开时间"
+    },
+    {
+      "id": "S5",
+      "publisher": "Bloomberg（The Business Times转载）",
+      "title": "China returns to fiscal austerity with growth goal in reach",
+      "url": "https://www.businesstimes.com.sg/singapore/economy-policy/china-returns-fiscal-austerity-growth-goal-reach",
+      "published_at_utc": "2026-12-20T06:18:00Z",
+      "verification": "已核验报道正文及发布时间；转载来源采用页面公开时间"
+    },
+    {
+      "id": "S6",
+      "publisher": "财政部国库司",
+      "title": "2026年1-11月财政收支情况",
+      "url": "https://m.mof.gov.cn/czxw/202612/t20261218_4006919.htm",
+      "published_at_utc": null,
+      "verification": "已核验正文及发布日期，精确UTC发布时间未确认"
+    },
+    {
+      "id": "S7",
+      "publisher": "Reuters",
+      "title": "Iran's parliament approves Hamid Bovard as oil minister",
+      "url": "https://www.reuters.com/business/energy/irans-parliament-approves-hamid-bovard-oil-minister-2026-12-20/",
+      "published_at_utc": "2026-12-20T08:41:40Z",
+      "verification": "已核验报道正文及发布时间；转载来源采用页面公开时间"
+    },
+    {
+      "id": "S8",
+      "publisher": "Financial Times",
+      "title": "Shipowners look to Indian ports for safety as Iran steps up attacks",
+      "url": "https://www.ft.com/content/07ab6838-53b8-4cab-9712-bc8368fa07ff",
+      "published_at_utc": "2026-12-20T05:00:11Z",
+      "verification": "已核验报道正文及发布时间；转载来源采用页面公开时间"
+    },
+    {
+      "id": "S9",
+      "publisher": "CME Group",
+      "title": "PCE inflation at 3.3% and Q3 GDP headline a holiday week",
+      "url": "https://www.cmegroup.com/videos/2026/12/18/pce-inflation-at-3-3-and-q3-gdp-headline-a-holiday-week-12-18-.html",
+      "published_at_utc": null,
+      "verification": "已核验正文及发布日期，精确UTC发布时间未确认"
+    },
+    {
+      "id": "S10",
+      "publisher": "Reuters（Yahoo Finance转载）",
+      "title": "Inflation data headlines holiday-shortened week as investors hope for Santa rally",
+      "url": "https://finance.yahoo.com/economy/policy/articles/inflation-data-headlines-holiday-shortened-100314929.html",
+      "published_at_utc": "2026-12-18T10:03:00Z",
+      "verification": "已核验报道正文及发布时间；转载来源采用页面公开时间"
+    },
+    {
+      "id": "S11",
+      "publisher": "Reserve Bank of Australia",
+      "title": "Statement by the Monetary Policy Board: Monetary Policy Decision",
+      "url": "https://www.rba.gov.au/media-releases/2026/mr-26-33.html",
+      "published_at_utc": "2026-12-08T03:30:00Z",
+      "verification": "已核验报道正文及发布时间；转载来源采用页面公开时间"
+    },
+    {
+      "id": "S12",
+      "publisher": "FXStreet",
+      "title": "Australian Dollar recovers over half of its weekly loss as stocks rise",
+      "url": "https://www.fxstreet.com/news/australian-dollar-recovers-over-half-of-its-weekly-loss-as-stocks-rise-202612182300",
+      "published_at_utc": "2026-12-18T23:00:00Z",
+      "verification": "已核验报道正文及发布时间；转载来源采用页面公开时间"
+    }
+  ],
+  "a_share_bias": "mixed",
+  "a_share_outlook": "今日周一盘前基准为震荡分化。利多来自周五美股三大指数上涨、特别是科技指数修复，以及国内明年财政政策加力预期；制约来自周末芯片出口立法仍待众议院程序、国内11月广义财政支出测算下降、美债收益率接近5%与年末低流动性。上证周五微涨、沪深300微跌，尚不足以判断全面趋势。若高开后30分钟成交较近期同窗口放大，上涨家数扩张、宽基守住开盘区间且科技与财政相关板块有承接，则修复较可信；若高开缩量、芯片链明显分化甚至冲高回落，风险偏好可能降温。低开情景下，若成交改善并收复上周五参考点位，可观察修复；若宽基和行业同步放量下行，则防御情景占优。人民币走势、油价及正式政策进展是验证变量，尚不能假定任何今日盘中事实。",
+  "a_share_sectors": [
+    {
+      "sector": "半导体",
+      "bias": "mixed",
+      "reason": "美股科技股修复带来情绪支持，但周末美国立法进展增加先进芯片和设备供应风险。国内替代预期可能与进口限制同步升温，关键看国产设备订单、客户验证与板块成交承接，不能预设全行业受益。"
+    },
+    {
+      "sector": "AI服务器",
+      "bias": "mixed",
+      "reason": "纳指周五上涨1.92%，有利于算力方向风险偏好，但芯片许可和追踪条款可能影响高端集群交付及成本。关注可用芯片供应、云厂商实际资本支出、服务器订单及开盘强度。"
+    },
+    {
+      "sector": "存储芯片",
+      "bias": "mixed",
+      "reason": "海外科技修复不等于存储产品供需改善，新出口监管增加供应链不确定性。观察存储现货价格、库存和下游采购，若报价和成交同步改善，修复的基本面可信度才提高。"
+    },
+    {
+      "sector": "券商",
+      "bias": "mixed",
+      "reason": "上证周五小涨而沪深300小跌，宽基分化；财政稳增长信号有助交易预期，但海外政策风险仍可能压制活跃度。重点验证两市成交、上涨家数及券商相对宽基表现。"
+    },
+    {
+      "sector": "宽基指数",
+      "bias": "mixed",
+      "reason": "上证与沪深300上一交易日走势分化，海外反弹与周末出口管制形成对冲。若高开后宽基守住开盘区间且放量，修复更可信；若高开缩量或多数行业下行，则承接偏弱。"
+    },
+    {
+      "sector": "出口制造",
+      "bias": "mixed",
+      "reason": "人民币兑美元较参考价走强，汇兑折算及成本影响因套保与进口占比而异；科技管制和假期需求扰动增加风险。核对订单、交期、客户地区和企业毛利，避免简单按汇率推断利润。"
+    },
+    {
+      "sector": "新能源",
+      "bias": "mixed",
+      "reason": "布伦特最新日线下降可能缓解部分上游运输和材料成本，但降低能源替代的短期价格刺激；海外利率和融资成本仍高。观察终端销量、电池报价、海外政策与项目交付节奏。"
+    },
+    {
+      "sector": "有色金属",
+      "bias": "mixed",
+      "reason": "黄金日线上涨0.32%、澳元反弹，但美元指数略升、美债收益率接近5%，实际需求与避险因素交织。工业金属需验证库存、现货升贴水及国内需求，黄金侧重利率与避险变化。"
+    },
+    {
+      "sector": "稀土",
+      "bias": "watch",
+      "reason": "海外技术管制可能提升关键材料供应链安全议题关注度，但未发现今日新增稀土供给政策的可靠证据。观察正式许可公告、磁材实际价格和订单，不因芯片新闻推定矿产限制升级。"
+    },
+    {
+      "sector": "光通信",
+      "bias": "mixed",
+      "reason": "AI资本开支预期和美股反弹利好相关情绪，但芯片和设备管制可能约束部分数据中心建设进度。关注光模块交付、客户扩产计划和高开后成交，判断是需求兑现还是短线交易。"
+    }
+  ],
+  "risks": [
+    "美国芯片立法尚未完成，不确定许可细则及供应链实质影响。",
+    "财政政策表态不是已落实新增额度；关注支出、地方项目与企业回款。",
+    "美国PCE、GDP及假期成交下降可能放大美元、美债和科技资产波动。",
+    "中东海运与石油供应存在不确定性，布伦特日线与新闻不一定同步。",
+    "汇率日线与不同市场收盘参考时点不一致，澳洲央行纪要尚未发布。"
+  ],
+  "uncertainty": "high",
+  "evidence_urls": [
+    "https://www.reuters.com/legal/government/us-senate-passes-export-control-legislation-amid-nvidia-concerns-2026-12-20/",
+    "https://apnews.com/article/154d0d0aa1d72b540fdd49ca5e1e7cac",
+    "https://egs.stcn.com/news/detail/2375560.html",
+    "https://news.youth.cn/gn/202612/t20261220_17024234.htm",
+    "https://www.businesstimes.com.sg/singapore/economy-policy/china-returns-fiscal-austerity-growth-goal-reach",
+    "https://m.mof.gov.cn/czxw/202612/t20261218_4006919.htm",
+    "https://www.reuters.com/business/energy/irans-parliament-approves-hamid-bovard-oil-minister-2026-12-20/",
+    "https://www.ft.com/content/07ab6838-53b8-4cab-9712-bc8368fa07ff",
+    "https://www.cmegroup.com/videos/2026/12/18/pce-inflation-at-3-3-and-q3-gdp-headline-a-holiday-week-12-18-.html",
+    "https://finance.yahoo.com/economy/policy/articles/inflation-data-headlines-holiday-shortened-100314929.html",
+    "https://www.rba.gov.au/media-releases/2026/mr-26-33.html",
+    "https://www.fxstreet.com/news/australian-dollar-recovers-over-half-of-its-weekly-loss-as-stocks-rise-202612182300"
+  ]
+}
