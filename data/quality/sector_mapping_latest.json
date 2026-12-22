@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0",
   "audit_date": "2026-12-22",
-  "generated_at_utc": "2026-12-21T17:59:51.094126+00:00",
-  "latest_close_snapshot_present": false,
+  "generated_at_utc": "2026-12-22T15:20:24.422831+00:00",
+  "latest_close_snapshot_present": true,
   "verified_close_days_scanned": [
     "2026-11-04",
     "2026-11-05",
@@ -32,7 +32,8 @@
     "2026-12-16",
     "2026-12-17",
     "2026-12-18",
-    "2026-12-21"
+    "2026-12-21",
+    "2026-12-22"
   ],
   "pending_count": 16,
   "high_priority_count": 11,
@@ -60,11 +61,12 @@
         "2026-12-16",
         "2026-12-17",
         "2026-12-18",
-        "2026-12-21"
+        "2026-12-21",
+        "2026-12-22"
       ],
-      "observed_days": 19,
-      "last_observed": "2026-12-21",
-      "seen_today": false,
+      "observed_days": 20,
+      "last_observed": "2026-12-22",
+      "seen_today": true,
       "groups": [
         "券商",
         "券商与宽基",
@@ -81,6 +83,47 @@
       ],
       "candidate_indices": [],
       "user_question": "请确认「券商」的固定指数代码、供应商与是否仅作代理观察。",
+      "user_reported_recurrent": false,
+      "existing_proposal": false
+    },
+    {
+      "topic": "宽基指数",
+      "priority": "high",
+      "status": "needs_mapping_review",
+      "observed_dates": [
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-07",
+        "2026-12-09",
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-14",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-21",
+        "2026-12-22"
+      ],
+      "observed_days": 14,
+      "last_observed": "2026-12-22",
+      "seen_today": true,
+      "groups": [
+        "宽基指数"
+      ],
+      "biases": [
+        "bearish",
+        "mixed",
+        "negative",
+        "positive",
+        "watch"
+      ],
+      "gap_reasons": [
+        "组合内宽基指数尚未明确口径"
+      ],
+      "candidate_indices": [],
+      "user_question": "请确认「宽基指数」的固定指数代码、供应商与是否仅作代理观察。",
       "user_reported_recurrent": false,
       "existing_proposal": false
     },
@@ -126,46 +169,6 @@
       ],
       "candidate_indices": [],
       "user_question": "请确认「光通信」的固定指数代码、供应商与是否仅作代理观察。",
-      "user_reported_recurrent": false,
-      "existing_proposal": false
-    },
-    {
-      "topic": "宽基指数",
-      "priority": "high",
-      "status": "needs_mapping_review",
-      "observed_dates": [
-        "2026-11-30",
-        "2026-12-01",
-        "2026-12-02",
-        "2026-12-03",
-        "2026-12-07",
-        "2026-12-09",
-        "2026-12-10",
-        "2026-12-11",
-        "2026-12-14",
-        "2026-12-16",
-        "2026-12-17",
-        "2026-12-18",
-        "2026-12-21"
-      ],
-      "observed_days": 13,
-      "last_observed": "2026-12-21",
-      "seen_today": false,
-      "groups": [
-        "宽基指数"
-      ],
-      "biases": [
-        "bearish",
-        "mixed",
-        "negative",
-        "positive",
-        "watch"
-      ],
-      "gap_reasons": [
-        "组合内宽基指数尚未明确口径"
-      ],
-      "candidate_indices": [],
-      "user_question": "请确认「宽基指数」的固定指数代码、供应商与是否仅作代理观察。",
       "user_reported_recurrent": false,
       "existing_proposal": false
     },
@@ -480,11 +483,12 @@
         "2026-12-16",
         "2026-12-17",
         "2026-12-18",
-        "2026-12-21"
+        "2026-12-21",
+        "2026-12-22"
       ],
-      "observed_days": 29,
-      "last_observed": "2026-12-21",
-      "seen_today": false,
+      "observed_days": 30,
+      "last_observed": "2026-12-22",
+      "seen_today": true,
       "groups": [
         "AI服务器",
         "AI服务器与算力",
@@ -538,11 +542,12 @@
         "2026-12-16",
         "2026-12-17",
         "2026-12-18",
-        "2026-12-21"
+        "2026-12-21",
+        "2026-12-22"
       ],
-      "observed_days": 18,
-      "last_observed": "2026-12-21",
-      "seen_today": false,
+      "observed_days": 19,
+      "last_observed": "2026-12-22",
+      "seen_today": true,
       "groups": [
         "出口制造"
       ],
