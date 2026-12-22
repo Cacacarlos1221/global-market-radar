@@ -1,0 +1,634 @@
+{
+  "benchmark": {
+    "name": "沪深300",
+    "quote": {
+      "change_pct": -0.7752,
+      "close": 3956.55,
+      "market_date": "2026-12-22",
+      "reference_close": 3987.46,
+      "secid": "1.000300",
+      "source": "东方财富公开行情 API（非官方、可能延迟或限流）",
+      "status": "ok",
+      "value_kind": "daily_close"
+    }
+  },
+  "captured_at_utc": "2026-12-22T08:27:07.374006+00:00",
+  "forecast_frozen_at_utc": null,
+  "forecast_generated_at_utc": null,
+  "forecast_sha256": null,
+  "forecast_status": "watchlist_only",
+  "hot_sectors": [],
+  "market_date": "2026-12-22",
+  "methodology": "没有冻结也应生成盘后收盘观察报告；只对已冻结的方向性组合研判计分，未冻结晨报只能定性对照。子板块需同日原名指数；代理、watch/mixed/neutral 不计分。",
+  "morning_analysis_sha256": null,
+  "news_clues": [
+    {
+      "event_id": "532f7507e6c2e282",
+      "headline": "“光存引领科技金融+”天风证券2027年度策略会在汉举办 - 搜狐网",
+      "published_at_utc": "2026-12-22T05:18:13+00:00",
+      "source": "搜狐网",
+      "topic": "a_share",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0tdFdMLXp3WUNVeWN1QU5SOExKSFpuYk9BWXhWbnU5YUxaV3c3QUpreHZUTm1wYk9qX3g5OHRucE0yMlIwV0RMUndiOS1RUVg2c05QWkJvVjdNazQ2MTNtRlRGMl9LcUE?oc=5",
+      "verification": "rss_headline_unverified"
+    },
+    {
+      "event_id": "f06c747486c802e0",
+      "headline": "【早报】美股存储、光通信板块，全线走低；原油上涨、黄金收跌；一批A股公司业绩预喜 - 财联社",
+      "published_at_utc": "2026-12-22T03:44:09+00:00",
+      "source": "财联社",
+      "topic": "a_share",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBqTFFJSDNZUUo5SFl1RlpSZWdHTlhXNDJVZGJUbDloZXc5XzFlWXdQT3l6Wlh0RkstODQ1RkYwcEFEM0NINEFZOA?oc=5",
+      "verification": "rss_headline_unverified"
+    },
+    {
+      "event_id": "47b8692e9d2d2ec5",
+      "headline": "多地披露明年一季度地方债发行计划，合计规模近万亿元，30年国债ETF博时(511130)盘中成交额超8亿元 - AAstocks",
+      "published_at_utc": "2026-12-22T02:34:00+00:00",
+      "source": "AAstocks",
+      "topic": "a_share",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMjhrMXp2RUxUMUFPdFdUd3I1U1JXWHFUWU5xa1VjSUJkLVRSa0NEY3pHbVJieGd6Z2FMcEpsdVdBa1h0RW5YLXZkYVJOVDdEeDhtMTViaUZxN29YLWp5VXBiYU56ZEdPM3hoTjl3ZUViNERzcmh3bGJhRXFMRzlzS0VjLUcxcmw4TWc5cEdoTXhrV2hqSGZkakdzMjNVZkd0WXNMTGJ5RXZiUTQ?oc=5",
+      "verification": "rss_headline_unverified"
+    },
+    {
+      "event_id": "4b293c81174df321",
+      "headline": "多地披露明年一季度地方债发行计划，合计规模近万亿元，30年国债ETF博时(511130)盘中成交额超8亿元 - AAstocks",
+      "published_at_utc": "2026-12-22T02:34:00+00:00",
+      "source": "AAstocks",
+      "topic": "a_share",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMlB4bzdyTGFDY29xdnZ5Q0V6Wm56MmdVWnhiWk5yM09sSWMycWhEbk1UZjc4QW55N0QwNWFTX080TmF0SmhySUsxTU1OZ3E2S1VLWkVuWHFZWFlsMFo2WU5ZeU5xa3hiZmtXcVJnekpBb3h5RmpPaFFSUkNKaGRGc1lJSTN3YXpCUnloVlVoR2lwamZ5NU8yMDNLZjdPckN4REtfZk9R?oc=5",
+      "verification": "rss_headline_unverified"
+    },
+    {
+      "event_id": "255c4829949ed713",
+      "headline": "盘前必读：年末的A股是“政策托底”与“存量再分配”的拉锯 - 新浪财经",
+      "published_at_utc": "2026-12-22T01:31:52+00:00",
+      "source": "新浪财经",
+      "topic": "a_share",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBPNEt5T3oyQmlwemtJd3g5UDZvVlUwOHB2SnhDU19EYXpPYTdxV0IzZHdvZ0lDQ0VUbHoyTEJSeEhfdWpZTG9xTmtjRkJHWnBNMHBVdzNYZ2JyZFVQVENlMTh0WkZ0VFVmX0xWSFFTbTB4Q1VBLVE?oc=5",
+      "verification": "rss_headline_unverified"
+    }
+  ],
+  "observed_close_instruments": 22,
+  "predicted_groups": [
+    {
+      "aggregated_change_pct": null,
+      "bias": "watch",
+      "components": [
+        {
+          "board_code": "BK1036",
+          "board_name": "半导体",
+          "board_type": "industry",
+          "is_proxy": false,
+          "key": "semiconductor",
+          "name": "半导体",
+          "quote": {
+            "change_pct": null,
+            "market_date": null,
+            "secid": "90.BK1036",
+            "source": "东方财富公开行情 API（非官方、可能延迟或限流）",
+            "status": "unavailable"
+          },
+          "stocks": [
+            {
+              "change_pct": -1.194,
+              "close": 115.8499984741211,
+              "code": "688981",
+              "market": "1",
+              "market_date": "2026-12-22",
+              "name": "中芯国际",
+              "reference_close": 117.25,
+              "secid": "688981.SS",
+              "source": "Yahoo Finance chart API (unofficial)",
+              "status": "ok",
+              "value_kind": "daily_close"
+            },
+            {
+              "change_pct": -4.5348,
+              "close": 527.97998046875,
+              "code": "002371",
+              "market": "0",
+              "market_date": "2026-12-22",
+              "name": "北方华创",
+              "reference_close": 553.0599975585938,
+              "secid": "002371.SZ",
+              "source": "Yahoo Finance chart API (unofficial)",
+              "status": "ok",
+              "value_kind": "daily_close"
+            },
+            {
+              "change_pct": -5.6838,
+              "close": 212.89999389648438,
+              "code": "603986",
+              "market": "1",
+              "market_date": "2026-12-22",
+              "name": "兆易创新",
+              "reference_close": 225.72999572753906,
+              "secid": "603986.SS",
+              "source": "Yahoo Finance chart API (unofficial)",
+              "status": "ok",
+              "value_kind": "daily_close"
+            }
+          ]
+        }
+      ],
+      "direction_hit": null,
+      "evaluation": "unfrozen_observation",
+      "excess_vs_csi300_pct": null,
+      "reason": "默认固定观察池；非当天预测",
+      "sector": "半导体"
+    },
+    {
+      "aggregated_change_pct": null,
+      "bias": "watch",
+      "components": [
+        {
+          "board_code": "BK1138",
+          "board_name": "液冷服务器",
+          "board_type": "concept",
+          "is_proxy": true,
+          "key": "server",
+          "name": "AI服务器",
+          "quote": {
+            "change_pct": null,
+            "market_date": null,
+            "secid": "90.BK1138",
+            "source": "东方财富公开行情 API（非官方、可能延迟或限流）",
+            "status": "unavailable"
+          },
+          "stocks": [
+            {
+              "change_pct": -3.9493,
+              "close": 45.47999954223633,
+              "code": "000977",
+              "market": "0",
+              "market_date": "2026-12-22",
+              "name": "浪潮信息",
+              "reference_close": 47.349998474121094,
+              "secid": "000977.SZ",
+              "source": "Yahoo Finance chart API (unofficial)",
+              "status": "ok",
+              "value_kind": "daily_close"
+            },
+            {
+              "change_pct": -3.239,
+              "close": 78.2699966430664,
+              "code": "603019",
+              "market": "1",
+              "market_date": "2026-12-22",
+              "name": "中科曙光",
+              "reference_close": 80.88999938964844,
+              "secid": "603019.SS",
+              "source": "Yahoo Finance chart API (unofficial)",
+              "status": "ok",
+              "value_kind": "daily_close"
+            },
+            {
+              "change_pct": -5.5926,
+              "close": 32.58000183105469,
+              "code": "002837",
+              "market": "0",
+              "market_date": "2026-12-22",
+              "name": "英维克",
+              "reference_close": 34.5099983215332,
+              "secid": "002837.SZ",
+              "source": "Yahoo Finance chart API (unofficial)",
+              "status": "ok",
+              "value_kind": "daily_close"
+            }
+          ]
+        }
+      ],
+      "direction_hit": null,
+      "evaluation": "unfrozen_observation",
+      "excess_vs_csi300_pct": null,
+      "reason": "默认固定观察池；非当天预测",
+      "sector": "AI服务器"
+    },
+    {
+      "aggregated_change_pct": null,
+      "bias": "watch",
+      "components": [
+        {
+          "board_code": "BK1137",
+          "board_name": "存储芯片",
+          "board_type": "concept",
+          "is_proxy": false,
+          "key": "memory",
+          "name": "存储芯片",
+          "quote": {
+            "change_pct": null,
+            "market_date": null,
+            "secid": "90.BK1137",
+            "source": "东方财富公开行情 API（非官方、可能延迟或限流）",
+            "status": "unavailable"
+          },
+          "stocks": [
+            {
+              "change_pct": -5.6838,
+              "close": 212.89999389648438,
+              "code": "603986",
+              "market": "1",
+              "market_date": "2026-12-22",
+              "name": "兆易创新",
+              "reference_close": 225.72999572753906,
+              "secid": "603986.SS",
+              "source": "Yahoo Finance chart API (unofficial)",
+              "status": "ok",
+              "value_kind": "daily_close"
+            },
+            {
+              "change_pct": -5.5858,
+              "close": 85.0199966430664,
+              "code": "300223",
+              "market": "0",
+              "market_date": "2026-12-22",
+              "name": "北京君正",
+              "reference_close": 90.05000305175781,
+              "secid": "300223.SZ",
+              "source": "Yahoo Finance chart API (unofficial)",
+              "status": "ok",
+              "value_kind": "daily_close"
+            },
+            {
+              "change_pct": -4.0366,
+              "close": 141.4499969482422,
+              "code": "688008",
+              "market": "1",
+              "market_date": "2026-12-22",
+              "name": "澜起科技",
+              "reference_close": 147.39999389648438,
+              "secid": "688008.SS",
+              "source": "Yahoo Finance chart API (unofficial)",
+              "status": "ok",
+              "value_kind": "daily_close"
+            }
+          ]
+        }
+      ],
+      "direction_hit": null,
+      "evaluation": "unfrozen_observation",
+      "excess_vs_csi300_pct": null,
+      "reason": "默认固定观察池；非当天预测",
+      "sector": "存储芯片"
+    },
+    {
+      "aggregated_change_pct": null,
+      "bias": "watch",
+      "components": [
+        {
+          "board_code": "BK0578",
+          "board_name": "稀土永磁",
+          "board_type": "concept",
+          "is_proxy": true,
+          "key": "rare_earth",
+          "name": "稀土",
+          "quote": {
+            "change_pct": null,
+            "market_date": null,
+            "status": "unavailable"
+          },
+          "stocks": [
+            {
+              "change_pct": 4.8876,
+              "close": 34.97999954223633,
+              "code": "600111",
+              "market": "1",
+              "market_date": "2026-12-22",
+              "name": "北方稀土",
+              "reference_close": 33.349998474121094,
+              "secid": "600111.SS",
+              "source": "Yahoo Finance chart API (unofficial)",
+              "status": "ok",
+              "value_kind": "daily_close"
+            },
+            {
+              "change_pct": 0.3646,
+              "close": 44.040000915527344,
+              "code": "000831",
+              "market": "0",
+              "market_date": "2026-12-22",
+              "name": "中国稀土",
+              "reference_close": 43.880001068115234,
+              "secid": "000831.SZ",
+              "source": "Yahoo Finance chart API (unofficial)",
+              "status": "ok",
+              "value_kind": "daily_close"
+            },
+            {
+              "change_pct": 1.7253,
+              "close": 14.739999771118164,
+              "code": "600392",
+              "market": "1",
+              "market_date": "2026-12-22",
+              "name": "盛和资源",
+              "reference_close": 14.489999771118164,
+              "secid": "600392.SS",
+              "source": "Yahoo Finance chart API (unofficial)",
+              "status": "ok",
+              "value_kind": "daily_close"
+            }
+          ]
+        }
+      ],
+      "direction_hit": null,
+      "evaluation": "unfrozen_observation",
+      "excess_vs_csi300_pct": null,
+      "reason": "默认固定观察池；非当天预测",
+      "sector": "稀土"
+    },
+    {
+      "aggregated_change_pct": null,
+      "bias": "watch",
+      "components": [
+        {
+          "board_code": "BK0478",
+          "board_name": "有色金属",
+          "board_type": "industry",
+          "is_proxy": false,
+          "key": "metals",
+          "name": "有色金属",
+          "quote": {
+            "change_pct": null,
+            "market_date": null,
+            "status": "unavailable"
+          },
+          "stocks": [
+            {
+              "change_pct": 0.0,
+              "close": 24.780000686645508,
+              "code": "601899",
+              "market": "1",
+              "market_date": "2026-12-22",
+              "name": "紫金矿业",
+              "reference_close": 24.780000686645508,
+              "secid": "601899.SS",
+              "source": "Yahoo Finance chart API (unofficial)",
+              "status": "ok",
+              "value_kind": "daily_close"
+            },
+            {
+              "change_pct": -0.0796,
+              "close": 12.550000190734863,
+              "code": "603993",
+              "market": "1",
+              "market_date": "2026-12-22",
+              "name": "洛阳钼业",
+              "reference_close": 12.5600004196167,
+              "secid": "603993.SS",
+              "source": "Yahoo Finance chart API (unofficial)",
+              "status": "ok",
+              "value_kind": "daily_close"
+            },
+            {
+              "change_pct": 0.1294,
+              "close": 7.739999771118164,
+              "code": "601600",
+              "market": "1",
+              "market_date": "2026-12-22",
+              "name": "中国铝业",
+              "reference_close": 7.730000019073486,
+              "secid": "601600.SS",
+              "source": "Yahoo Finance chart API (unofficial)",
+              "status": "ok",
+              "value_kind": "daily_close"
+            }
+          ]
+        }
+      ],
+      "direction_hit": null,
+      "evaluation": "unfrozen_observation",
+      "excess_vs_csi300_pct": null,
+      "reason": "默认固定观察池；非当天预测",
+      "sector": "有色金属"
+    },
+    {
+      "aggregated_change_pct": null,
+      "bias": "watch",
+      "components": [
+        {
+          "board_code": null,
+          "board_name": null,
+          "board_type": "none",
+          "is_proxy": false,
+          "key": "export",
+          "name": "出口制造",
+          "quote": {
+            "change_pct": null,
+            "status": "unavailable"
+          },
+          "stocks": []
+        }
+      ],
+      "direction_hit": null,
+      "evaluation": "unfrozen_observation",
+      "excess_vs_csi300_pct": null,
+      "reason": "默认固定观察池；非当天预测",
+      "sector": "出口制造"
+    },
+    {
+      "aggregated_change_pct": null,
+      "bias": "watch",
+      "components": [
+        {
+          "board_code": "BK0493",
+          "board_name": "新能源",
+          "board_type": "concept",
+          "is_proxy": false,
+          "key": "new_energy",
+          "name": "新能源",
+          "quote": {
+            "change_pct": null,
+            "market_date": null,
+            "status": "unavailable"
+          },
+          "stocks": [
+            {
+              "change_pct": -0.4981,
+              "close": 207.75999450683594,
+              "code": "300750",
+              "market": "0",
+              "market_date": "2026-12-22",
+              "name": "宁德时代",
+              "reference_close": 208.8000030517578,
+              "secid": "300750.SZ",
+              "source": "Yahoo Finance chart API (unofficial)",
+              "status": "ok",
+              "value_kind": "daily_close"
+            },
+            {
+              "change_pct": -0.6917,
+              "close": 74.66000366210938,
+              "code": "002594",
+              "market": "0",
+              "market_date": "2026-12-22",
+              "name": "比亚迪",
+              "reference_close": 75.18000030517578,
+              "secid": "002594.SZ",
+              "source": "Yahoo Finance chart API (unofficial)",
+              "status": "ok",
+              "value_kind": "daily_close"
+            },
+            {
+              "change_pct": -0.8419,
+              "close": 10.600000381469727,
+              "code": "601012",
+              "market": "1",
+              "market_date": "2026-12-22",
+              "name": "隆基绿能",
+              "reference_close": 10.6899995803833,
+              "secid": "601012.SS",
+              "source": "Yahoo Finance chart API (unofficial)",
+              "status": "ok",
+              "value_kind": "daily_close"
+            }
+          ]
+        }
+      ],
+      "direction_hit": null,
+      "evaluation": "unfrozen_observation",
+      "excess_vs_csi300_pct": null,
+      "reason": "默认固定观察池；非当天预测",
+      "sector": "新能源"
+    },
+    {
+      "aggregated_change_pct": null,
+      "bias": "watch",
+      "components": [
+        {
+          "board_code": null,
+          "board_name": null,
+          "board_type": "industry",
+          "is_proxy": false,
+          "key": "brokerage",
+          "name": "券商",
+          "quote": {
+            "change_pct": null,
+            "status": "unavailable"
+          },
+          "stocks": [
+            {
+              "change_pct": -0.4369,
+              "close": 25.06999969482422,
+              "code": "600030",
+              "market": "1",
+              "market_date": "2026-12-22",
+              "name": "中信证券",
+              "reference_close": 25.18000030517578,
+              "secid": "600030.SS",
+              "source": "Yahoo Finance chart API (unofficial)",
+              "status": "ok",
+              "value_kind": "daily_close"
+            },
+            {
+              "change_pct": -0.222,
+              "close": 17.979999542236328,
+              "code": "300059",
+              "market": "0",
+              "market_date": "2026-12-22",
+              "name": "东方财富",
+              "reference_close": 18.020000457763672,
+              "secid": "300059.SZ",
+              "source": "Yahoo Finance chart API (unofficial)",
+              "status": "ok",
+              "value_kind": "daily_close"
+            },
+            {
+              "change_pct": 0.296,
+              "close": 16.940000534057617,
+              "code": "601688",
+              "market": "1",
+              "market_date": "2026-12-22",
+              "name": "华泰证券",
+              "reference_close": 16.889999389648438,
+              "secid": "601688.SS",
+              "source": "Yahoo Finance chart API (unofficial)",
+              "status": "ok",
+              "value_kind": "daily_close"
+            }
+          ]
+        }
+      ],
+      "direction_hit": null,
+      "evaluation": "unfrozen_observation",
+      "excess_vs_csi300_pct": null,
+      "reason": "默认固定观察池；非当天预测",
+      "sector": "券商"
+    },
+    {
+      "aggregated_change_pct": null,
+      "bias": "watch",
+      "components": [
+        {
+          "board_code": null,
+          "board_name": null,
+          "board_type": "benchmark",
+          "is_proxy": false,
+          "key": "broad",
+          "name": "宽基指数",
+          "quote": {
+            "change_pct": null,
+            "status": "unavailable"
+          },
+          "stocks": []
+        }
+      ],
+      "direction_hit": null,
+      "evaluation": "unfrozen_observation",
+      "excess_vs_csi300_pct": null,
+      "reason": "默认固定观察池；非当天预测",
+      "sector": "宽基指数"
+    }
+  ],
+  "report_date": "2026-12-22",
+  "schema_version": "1.1",
+  "source": "东方财富公开行情 API（非官方、可能延迟或限流）",
+  "warnings": [
+    "半导体: Eastmoney API unavailable: HTTP Error 502: Bad Gateway",
+    "半导体 Yahoo fallback: not an A-share stock secid",
+    "中芯国际: Eastmoney API unavailable: HTTP Error 502: Bad Gateway",
+    "中芯国际: same-day Yahoo fallback used after Eastmoney failure",
+    "北方华创: Eastmoney API unavailable: HTTP Error 502: Bad Gateway",
+    "北方华创: same-day Yahoo fallback used after Eastmoney failure",
+    "兆易创新: Eastmoney API unavailable: HTTP Error 502: Bad Gateway",
+    "兆易创新: same-day Yahoo fallback used after Eastmoney failure",
+    "液冷服务器: Eastmoney API unavailable: HTTP Error 502: Bad Gateway",
+    "液冷服务器 Yahoo fallback: not an A-share stock secid",
+    "浪潮信息: Eastmoney API unavailable: HTTP Error 502: Bad Gateway",
+    "浪潮信息: same-day Yahoo fallback used after Eastmoney failure",
+    "中科曙光: Eastmoney API unavailable: HTTP Error 502: Bad Gateway",
+    "中科曙光: same-day Yahoo fallback used after Eastmoney failure",
+    "英维克: Eastmoney API unavailable: HTTP Error 502: Bad Gateway",
+    "英维克: same-day Yahoo fallback used after Eastmoney failure",
+    "存储芯片: Eastmoney API unavailable: HTTP Error 502: Bad Gateway",
+    "存储芯片 Yahoo fallback: not an A-share stock secid",
+    "board quote circuit breaker opened after consecutive source failures; remaining hot-sector scan skipped",
+    "北京君正: Eastmoney API unavailable: HTTP Error 502: Bad Gateway",
+    "北京君正: same-day Yahoo fallback used after Eastmoney failure",
+    "澜起科技: Eastmoney API unavailable: HTTP Error 502: Bad Gateway",
+    "澜起科技: same-day Yahoo fallback used after Eastmoney failure",
+    "北方稀土: Eastmoney API unavailable: HTTP Error 502: Bad Gateway",
+    "北方稀土: same-day Yahoo fallback used after Eastmoney failure",
+    "中国稀土: Eastmoney API unavailable: HTTP Error 502: Bad Gateway",
+    "中国稀土: same-day Yahoo fallback used after Eastmoney failure",
+    "盛和资源: Eastmoney API unavailable: HTTP Error 502: Bad Gateway",
+    "盛和资源: same-day Yahoo fallback used after Eastmoney failure",
+    "紫金矿业: Eastmoney API unavailable: HTTP Error 502: Bad Gateway",
+    "紫金矿业: same-day Yahoo fallback used after Eastmoney failure",
+    "洛阳钼业: Eastmoney API unavailable: HTTP Error 502: Bad Gateway",
+    "洛阳钼业: same-day Yahoo fallback used after Eastmoney failure",
+    "中国铝业: Eastmoney API unavailable: HTTP Error 502: Bad Gateway",
+    "中国铝业: same-day Yahoo fallback used after Eastmoney failure",
+    "宁德时代: Eastmoney API unavailable: HTTP Error 502: Bad Gateway",
+    "宁德时代: same-day Yahoo fallback used after Eastmoney failure",
+    "比亚迪: Eastmoney API unavailable: HTTP Error 502: Bad Gateway",
+    "比亚迪: same-day Yahoo fallback used after Eastmoney failure",
+    "隆基绿能: Eastmoney API unavailable: HTTP Error 502: Bad Gateway",
+    "隆基绿能: same-day Yahoo fallback used after Eastmoney failure",
+    "中信证券: Eastmoney API unavailable: HTTP Error 502: Bad Gateway",
+    "中信证券: same-day Yahoo fallback used after Eastmoney failure",
+    "东方财富: Eastmoney API unavailable: HTTP Error 502: Bad Gateway",
+    "东方财富: same-day Yahoo fallback used after Eastmoney failure",
+    "华泰证券: Eastmoney API unavailable: HTTP Error 502: Bad Gateway",
+    "华泰证券: same-day Yahoo fallback used after Eastmoney failure"
+  ]
+}
