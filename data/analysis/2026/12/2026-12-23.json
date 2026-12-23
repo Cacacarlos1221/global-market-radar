@@ -1,0 +1,147 @@
+{
+  "report_date": "2026-12-23",
+  "generated_at_utc": "2026-12-23T00:40:39.364Z",
+  "market_summary": "北京时间08:07:43采集。美元/人民币6.7060（+0.0119%），澳元/人民币4.3618（+0.1779%）。12月22日纳指24745.98（-1.0844%）、标普500为7318.07（-0.4230%）、道指49781.23（-0.0373%）。芯片出口政策不确定性与科技股领跌相符。上证3603.06（-0.5849%），沪深300为3956.55（-0.7752%）。美元指数106.126（-0.032%），十年美债收益率5.011%，黄金3621.40（-0.3988%）。布伦特供应商日线91.35（+0.8167%），与路透结算口径不一致，详见第04节。澳元/美元0.650618（+0.1919%）。外汇和商品日线日期不完全同步。",
+  "news_digest": {
+    "overview": "美国科技股承压，市场正在重新评估芯片供应限制对算力投资和设备交付的影响。与此同时，海湾运输风险推升原油价格，美国消费者信心回落，企业可能面对成本上升和需求放缓的双重压力。澳洲央行纪要显示此前加息仍在传导。今天亚洲市场的关键观察点是科技板块的跌势是否向宽基扩散，以及油价上涨能否持续。",
+    "items": [
+      {
+        "title": "美国国会通过芯片出口管制法案，中方回应",
+        "summary": "美国国会于美东时间12月21日通过涉及先进芯片、设备及人工智能的出口管制法案。中国商务部表示反对并警告可能采取反制措施。截至所引路透报道，总统签署仍待确认，具体执行范围存在不确定性。",
+        "market_impact": "12月22日美国半导体指数跌约4.5%，跌幅超过纳指。进口设备和算力交付风险上升，国产替代能否转化为收入取决于验证周期和量产能力。若后续执行范围收窄，部分风险溢价可能回落。",
+        "source_ids": [
+          "S1",
+          "S2"
+        ],
+        "importance": "high"
+      },
+      {
+        "title": "海湾运输风险推高原油结算价",
+        "summary": "路透12月22日报道，中东能源设施和油轮安全事件加剧市场对供应中断的担忧，布伦特结算报每桶93.90美元，上涨3.6%。仓库近月日线为91.35美元，两者价格和涨幅不同，尚未确认差异来自合约还是报价截点。",
+        "market_impact": "运费与保险费若持续走高，可能放大炼化、航空及出口企业成本压力，产油商则可能受益。若运输恢复，供应溢价可能快速回吐。需要以实际装运、运价和库存验证缺口。",
+        "source_ids": [
+          "S3"
+        ],
+        "importance": "high"
+      },
+      {
+        "title": "美国消费者对当前经济状况的评价转弱",
+        "summary": "世界大型企业研究会12月22日公布的美国消费者信心指数从11月修订后的102.4降至92.2，回落10.2点。反映商业和劳动力市场评价的现况指数下降11.4点至119.9，11月的信心反弹部分逆转。",
+        "market_impact": "家庭信心走弱可能首先影响耐用品购买计划和零售补库，对出口订单形成压力。调查与实际消费之间存在时差，仍需观察零售和就业数据。若油价持续上涨，家庭实际购买力可能进一步受压。",
+        "source_ids": [
+          "S4"
+        ],
+        "importance": "high"
+      },
+      {
+        "title": "澳洲央行纪要强调此前加息仍在影响需求",
+        "summary": "澳洲央行公布的12月会议纪要显示，委员一致决定将现金利率维持在4.85%。委员认为金融条件已限制需求，前期加息的影响尚未全部显现。市场预期明年降息，但委员会保留根据通胀和增长数据双向调整的空间。",
+        "market_impact": "较高利率可能支撑澳元，但增长放缓会削弱这一支撑。若后续通胀回落且就业走弱，降息预期可能压低澳元。判断澳元人民币走势还需同时观察人民币汇率与中国商品需求。",
+        "source_ids": [
+          "S5"
+        ],
+        "importance": "high"
+      }
+    ]
+  },
+  "news_sources": [
+    {
+      "id": "S1",
+      "publisher": "Reuters",
+      "title": "Wall Street lower on AI worries, Middle East attacks push up oil prices",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-22/",
+      "published_at_utc": null,
+      "verification": "已核验正文，精确发布时间未确认"
+    },
+    {
+      "id": "S2",
+      "publisher": "商务部",
+      "title": "商务部新闻发言人就美国会审议通过《2026年出口管制现代化法案》答记者问",
+      "url": "https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_a9a02d7d0315477ea8d2fe44b020cdc5.html",
+      "published_at_utc": null,
+      "verification": "已核验正文，精确发布时间未确认"
+    },
+    {
+      "id": "S3",
+      "publisher": "Reuters",
+      "title": "Oil prices up more than 3% on escalating Middle East attacks",
+      "url": "https://www.reuters.com/business/energy/oil-holds-steady-middle-east-risks-offset-rising-supply-2026-12-22/",
+      "published_at_utc": null,
+      "verification": "已核验正文，精确发布时间未确认"
+    },
+    {
+      "id": "S4",
+      "publisher": "The Conference Board 经 Yahoo Finance 转载",
+      "title": "US Consumer Confidence Retreated in December",
+      "url": "https://finance.yahoo.com/economy/articles/us-consumer-confidence-retreated-december-150000829.html",
+      "published_at_utc": "2026-12-22T15:00:00Z",
+      "verification": "已核验正文及转载时间"
+    },
+    {
+      "id": "S5",
+      "publisher": "澳洲央行",
+      "title": "Minutes of the Monetary Policy Board Meeting, 7–8 December 2026",
+      "url": "https://www.rba.gov.au/monetary-policy/rba-board-minutes/2026/2026-12-08.html",
+      "published_at_utc": null,
+      "verification": "已核验正文，精确发布时间未确认"
+    }
+  ],
+  "a_share_bias": "negative",
+  "a_share_outlook": "盘前倾向偏弱，主要压力来自美国半导体股回落和芯片出口政策不确定性。美国消费信心下滑与能源成本抬升也可能压缩出口企业利润空间。美元指数小幅回落和国内设备替代预期提供一定缓冲，但不足以确认市场整体转强。若低开后半小时内上证收复3603.06、沪深300收复3956.55，且成交额较前一交易日同期增加、上涨家数扩张，说明抛压得到承接。若高开但芯片设备冲高回落、券商未跟随，警惕反弹仅集中在少数个股。若两大宽基同步放量下行且人民币走弱，外部风险可能继续扩散。后续以正式政策文本和企业交付信息验证。",
+  "a_share_sectors": [
+    {
+      "sector": "半导体",
+      "bias": "mixed",
+      "reason": "美国半导体股跌幅显著超过大盘，进口设备风险和国产替代预期并存。观察设备材料相对设计板块的表现及客户验证进展，若同步下跌则风险偏好占主导。"
+    },
+    {
+      "sector": "AI服务器",
+      "bias": "negative",
+      "reason": "高端芯片供应的不确定性可能延长交货期并增加采购成本。若主机厂披露可替代方案、订单保持稳定且成交回升，短期压力有望缓和。"
+    },
+    {
+      "sector": "存储芯片",
+      "bias": "mixed",
+      "reason": "算力建设若延后会影响配套存储采购，但尚无全品类需求转弱的证据。观察现货价格与客户库存，区分实际订单变化和情绪传导。"
+    },
+    {
+      "sector": "光通信",
+      "bias": "mixed",
+      "reason": "集群建设进度可能影响光模块交付，海外科技股回撤也会压低估值。若客户资本开支计划稳定、板块率先收复前收，订单韧性可能占优。"
+    },
+    {
+      "sector": "出口制造",
+      "bias": "negative",
+      "reason": "美国消费者信心下滑叠加海运成本风险，低毛利耐用品企业面临订单与成本双重压力。若零售商仍在补库或运费回落，影响可能减轻。"
+    },
+    {
+      "sector": "券商",
+      "bias": "mixed",
+      "reason": "两大宽基前一日均下跌，券商能否修复取决于交易活跃度。若早盘成交增加但上涨家数没有同步恢复，放量可能来自卖压。"
+    },
+    {
+      "sector": "宽基指数",
+      "bias": "negative",
+      "reason": "沪深300前一日弱于上证，海外科技回落和高利率增加开盘压力。若两者同步收复前收且上涨行业扩散，偏弱判断需要调整。"
+    },
+    {
+      "sector": "有色金属",
+      "bias": "mixed",
+      "reason": "澳元走强与黄金回落释放不同信号，高美债收益率限制贵金属估值。工业金属需求仍需库存和现货升贴水确认，不能由汇率单独推断。"
+    }
+  ],
+  "risks": [
+    "芯片法案签署和执行细则仍有不确定性。",
+    "布伦特供应商日线与媒体结算数据存在差异，不混用涨幅。",
+    "美国消费调查未必同步反映实际订单。",
+    "美债收益率处于5%附近，通胀意外可能加剧科技股波动。"
+  ],
+  "uncertainty": "high",
+  "evidence_urls": [
+    "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-22/",
+    "https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_a9a02d7d0315477ea8d2fe44b020cdc5.html",
+    "https://www.reuters.com/business/energy/oil-holds-steady-middle-east-risks-offset-rising-supply-2026-12-22/",
+    "https://finance.yahoo.com/economy/articles/us-consumer-confidence-retreated-december-150000829.html",
+    "https://www.rba.gov.au/monetary-policy/rba-board-minutes/2026/2026-12-08.html"
+  ]
+}
