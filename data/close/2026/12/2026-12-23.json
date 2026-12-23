@@ -1,0 +1,522 @@
+{
+  "benchmark": {
+    "name": "沪深300",
+    "quote": {
+      "change_pct": -0.6849,
+      "close": 3929.45,
+      "market_date": "2026-12-23",
+      "reference_close": 3956.55,
+      "secid": "1.000300",
+      "source": "东方财富公开行情 API（非官方、可能延迟或限流）",
+      "status": "ok",
+      "value_kind": "daily_close"
+    }
+  },
+  "captured_at_utc": "2026-12-23T08:30:01.188226+00:00",
+  "forecast_frozen_at_utc": "2026-12-23T00:40:51.989228+00:00",
+  "forecast_generated_at_utc": "2026-12-23T00:40:39.364Z",
+  "forecast_sha256": "0aa4a04fe3ac6cb28bbf71a5bcccb517bb0606f52be8b981f35b6ab9116a72cc",
+  "forecast_status": "frozen",
+  "hot_sectors": [],
+  "market_date": "2026-12-23",
+  "methodology": "没有冻结也应生成盘后收盘观察报告；只对已冻结的方向性组合研判计分，未冻结晨报只能定性对照。子板块需同日原名指数；代理、watch/mixed/neutral 不计分。",
+  "morning_analysis_sha256": null,
+  "news_clues": [
+    {
+      "event_id": "b82bbc7f23cca083",
+      "headline": "MATCH法案将落地，影响几何？科创芯片ETF汇添富(588750)指数跌超2%，国产芯片自主创新势在必行！源杰科技逆势涨超2%，接连斩获40亿元大单 - Jiemian.com",
+      "published_at_utc": "2026-12-23T06:41:11+00:00",
+      "source": "Jiemian.com",
+      "topic": "a_share",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5hcldveWRBbkg0YmphSDJOREFQVHBCRmI4RW8tT0VWMDVJUWtsS3NMRTl2TzFKaXloTlY0cEpQYlJtbG9hanBPTkZpbm5QbFczNjQwa2Vtamg?oc=5",
+      "verification": "rss_headline_unverified"
+    },
+    {
+      "event_id": "15b8d312389c5da7",
+      "headline": "出口限制再收紧，科技板块承压！消费电子ETF汇添富(159178)指数跌超2%，ETF再度吸金！三星扩大AI芯片代工布局，台积电探索3D存储新模式 - Jiemian.com",
+      "published_at_utc": "2026-12-23T06:41:09+00:00",
+      "source": "Jiemian.com",
+      "topic": "a_share",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5oU2tmTHRva0U1bERDTkRaaF9acTZqTUI0ODdrZEJrLTNSRnRQN1JjTTdoTW5FNFhQelpmYkNUUk96b2JMWmhLTFhfUVVYdDJsQ05sNGgtTDc?oc=5",
+      "verification": "rss_headline_unverified"
+    },
+    {
+      "event_id": "dcf9141f54a02a2f",
+      "headline": "美国会通过3项芯片管制法案！国产替代关注度升温，科创芯片设计ETF汇添富(589290)指数跌近2% - 新浪网",
+      "published_at_utc": "2026-12-23T05:05:00+00:00",
+      "source": "新浪网",
+      "topic": "a_share",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZkFGVkdmaHJtS2hJRXZvbzRvSVI3ektnU1U1VTRLVzlVT3VfSmRBVmZ0NFhnMWtmbjRjaW1EM3doM2l5UktnMmpWcUltaGlhWG83NlN3R3BYRGZNZ3RlUzF6TnZ6d19rdzZlZjVkclBiRkhoek1kYnNxX1k4RmR1MC1DVQ?oc=5",
+      "verification": "rss_headline_unverified"
+    },
+    {
+      "event_id": "404b36fc1681a746",
+      "headline": "港股大反攻，恒科指盘中升超3%！科网股领升，政策与产业利好共振 提供者 Investing.com - 英为财情 Investing.com",
+      "published_at_utc": "2026-12-23T03:32:00+00:00",
+      "source": "英为财情 Investing.com",
+      "topic": "a_share",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0xdHdpRGM2eWtuemRJNEJDakRfb2ZWR0NWc1RGb2tZenNPcFhpY2xvSUswVHhTemFid3QwdDMyc1A0VUhRUjlnd0JqYU1PZGl5ejFhamVQTURrelk3cWxmdGpMb2RsOElqZzJmVGpTMnY?oc=5",
+      "verification": "rss_headline_unverified"
+    },
+    {
+      "event_id": "7b3e9415dbb7190e",
+      "headline": "韩国紧急召开半导体会议，应对美国对华芯片新规！ - 搜狐网",
+      "published_at_utc": "2026-12-23T02:21:07+00:00",
+      "source": "搜狐网",
+      "topic": "a_share",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdVJzMVZDREQwMHFBQmVPcXNlUFd3M3RKdVlJbDB4Tk5LeU50SEswNjFyUExtaVJmWko5Y2ZlZ0FjeW5kWE03aU0wdzlkS0thdVRJVFp4cVU0bXlGaEQ2c1JSZ3ozSDFPMEJUVWxyODdqellmQmJDbThJNTVqajJieHQ4SlFYaGlw?oc=5",
+      "verification": "rss_headline_unverified"
+    },
+    {
+      "event_id": "f0f1871bba027ece",
+      "headline": "美芯片出口管制将带来哪些影响？券商首席最新解读 - 财联社",
+      "published_at_utc": "2026-12-23T02:03:00+00:00",
+      "source": "财联社",
+      "topic": "a_share",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE8yMUdnNVQ2czVCeWh5QU5mUjkyZVdpbXBpTEJuakFPa2FnSXc1dlRKS1hCQWEtYjgtUlFGVVpkaG9aUUc3OFR1Mw?oc=5",
+      "verification": "rss_headline_unverified"
+    },
+    {
+      "event_id": "263e5471f0a272f5",
+      "headline": "尽管美半导体股暴跌，三星电子与SK海力士开盘反弹 - 재경일보",
+      "published_at_utc": "2026-12-23T01:35:10+00:00",
+      "source": "재경일보",
+      "topic": "a_share",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9NN0lDWTdLUjZkWHhuUTFiUWZDN0RiRkl4QjRFMTBlcGcyT3BZQmFYNkYzeEc2M1A0ZkF5MnpKZmR1cTA5ZlRvaFZVZWZUMHJIT3o5cWlMbm5tMDBzUWd0OXlR?oc=5",
+      "verification": "rss_headline_unverified"
+    }
+  ],
+  "observed_close_instruments": 16,
+  "predicted_groups": [
+    {
+      "aggregated_change_pct": null,
+      "bias": "mixed",
+      "components": [
+        {
+          "board_code": "BK1036",
+          "board_name": "半导体",
+          "board_type": "industry",
+          "is_proxy": false,
+          "key": "semiconductor",
+          "name": "半导体",
+          "quote": {
+            "change_pct": null,
+            "market_date": null,
+            "secid": "90.BK1036",
+            "source": "东方财富公开行情 API（非官方、可能延迟或限流）",
+            "status": "unavailable"
+          },
+          "stocks": [
+            {
+              "change_pct": -3.6685,
+              "close": 111.5999984741211,
+              "code": "688981",
+              "market": "1",
+              "market_date": "2026-12-23",
+              "name": "中芯国际",
+              "reference_close": 115.8499984741211,
+              "secid": "688981.SS",
+              "source": "Yahoo Finance chart API (unofficial)",
+              "status": "ok",
+              "value_kind": "daily_close"
+            },
+            {
+              "change_pct": -2.4584,
+              "close": 515.0,
+              "code": "002371",
+              "market": "0",
+              "market_date": "2026-12-23",
+              "name": "北方华创",
+              "reference_close": 527.97998046875,
+              "secid": "002371.SZ",
+              "source": "Yahoo Finance chart API (unofficial)",
+              "status": "ok",
+              "value_kind": "daily_close"
+            },
+            {
+              "change_pct": -2.8229,
+              "close": 206.88999938964844,
+              "code": "603986",
+              "market": "1",
+              "market_date": "2026-12-23",
+              "name": "兆易创新",
+              "reference_close": 212.89999389648438,
+              "secid": "603986.SS",
+              "source": "Yahoo Finance chart API (unofficial)",
+              "status": "ok",
+              "value_kind": "daily_close"
+            }
+          ]
+        }
+      ],
+      "direction_hit": null,
+      "evaluation": "not_scorable",
+      "excess_vs_csi300_pct": null,
+      "reason": "美国半导体股跌幅显著超过大盘，进口设备风险和国产替代预期并存。观察设备材料相对设计板块的表现及客户验证进展，若同步下跌则风险偏好占主导。",
+      "sector": "半导体"
+    },
+    {
+      "aggregated_change_pct": null,
+      "bias": "negative",
+      "components": [
+        {
+          "board_code": "BK1138",
+          "board_name": "液冷服务器",
+          "board_type": "concept",
+          "is_proxy": true,
+          "key": "server",
+          "name": "AI服务器",
+          "quote": {
+            "change_pct": null,
+            "market_date": null,
+            "secid": "90.BK1138",
+            "source": "东方财富公开行情 API（非官方、可能延迟或限流）",
+            "status": "unavailable"
+          },
+          "stocks": [
+            {
+              "change_pct": -1.9789,
+              "close": 44.58000183105469,
+              "code": "000977",
+              "market": "0",
+              "market_date": "2026-12-23",
+              "name": "浪潮信息",
+              "reference_close": 45.47999954223633,
+              "secid": "000977.SZ",
+              "source": "Yahoo Finance chart API (unofficial)",
+              "status": "ok",
+              "value_kind": "daily_close"
+            },
+            {
+              "change_pct": -0.345,
+              "close": 78.0,
+              "code": "603019",
+              "market": "1",
+              "market_date": "2026-12-23",
+              "name": "中科曙光",
+              "reference_close": 78.2699966430664,
+              "secid": "603019.SS",
+              "source": "Yahoo Finance chart API (unofficial)",
+              "status": "ok",
+              "value_kind": "daily_close"
+            },
+            {
+              "change_pct": -4.6348,
+              "close": 31.06999969482422,
+              "code": "002837",
+              "market": "0",
+              "market_date": "2026-12-23",
+              "name": "英维克",
+              "reference_close": 32.58000183105469,
+              "secid": "002837.SZ",
+              "source": "Yahoo Finance chart API (unofficial)",
+              "status": "ok",
+              "value_kind": "daily_close"
+            }
+          ]
+        }
+      ],
+      "direction_hit": null,
+      "evaluation": "not_scorable",
+      "excess_vs_csi300_pct": null,
+      "reason": "高端芯片供应的不确定性可能延长交货期并增加采购成本。若主机厂披露可替代方案、订单保持稳定且成交回升，短期压力有望缓和。",
+      "sector": "AI服务器"
+    },
+    {
+      "aggregated_change_pct": null,
+      "bias": "mixed",
+      "components": [
+        {
+          "board_code": "BK1137",
+          "board_name": "存储芯片",
+          "board_type": "concept",
+          "is_proxy": false,
+          "key": "memory",
+          "name": "存储芯片",
+          "quote": {
+            "change_pct": null,
+            "market_date": null,
+            "secid": "90.BK1137",
+            "source": "东方财富公开行情 API（非官方、可能延迟或限流）",
+            "status": "unavailable"
+          },
+          "stocks": [
+            {
+              "change_pct": -2.8229,
+              "close": 206.88999938964844,
+              "code": "603986",
+              "market": "1",
+              "market_date": "2026-12-23",
+              "name": "兆易创新",
+              "reference_close": 212.89999389648438,
+              "secid": "603986.SS",
+              "source": "Yahoo Finance chart API (unofficial)",
+              "status": "ok",
+              "value_kind": "daily_close"
+            },
+            {
+              "change_pct": -4.7165,
+              "close": 81.01000213623047,
+              "code": "300223",
+              "market": "0",
+              "market_date": "2026-12-23",
+              "name": "北京君正",
+              "reference_close": 85.0199966430664,
+              "secid": "300223.SZ",
+              "source": "Yahoo Finance chart API (unofficial)",
+              "status": "ok",
+              "value_kind": "daily_close"
+            },
+            {
+              "change_pct": -4.5599,
+              "close": 135.0,
+              "code": "688008",
+              "market": "1",
+              "market_date": "2026-12-23",
+              "name": "澜起科技",
+              "reference_close": 141.4499969482422,
+              "secid": "688008.SS",
+              "source": "Yahoo Finance chart API (unofficial)",
+              "status": "ok",
+              "value_kind": "daily_close"
+            }
+          ]
+        }
+      ],
+      "direction_hit": null,
+      "evaluation": "not_scorable",
+      "excess_vs_csi300_pct": null,
+      "reason": "算力建设若延后会影响配套存储采购，但尚无全品类需求转弱的证据。观察现货价格与客户库存，区分实际订单变化和情绪传导。",
+      "sector": "存储芯片"
+    },
+    {
+      "aggregated_change_pct": null,
+      "bias": "mixed",
+      "components": [],
+      "direction_hit": null,
+      "evaluation": "not_scorable",
+      "excess_vs_csi300_pct": null,
+      "reason": "集群建设进度可能影响光模块交付，海外科技股回撤也会压低估值。若客户资本开支计划稳定、板块率先收复前收，订单韧性可能占优。",
+      "sector": "光通信"
+    },
+    {
+      "aggregated_change_pct": null,
+      "bias": "negative",
+      "components": [
+        {
+          "board_code": null,
+          "board_name": null,
+          "board_type": "none",
+          "is_proxy": false,
+          "key": "export",
+          "name": "出口制造",
+          "quote": {
+            "change_pct": null,
+            "status": "unavailable"
+          },
+          "stocks": []
+        }
+      ],
+      "direction_hit": null,
+      "evaluation": "not_scorable",
+      "excess_vs_csi300_pct": null,
+      "reason": "美国消费者信心下滑叠加海运成本风险，低毛利耐用品企业面临订单与成本双重压力。若零售商仍在补库或运费回落，影响可能减轻。",
+      "sector": "出口制造"
+    },
+    {
+      "aggregated_change_pct": null,
+      "bias": "mixed",
+      "components": [
+        {
+          "board_code": null,
+          "board_name": null,
+          "board_type": "industry",
+          "is_proxy": false,
+          "key": "brokerage",
+          "name": "券商",
+          "quote": {
+            "change_pct": null,
+            "status": "unavailable"
+          },
+          "stocks": [
+            {
+              "change_pct": 0.1994,
+              "close": 25.1200008392334,
+              "code": "600030",
+              "market": "1",
+              "market_date": "2026-12-23",
+              "name": "中信证券",
+              "reference_close": 25.06999969482422,
+              "secid": "600030.SS",
+              "source": "Yahoo Finance chart API (unofficial)",
+              "status": "ok",
+              "value_kind": "daily_close"
+            },
+            {
+              "change_pct": -0.9455,
+              "close": 17.809999465942383,
+              "code": "300059",
+              "market": "0",
+              "market_date": "2026-12-23",
+              "name": "东方财富",
+              "reference_close": 17.979999542236328,
+              "secid": "300059.SZ",
+              "source": "Yahoo Finance chart API (unofficial)",
+              "status": "ok",
+              "value_kind": "daily_close"
+            },
+            {
+              "change_pct": -0.2952,
+              "close": 16.889999389648438,
+              "code": "601688",
+              "market": "1",
+              "market_date": "2026-12-23",
+              "name": "华泰证券",
+              "reference_close": 16.940000534057617,
+              "secid": "601688.SS",
+              "source": "Yahoo Finance chart API (unofficial)",
+              "status": "ok",
+              "value_kind": "daily_close"
+            }
+          ]
+        }
+      ],
+      "direction_hit": null,
+      "evaluation": "not_scorable",
+      "excess_vs_csi300_pct": null,
+      "reason": "两大宽基前一日均下跌，券商能否修复取决于交易活跃度。若早盘成交增加但上涨家数没有同步恢复，放量可能来自卖压。",
+      "sector": "券商"
+    },
+    {
+      "aggregated_change_pct": null,
+      "bias": "negative",
+      "components": [
+        {
+          "board_code": null,
+          "board_name": null,
+          "board_type": "benchmark",
+          "is_proxy": false,
+          "key": "broad",
+          "name": "宽基指数",
+          "quote": {
+            "change_pct": null,
+            "status": "unavailable"
+          },
+          "stocks": []
+        }
+      ],
+      "direction_hit": null,
+      "evaluation": "not_scorable",
+      "excess_vs_csi300_pct": null,
+      "reason": "沪深300前一日弱于上证，海外科技回落和高利率增加开盘压力。若两者同步收复前收且上涨行业扩散，偏弱判断需要调整。",
+      "sector": "宽基指数"
+    },
+    {
+      "aggregated_change_pct": null,
+      "bias": "mixed",
+      "components": [
+        {
+          "board_code": "BK0478",
+          "board_name": "有色金属",
+          "board_type": "industry",
+          "is_proxy": false,
+          "key": "metals",
+          "name": "有色金属",
+          "quote": {
+            "change_pct": null,
+            "market_date": null,
+            "status": "unavailable"
+          },
+          "stocks": [
+            {
+              "change_pct": 0.3228,
+              "close": 24.860000610351562,
+              "code": "601899",
+              "market": "1",
+              "market_date": "2026-12-23",
+              "name": "紫金矿业",
+              "reference_close": 24.780000686645508,
+              "secid": "601899.SS",
+              "source": "Yahoo Finance chart API (unofficial)",
+              "status": "ok",
+              "value_kind": "daily_close"
+            },
+            {
+              "change_pct": -0.6374,
+              "close": 12.470000267028809,
+              "code": "603993",
+              "market": "1",
+              "market_date": "2026-12-23",
+              "name": "洛阳钼业",
+              "reference_close": 12.550000190734863,
+              "secid": "603993.SS",
+              "source": "Yahoo Finance chart API (unofficial)",
+              "status": "ok",
+              "value_kind": "daily_close"
+            },
+            {
+              "change_pct": 0.0,
+              "close": 7.739999771118164,
+              "code": "601600",
+              "market": "1",
+              "market_date": "2026-12-23",
+              "name": "中国铝业",
+              "reference_close": 7.739999771118164,
+              "secid": "601600.SS",
+              "source": "Yahoo Finance chart API (unofficial)",
+              "status": "ok",
+              "value_kind": "daily_close"
+            }
+          ]
+        }
+      ],
+      "direction_hit": null,
+      "evaluation": "not_scorable",
+      "excess_vs_csi300_pct": null,
+      "reason": "澳元走强与黄金回落释放不同信号，高美债收益率限制贵金属估值。工业金属需求仍需库存和现货升贴水确认，不能由汇率单独推断。",
+      "sector": "有色金属"
+    }
+  ],
+  "report_date": "2026-12-23",
+  "schema_version": "1.1",
+  "source": "东方财富公开行情 API（非官方、可能延迟或限流）",
+  "warnings": [
+    "concept board list page 1: Eastmoney API unavailable: Remote end closed connection without response",
+    "半导体: Eastmoney API unavailable: HTTP Error 502: Bad Gateway",
+    "半导体 Yahoo fallback: not an A-share stock secid",
+    "中芯国际: Eastmoney API unavailable: HTTP Error 502: Bad Gateway",
+    "中芯国际: same-day Yahoo fallback used after Eastmoney failure",
+    "北方华创: Eastmoney API unavailable: HTTP Error 502: Bad Gateway",
+    "北方华创: same-day Yahoo fallback used after Eastmoney failure",
+    "兆易创新: Eastmoney API unavailable: HTTP Error 502: Bad Gateway",
+    "兆易创新: same-day Yahoo fallback used after Eastmoney failure",
+    "液冷服务器: Eastmoney API unavailable: HTTP Error 502: Bad Gateway",
+    "液冷服务器 Yahoo fallback: not an A-share stock secid",
+    "浪潮信息: Eastmoney API unavailable: HTTP Error 502: Bad Gateway",
+    "浪潮信息: same-day Yahoo fallback used after Eastmoney failure",
+    "中科曙光: Eastmoney API unavailable: HTTP Error 502: Bad Gateway",
+    "中科曙光: same-day Yahoo fallback used after Eastmoney failure",
+    "英维克: Eastmoney API unavailable: HTTP Error 502: Bad Gateway",
+    "英维克: same-day Yahoo fallback used after Eastmoney failure",
+    "存储芯片: Eastmoney API unavailable: HTTP Error 502: Bad Gateway",
+    "存储芯片 Yahoo fallback: not an A-share stock secid",
+    "board quote circuit breaker opened after consecutive source failures; remaining hot-sector scan skipped",
+    "北京君正: Eastmoney API unavailable: HTTP Error 502: Bad Gateway",
+    "北京君正: same-day Yahoo fallback used after Eastmoney failure",
+    "澜起科技: Eastmoney API unavailable: HTTP Error 502: Bad Gateway",
+    "澜起科技: same-day Yahoo fallback used after Eastmoney failure",
+    "unmapped morning sector; cannot score: 光通信",
+    "中信证券: Eastmoney API unavailable: HTTP Error 502: Bad Gateway",
+    "中信证券: same-day Yahoo fallback used after Eastmoney failure",
+    "东方财富: Eastmoney API unavailable: HTTP Error 502: Bad Gateway",
+    "东方财富: same-day Yahoo fallback used after Eastmoney failure",
+    "华泰证券: Eastmoney API unavailable: HTTP Error 502: Bad Gateway",
+    "华泰证券: same-day Yahoo fallback used after Eastmoney failure",
+    "紫金矿业: Eastmoney API unavailable: HTTP Error 502: Bad Gateway",
+    "紫金矿业: same-day Yahoo fallback used after Eastmoney failure",
+    "洛阳钼业: Eastmoney API unavailable: HTTP Error 502: Bad Gateway",
+    "洛阳钼业: same-day Yahoo fallback used after Eastmoney failure",
+    "中国铝业: Eastmoney API unavailable: HTTP Error 502: Bad Gateway",
+    "中国铝业: same-day Yahoo fallback used after Eastmoney failure"
+  ]
+}
