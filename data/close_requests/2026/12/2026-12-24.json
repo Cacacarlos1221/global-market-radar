@@ -1,0 +1,7 @@
+{
+  "schema_version": "1.0",
+  "report_date": "2026-12-24",
+  "created_at_utc": "2026-12-24T08:26:10Z",
+  "reason": "independent_close_recovery",
+  "note": "仅采集同日有效K线，不覆盖已有原始快照。"
+}
