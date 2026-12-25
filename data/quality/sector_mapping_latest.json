@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "audit_date": "2026-12-24",
-  "generated_at_utc": "2026-12-24T15:46:58.702920+00:00",
+  "audit_date": "2026-12-25",
+  "generated_at_utc": "2026-12-25T15:16:08.859298+00:00",
   "latest_close_snapshot_present": true,
   "verified_close_days_scanned": [
     "2026-11-04",
@@ -35,7 +35,8 @@
     "2026-12-21",
     "2026-12-22",
     "2026-12-23",
-    "2026-12-24"
+    "2026-12-24",
+    "2026-12-25"
   ],
   "pending_count": 16,
   "high_priority_count": 11,
@@ -66,10 +67,11 @@
         "2026-12-21",
         "2026-12-22",
         "2026-12-23",
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-25"
       ],
-      "observed_days": 22,
-      "last_observed": "2026-12-24",
+      "observed_days": 23,
+      "last_observed": "2026-12-25",
       "seen_today": true,
       "groups": [
         "券商",
@@ -110,10 +112,11 @@
         "2026-12-21",
         "2026-12-22",
         "2026-12-23",
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-25"
       ],
-      "observed_days": 16,
-      "last_observed": "2026-12-24",
+      "observed_days": 17,
+      "last_observed": "2026-12-25",
       "seen_today": true,
       "groups": [
         "宽基指数"
@@ -493,10 +496,11 @@
         "2026-12-21",
         "2026-12-22",
         "2026-12-23",
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-25"
       ],
-      "observed_days": 32,
-      "last_observed": "2026-12-24",
+      "observed_days": 33,
+      "last_observed": "2026-12-25",
       "seen_today": true,
       "groups": [
         "AI服务器",
@@ -554,10 +558,11 @@
         "2026-12-21",
         "2026-12-22",
         "2026-12-23",
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-25"
       ],
-      "observed_days": 21,
-      "last_observed": "2026-12-24",
+      "observed_days": 22,
+      "last_observed": "2026-12-25",
       "seen_today": true,
       "groups": [
         "出口制造"
