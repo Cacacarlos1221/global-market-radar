@@ -1,0 +1,208 @@
+{
+  "report_date": "2026-12-28",
+  "generated_at_utc": "2026-12-28T00:52:38.798Z",
+  "market_summary": "北京时间08:13:25采集的当日原始与整理行情均齐全（12/12，当前无订正）。12月28日USD/CNY 6.67130（-0.5056%，相对12月24日），AUD/CNY 4.33840（-0.4883%），AUD/USD 0.651423（+0.1707%）；并非银行结汇价。12月24日美股收盘纳指25187.15（+0.6320%）、标普7430.93（+0.7114%）、道指50539.15（+0.8635%），方向与路透节前报道一致；12月25日上证3557.74（-0.7249%）、沪深300 3902.84（-0.6785%）。美元指数106.156（+0.0905%）、布伦特87.36（-3.7885%）、黄金3630.90（-0.4333%）是标记12月27日的日线快照，相对12月24日参考值，并非另行核对的结算价；12月24日十年美债收益率指数5.028%，与参考值相同。节前美股上涨与国内回落并存，周末新增科技管制消息和节日低流动性可能改变节前风险偏好；不把不同市场日期变化视为同步收益。",
+  "news_digest": {
+    "overview": "今日盘前需要同时消化贸易休战延长与新增高端芯片管制的两面性。美国总统不签署但允许法案继续推进，中方贸易壁垒调查已完成而具体结论待公布；国内四季度央行例会强调宽松与稳市，有助风险预期但实际工具落地尚待确认。本周美联储纪要和中国PMI是新的验证节点，年末交易不连续，节前行情仅作背景，不能据此认定今日方向。",
+    "items": [
+      {
+        "title": "对华先进芯片限制：美国总统不签署但不阻止立法",
+        "summary": "路透与美联社12月27日报道，特朗普改变此前将签署的立场，表示不签署出口管制法案，但允许其成为法律。该法案拟强化先进芯片及制造设备出口监管、流向追踪和国会监督；实际生效范围、配套规则仍待正式文本确认。",
+        "market_impact": "对于国内半导体及算力链，进口设备和高端芯片供应不确定性增加，同时可能强化国产替代预期。须区分有自主供应能力、真实订单的环节与依赖进口的环节，不把立法预期直接等同于当日业绩。",
+        "source_ids": [
+          "S1",
+          "S2"
+        ],
+        "importance": "high"
+      },
+      {
+        "title": "中方两项对美贸易壁垒调查完成",
+        "summary": "商务部12月27日明确，针对美方有关全球产供链与绿色产品贸易的两项调查，已按期完成并形成最终结论，后续适时公布。当前披露的是调查进展而非已宣布执行的具体反制措施。",
+        "market_impact": "潜在政策变化可能影响出口制造、新能源及上游原料的跨境供应链。此前贸易休战延长的积极因素并未消除具体领域摩擦；需跟踪正式结论、适用范围及企业订单变化。",
+        "source_ids": [
+          "S3",
+          "S5"
+        ],
+        "importance": "high"
+      },
+      {
+        "title": "央行四季度例会释放宽松与稳市信号",
+        "summary": "第一财经12月25日报道，央行第四季度货币政策委员会例会强调综合运用政策利率、存款准备金率等工具，关注债市非理性交易并提出完善资本市场稳市机制。会议表态不等于已宣布新的降准降息幅度或执行时间。",
+        "market_impact": "对宽基及券商的风险偏好有潜在支撑，政策传导效果仍需资金面、信用扩张与成交量验证。稳市与债市风险管理并行，不能机械推导为所有风险资产同步上涨。",
+        "source_ids": [
+          "S4"
+        ],
+        "importance": "high"
+      },
+      {
+        "title": "圣诞前美股上涨，但半导体仍分化",
+        "summary": "12月24日美国缩短交易时段内三大指数收高；路透收评将部分涨势归因于大型科技股及中美贸易休战延长。芯片企业表现并不一致。此后经过圣诞休市与周末，不能把节前收盘直接当作今日实时价格。",
+        "market_impact": "海外风险偏好改善为A股提供一定情绪缓冲，但周末新增芯片消息及节日成交不足会削弱旧信号的参考价值。观察国内科技成交扩散及指数承接，而非仅凭节前涨幅判断。",
+        "source_ids": [
+          "S5",
+          "S1"
+        ],
+        "importance": "medium"
+      },
+      {
+        "title": "年末关键数据与节日流动性切换",
+        "summary": "美联储日程显示12月30日美东时间14时发布12月议息纪要；国家统计局排期12月31日发布采购经理指数月报。路透提醒关注后续利率路径；Westpac日历提示28日部分英联邦市场补休。两项关键数据尚未公布。",
+        "market_impact": "纪要可能影响美元、美债及成长估值，PMI将为内需和制造业订单预期提供验证。年末低流动性下价格波动可能偏大，需防止将短期跳价误判为趋势转折。",
+        "source_ids": [
+          "S6",
+          "S7",
+          "S8",
+          "S9"
+        ],
+        "importance": "high"
+      }
+    ]
+  },
+  "news_sources": [
+    {
+      "id": "S1",
+      "publisher": "Reuters",
+      "title": "Trump won't sign China AI chip bill but will let it become law",
+      "url": "https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/",
+      "published_at_utc": "2026-12-27T21:39:55Z",
+      "verification": "reported"
+    },
+    {
+      "id": "S2",
+      "publisher": "AP",
+      "title": "Trump says he won't sign chips export control bill but it will become law without him",
+      "url": "https://apnews.com/article/c71d4ef00d5decd2a4ab04734edd265d",
+      "published_at_utc": "2026-12-27T21:54:10Z",
+      "verification": "reported"
+    },
+    {
+      "id": "S3",
+      "publisher": "商务部",
+      "title": "商务部新闻发言人就对美两起贸易壁垒调查有关情况答记者问",
+      "url": "https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_71915829fd744129b16e8ee9f9dd8a51.html",
+      "published_at_utc": "2026-12-27T08:59:00Z",
+      "verification": "official"
+    },
+    {
+      "id": "S4",
+      "publisher": "第一财经",
+      "title": "央行收官例会催生降准预期，首提完善资本市场稳市机制",
+      "url": "https://m.yicai.com/news/103507887.html",
+      "published_at_utc": "2026-12-25T15:20:00Z",
+      "verification": "reported"
+    },
+    {
+      "id": "S5",
+      "publisher": "Reuters / Fidelity",
+      "title": "US STOCKS-Wall Street ends higher on Christmas Eve on trade optimism, megacap gains",
+      "url": "https://www.fidelity.com/news/article/us-markets/202612241301RTRSNEWSCOMBINED_L4N47Z0U9_1",
+      "published_at_utc": "2026-12-24T18:01:00Z",
+      "verification": "reported"
+    },
+    {
+      "id": "S6",
+      "publisher": "Federal Reserve",
+      "title": "Federal Reserve Board - Calendar",
+      "url": "https://www.federalreserve.gov/newsevents/calendar.htm",
+      "published_at_utc": null,
+      "verification": "official"
+    },
+    {
+      "id": "S7",
+      "publisher": "国家统计局",
+      "title": "2026年国家统计局主要统计信息发布日程表",
+      "url": "https://www.stats.gov.cn/sj/fbrc/bnxxfb/",
+      "published_at_utc": null,
+      "verification": "official"
+    },
+    {
+      "id": "S8",
+      "publisher": "Reuters",
+      "title": "Wall St Week Ahead: Investors eye Fed minutes to close out volatile US stocks year",
+      "url": "https://www.reuters.com/business/wall-st-week-ahead-investors-eye-fed-minutes-close-out-volatile-us-stocks-year-2026-12-24/",
+      "published_at_utc": null,
+      "verification": "reported"
+    },
+    {
+      "id": "S9",
+      "publisher": "Westpac",
+      "title": "Westpac Weekly: Week beginning 28 December 2026",
+      "url": "https://library.westpaciq.com.au/content/dam/public/westpaciq/secure/economics/documents/aus/2026/12/WestpacWeekly20261221-20270111.pdf#page=12",
+      "published_at_utc": null,
+      "verification": "reported"
+    }
+  ],
+  "a_share_bias": "mixed",
+  "a_share_outlook": "盘前基准情景为震荡分化，尚不足以判断全面修复。上周五国内宽基下跌，节前美股三大指数上涨和人民币快照走强提供外围缓冲，央行宽松及稳市措辞有利于情绪；周末先进芯片出口管制推进、贸易调查结论待公布以及年末低流动性构成反向约束。若高开后沪深300企稳、上涨家数扩张且成交较前一交易日同期放大，科技与金融形成共振，则修复更可信；若高开缩量或仅少数国产替代概念走强，警惕冲高回落。若低开但成交与市场宽度改善，观察承接是否扩散。开盘后30—60分钟重点比较半导体内部强弱、券商与宽基成交及人民币波动；等待本周议息纪要和PMI验证，不把政策预期视为已兑现订单。",
+  "a_share_sectors": [
+    {
+      "sector": "半导体",
+      "bias": "mixed",
+      "reason": "美方先进芯片出口法案推进，进口高端设备及芯片的不确定性上升，国产替代预期可能获得催化；节前美股芯片仍分化。观察自主设备、设计和进口依赖环节相对强度及订单，而非将全行业视作同向。"
+    },
+    {
+      "sector": "AI服务器",
+      "bias": "mixed",
+      "reason": "海外大型科技股节前上行提供情绪缓冲，但先进芯片供应、设备合规及高利率可能限制项目进度。检验整机、散热、供电等环节成交是否共振，并观察可验证交付与资本开支。"
+    },
+    {
+      "sector": "存储芯片",
+      "bias": "watch",
+      "reason": "先进芯片限制可能改变算力配套需求结构，但当前没有独立核实的新增存储现货报价、库存或订单数据。重点监测价格、库存去化和采购节奏，不把逻辑外推为今日全板块景气。"
+    },
+    {
+      "sector": "券商",
+      "bias": "mixed",
+      "reason": "央行稳市措辞和节前海外上涨为情绪提供支撑，但上周五国内宽基下跌、年末交易资金可能收敛。观察两市成交额、上涨家数与权重同步性，缩量反弹的持续性待验证。"
+    },
+    {
+      "sector": "宽基指数",
+      "bias": "mixed",
+      "reason": "国内前一交易日走弱，海外节前上涨、人民币快照走强及宽松表态有缓冲作用，新增贸易限制和年末流动性却构成压制。以盘初市场宽度、成交与指数承接验证修复。"
+    },
+    {
+      "sector": "出口制造",
+      "bias": "mixed",
+      "reason": "贸易休战延长有利于预期稳定，但两起贸易壁垒调查结论待公布，人民币兑美元和澳元快照走强可能改变结汇收益。需按订单币种、套保、进口成本与海外产能分别评估。"
+    },
+    {
+      "sector": "新能源",
+      "bias": "mixed",
+      "reason": "布伦特日线快照回落可能减轻部分生产运输成本，但绿色贸易壁垒调查及海外融资约束增加不确定性。观察实际政策结论、出口订单、终端需求和价格，避免将油价变化直接映射板块涨跌。"
+    },
+    {
+      "sector": "有色金属",
+      "bias": "mixed",
+      "reason": "黄金日线快照下跌、美元指数小幅走高，美债收益率仍处高位；贵金属与工业金属驱动不同。缺少经核实的新增工业金属报价与库存，关注美元和本周PMI验证需求。"
+    },
+    {
+      "sector": "稀土",
+      "bias": "watch",
+      "reason": "芯片出口管制和贸易壁垒调查使供应链政策值得关注，但尚无经核实的新增稀土出口限制或磁材订单变化。待正式措施、出口许可、报价和出货证据出现再评价方向。"
+    },
+    {
+      "sector": "光通信",
+      "bias": "mixed",
+      "reason": "美股科技风险偏好节前改善，但高端芯片供应与算力资本开支的传导仍不确定。关注光模块订单和交付、客户项目进度及产业链成交扩散，单一科技龙头上涨不足以证明景气。"
+    }
+  ],
+  "risks": [
+    "美国芯片出口立法的正式生效与执行细则、后续中方响应仍有不确定性。",
+    "两项贸易壁垒调查结论尚未公布，不能假设已实施具体反制政策。",
+    "年末及部分境外市场休市可能降低报价可比性和流动性。",
+    "美联储纪要和国内PMI尚未发布，利率与需求预期可能重新定价。",
+    "商品、美元指标采用日线快照，不应视为核验结算价；外汇与股指市场日期不同。"
+  ],
+  "uncertainty": "high",
+  "evidence_urls": [
+    "https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/",
+    "https://apnews.com/article/c71d4ef00d5decd2a4ab04734edd265d",
+    "https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_71915829fd744129b16e8ee9f9dd8a51.html",
+    "https://m.yicai.com/news/103507887.html",
+    "https://www.fidelity.com/news/article/us-markets/202612241301RTRSNEWSCOMBINED_L4N47Z0U9_1",
+    "https://www.federalreserve.gov/newsevents/calendar.htm",
+    "https://www.stats.gov.cn/sj/fbrc/bnxxfb/",
+    "https://www.reuters.com/business/wall-st-week-ahead-investors-eye-fed-minutes-close-out-volatile-us-stocks-year-2026-12-24/",
+    "https://library.westpaciq.com.au/content/dam/public/westpaciq/secure/economics/documents/aus/2026/12/WestpacWeekly20261221-20270111.pdf#page=12"
+  ]
+}
