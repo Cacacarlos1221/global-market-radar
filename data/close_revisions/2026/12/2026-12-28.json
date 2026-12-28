@@ -1,0 +1,657 @@
+{
+  "benchmark": {
+    "name": "沪深300",
+    "quote": {
+      "change_pct": -0.0738,
+      "close": 3899.96,
+      "market_date": "2026-12-28",
+      "reference_close": 3902.84,
+      "secid": "1.000300",
+      "source": "东方财富公开行情 API（非官方、可能延迟或限流）",
+      "status": "ok",
+      "value_kind": "daily_close"
+    }
+  },
+  "captured_at_utc": "2026-12-28T18:04:21.496681+00:00",
+  "enriched_at_utc": "2026-12-28T18:13:31.572896+00:00",
+  "forecast_frozen_at_utc": "2026-12-28T00:53:02.517787+00:00",
+  "forecast_generated_at_utc": "2026-12-28T00:52:38.798Z",
+  "forecast_sha256": "41f51bd0be308285b10842845c45252e9806ad2aac4d59811d744effb946012b",
+  "forecast_status": "frozen",
+  "hot_sectors": [],
+  "market_date": "2026-12-28",
+  "methodology": "没有冻结也应生成盘后收盘观察报告；只对已冻结的方向性组合研判计分，未冻结晨报只能定性对照。子板块需同日原名指数；代理、watch/mixed/neutral 不计分。",
+  "morning_analysis_sha256": null,
+  "news_clues": [
+    {
+      "event_id": "9f3b1740b8090a10",
+      "headline": "海外限制持续加码，国产算力如何演进？ - 新浪财经",
+      "published_at_utc": "2026-12-28T05:18:09+00:00",
+      "source": "新浪财经",
+      "topic": "a_share",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcFdLNFpVcGJGMUdfbFdzMmZMT2IyZHEwN2l5OVdaT2tMZ1poVU1JOXVGYkp3QnFva25hUWJ5ZnFlQUZPb0p3LUJvNVJRT1ZaSmJib01SVmhXSUZrX3RLQXVPMXdxSW1XZEpVSW10eVFJTG45V1A0Z2NRN0djZmNHc0ZIREJYVUk?oc=5",
+      "verification": "rss_headline_unverified"
+    },
+    {
+      "event_id": "fc361a4a1a120100",
+      "headline": "芯片产业迎来新一轮变局，国产算力如何演进？ - 东方财富",
+      "published_at_utc": "2026-12-28T04:18:45+00:00",
+      "source": "东方财富",
+      "topic": "a_share",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE16clZtbDdlUXdDZVZfQlE3eHFYVnA1VDdoTlpTUW83MDFmeGxIb1ZOLVVmcTd1M0tnTjBUajFfWmQ4SndQS3RDTVlCQjJiSVNqWTJtd3NNMlBQekRSQUdlbw?oc=5",
+      "verification": "rss_headline_unverified"
+    },
+    {
+      "event_id": "085b7b396bcc25c2",
+      "headline": "买盘支撑下，中国石油股价震荡整理，维持区间交易 - Traders Union",
+      "published_at_utc": "2026-12-28T02:42:24+00:00",
+      "source": "Traders Union",
+      "topic": "a_share",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNG9sYV8zNDlCVHRBZWtQNnN4YmlIS0pIS2p3S19DV2lHU3d0emJpSEpraUk5djhNV3gtZ3NZNXNNOWZsQ0UzSzRRcFVqQmlQc3JFMVRJTE9KdDRCYnRkMDNwVTU0b3NGUG9tSHpVLTZkS2t2Y1V0Q0VwdWdiRDhhUGdOVGlocXpyNWJqbTh6bzRoOE84RFV5S3B1cw?oc=5",
+      "verification": "rss_headline_unverified"
+    },
+    {
+      "event_id": "496cf9dd17e066c8",
+      "headline": "中国移动股价横盘整理，受 HK$80.44 阻力位压制 - Traders Union",
+      "published_at_utc": "2026-12-28T02:37:23+00:00",
+      "source": "Traders Union",
+      "topic": "a_share",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUjkzX1JVN2h6WjBKaWJiamF4U3VsWlo4ajF2Sk1BMmlLd0pMdWJwUGxTQnlQbUVBVWV6MUpVTWJPZG8tTFh0bnh0VElYeUlWekRTN3BKbFJzdHhkRHR2NDl2UVM4R2RrWWFZNGVvZFRHRjFZUmZiRHIyS0hDcnNicW9pdVpCRzE5bWJwSw?oc=5",
+      "verification": "rss_headline_unverified"
+    },
+    {
+      "event_id": "e0f84a617f774849",
+      "headline": "2027年春季行情专题：春季行情大概率延后开启，短期继续震荡磨底_趋势策略_研报 - 证券之星",
+      "published_at_utc": "2026-12-28T02:17:00+00:00",
+      "source": "证券之星",
+      "topic": "a_share",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE15VUxCOVJvSDRsd2R0RUhRdmtLaFJLb2J0RTE3VUlEZWJ1djRLeldOZkhxdlJ1dWdvRUIxYmgwd1BvdWVOXzFJMnlFN1d2YmM0U2RmNG56WTlqUDdyUDBoRVp3?oc=5",
+      "verification": "rss_headline_unverified"
+    },
+    {
+      "event_id": "255d9d385f1010a1",
+      "headline": "韩国综合股价指数（KOSPI）盘初下跌1.4%……个人投资者净买入3,387亿韩元 - 재경일보",
+      "published_at_utc": "2026-12-28T02:10:12+00:00",
+      "source": "재경일보",
+      "topic": "a_share",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE05VDZJc0ppVFZ1cDFuN2UzQzJ6Z2lpeW5SQlM0cWIzZFZvNDlXdjZsNzhBZmNObFdIcnMyTXlJWkdFdzBjY0t5Ym9TbHdEY0JESnZkVDRSd1RLUXdVcHltUldB?oc=5",
+      "verification": "rss_headline_unverified"
+    },
+    {
+      "event_id": "3778c461fd187227",
+      "headline": "2026年散户最爱的那些资产怎么样了？ - https://www.caiwennews.com/",
+      "published_at_utc": "2026-12-28T02:01:43+00:00",
+      "source": "https://www.caiwennews.com/",
+      "topic": "a_share",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5RbU1jUGdBRmVGaGlfOUtHdUVCZ0NjcWFjczFwdU13dGYtbnpXaUZPRGFhRWJmZnhhTjdfYzRHYUZDWE1adEVxR05nM1BJWENYQVdrSHNZVUkwMmVj?oc=5",
+      "verification": "rss_headline_unverified"
+    },
+    {
+      "event_id": "be37109fa4a58c35",
+      "headline": "中国股市的问题在哪里？ - 中华网财经",
+      "published_at_utc": "2026-12-28T01:39:42+00:00",
+      "source": "中华网财经",
+      "topic": "a_share",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1vWHJBek1NZ0NqdnFZMWdlM1Z5WHpZU3Nnbkh6cU5PNDJ5SlFGRHZqUzJaOThlLW5zLXdwQTU2VTdNbFJZd005aEREdEVLVFoyNDlPeXhVTlhCaTlTVVlHMkVfN1VUSHlEYXVXdHVpSmFhYkE?oc=5",
+      "verification": "rss_headline_unverified"
+    }
+  ],
+  "observed_close_instruments": 1,
+  "original_close_sha256": "38d0a816f09dfcf94fb86c83c242c4c880ddfd56aa3eccc15529c271153af8f3",
+  "predicted_groups": [
+    {
+      "aggregated_change_pct": -1.0185,
+      "bias": "mixed",
+      "components": [
+        {
+          "board_code": "BK1036",
+          "board_name": "半导体",
+          "board_type": "industry",
+          "is_proxy": false,
+          "key": "semiconductor",
+          "name": "半导体",
+          "quote": {
+            "change_pct": -1.0185,
+            "close": 1939.75,
+            "identity_mapping_asof": "2026-12-25",
+            "market_date": "2026-12-28",
+            "recovered_at_utc": "2026-12-28T18:13:26.237627+00:00",
+            "reference_close": 1959.71,
+            "secid": "90.BK1036",
+            "source": "东方财富公开行情 API（非官方、可能延迟或限流）",
+            "status": "ok",
+            "value_kind": "daily_close"
+          },
+          "stocks": [
+            {
+              "change_pct": null,
+              "code": "688981",
+              "market": "1",
+              "market_date": null,
+              "name": "中芯国际",
+              "secid": "1.688981",
+              "source": "东方财富公开行情 API（非官方、可能延迟或限流）",
+              "status": "unavailable"
+            },
+            {
+              "change_pct": null,
+              "code": "002371",
+              "market": "0",
+              "market_date": null,
+              "name": "北方华创",
+              "secid": "0.002371",
+              "source": "东方财富公开行情 API（非官方、可能延迟或限流）",
+              "status": "unavailable"
+            },
+            {
+              "change_pct": null,
+              "code": "603986",
+              "market": "1",
+              "market_date": null,
+              "name": "兆易创新",
+              "secid": "1.603986",
+              "source": "东方财富公开行情 API（非官方、可能延迟或限流）",
+              "status": "unavailable"
+            }
+          ]
+        }
+      ],
+      "direction_hit": null,
+      "evaluation": "not_scorable",
+      "excess_vs_csi300_pct": -0.9447,
+      "reason": "美方先进芯片出口法案推进，进口高端设备及芯片的不确定性上升，国产替代预期可能获得催化；节前美股芯片仍分化。观察自主设备、设计和进口依赖环节相对强度及订单，而非将全行业视作同向。",
+      "sector": "半导体"
+    },
+    {
+      "aggregated_change_pct": null,
+      "bias": "mixed",
+      "components": [
+        {
+          "board_code": "BK1138",
+          "board_name": "液冷服务器",
+          "board_type": "concept",
+          "is_proxy": true,
+          "key": "server",
+          "name": "AI服务器",
+          "quote": {
+            "change_pct": -0.1437,
+            "close": 1542.72,
+            "identity_mapping_asof": "2026-12-25",
+            "market_date": "2026-12-28",
+            "recovered_at_utc": "2026-12-28T18:13:27.163634+00:00",
+            "reference_close": 1544.94,
+            "secid": "90.BK1138",
+            "source": "东方财富公开行情 API（非官方、可能延迟或限流）",
+            "status": "ok",
+            "value_kind": "daily_close"
+          },
+          "stocks": [
+            {
+              "change_pct": null,
+              "code": "000977",
+              "market": "0",
+              "market_date": null,
+              "name": "浪潮信息",
+              "secid": "0.000977",
+              "source": "东方财富公开行情 API（非官方、可能延迟或限流）",
+              "status": "unavailable"
+            },
+            {
+              "change_pct": null,
+              "code": "603019",
+              "market": "1",
+              "market_date": null,
+              "name": "中科曙光",
+              "secid": "1.603019",
+              "source": "东方财富公开行情 API（非官方、可能延迟或限流）",
+              "status": "unavailable"
+            },
+            {
+              "change_pct": null,
+              "code": "002837",
+              "market": "0",
+              "market_date": null,
+              "name": "英维克",
+              "secid": "0.002837",
+              "source": "东方财富公开行情 API（非官方、可能延迟或限流）",
+              "status": "unavailable"
+            }
+          ]
+        }
+      ],
+      "direction_hit": null,
+      "evaluation": "not_scorable",
+      "excess_vs_csi300_pct": null,
+      "reason": "海外大型科技股节前上行提供情绪缓冲，但先进芯片供应、设备合规及高利率可能限制项目进度。检验整机、散热、供电等环节成交是否共振，并观察可验证交付与资本开支。",
+      "sector": "AI服务器"
+    },
+    {
+      "aggregated_change_pct": -0.3558,
+      "bias": "watch",
+      "components": [
+        {
+          "board_code": "BK1137",
+          "board_name": "存储芯片",
+          "board_type": "concept",
+          "is_proxy": false,
+          "key": "memory",
+          "name": "存储芯片",
+          "quote": {
+            "change_pct": -0.3558,
+            "close": 2027.73,
+            "identity_mapping_asof": "2026-12-25",
+            "market_date": "2026-12-28",
+            "recovered_at_utc": "2026-12-28T18:13:28.266717+00:00",
+            "reference_close": 2034.97,
+            "secid": "90.BK1137",
+            "source": "东方财富公开行情 API（非官方、可能延迟或限流）",
+            "status": "ok",
+            "value_kind": "daily_close"
+          },
+          "stocks": [
+            {
+              "change_pct": null,
+              "code": "603986",
+              "market": "1",
+              "market_date": null,
+              "name": "兆易创新",
+              "secid": "1.603986",
+              "source": "东方财富公开行情 API（非官方、可能延迟或限流）",
+              "status": "unavailable"
+            },
+            {
+              "change_pct": null,
+              "code": "300223",
+              "market": "0",
+              "market_date": null,
+              "name": "北京君正",
+              "secid": "0.300223",
+              "source": "东方财富公开行情 API（非官方、可能延迟或限流）",
+              "status": "unavailable"
+            },
+            {
+              "change_pct": null,
+              "code": "688008",
+              "market": "1",
+              "market_date": null,
+              "name": "澜起科技",
+              "secid": "1.688008",
+              "source": "东方财富公开行情 API（非官方、可能延迟或限流）",
+              "status": "unavailable"
+            }
+          ]
+        }
+      ],
+      "direction_hit": null,
+      "evaluation": "not_scorable",
+      "excess_vs_csi300_pct": -0.282,
+      "reason": "先进芯片限制可能改变算力配套需求结构，但当前没有独立核实的新增存储现货报价、库存或订单数据。重点监测价格、库存去化和采购节奏，不把逻辑外推为今日全板块景气。",
+      "sector": "存储芯片"
+    },
+    {
+      "aggregated_change_pct": null,
+      "bias": "mixed",
+      "components": [
+        {
+          "board_code": null,
+          "board_name": null,
+          "board_type": "industry",
+          "is_proxy": false,
+          "key": "brokerage",
+          "name": "券商",
+          "quote": {
+            "change_pct": null,
+            "status": "unavailable"
+          },
+          "stocks": [
+            {
+              "change_pct": null,
+              "code": "600030",
+              "market": "1",
+              "market_date": null,
+              "name": "中信证券",
+              "secid": "1.600030",
+              "source": "东方财富公开行情 API（非官方、可能延迟或限流）",
+              "status": "unavailable"
+            },
+            {
+              "change_pct": null,
+              "code": "300059",
+              "market": "0",
+              "market_date": null,
+              "name": "东方财富",
+              "secid": "0.300059",
+              "source": "东方财富公开行情 API（非官方、可能延迟或限流）",
+              "status": "unavailable"
+            },
+            {
+              "change_pct": null,
+              "code": "601688",
+              "market": "1",
+              "market_date": null,
+              "name": "华泰证券",
+              "secid": "1.601688",
+              "source": "东方财富公开行情 API（非官方、可能延迟或限流）",
+              "status": "unavailable"
+            }
+          ]
+        }
+      ],
+      "direction_hit": null,
+      "evaluation": "not_scorable",
+      "excess_vs_csi300_pct": null,
+      "reason": "央行稳市措辞和节前海外上涨为情绪提供支撑，但上周五国内宽基下跌、年末交易资金可能收敛。观察两市成交额、上涨家数与权重同步性，缩量反弹的持续性待验证。",
+      "sector": "券商"
+    },
+    {
+      "aggregated_change_pct": null,
+      "bias": "mixed",
+      "components": [
+        {
+          "board_code": null,
+          "board_name": null,
+          "board_type": "benchmark",
+          "is_proxy": false,
+          "key": "broad",
+          "name": "宽基指数",
+          "quote": {
+            "change_pct": null,
+            "status": "unavailable"
+          },
+          "stocks": []
+        }
+      ],
+      "direction_hit": null,
+      "evaluation": "not_scorable",
+      "excess_vs_csi300_pct": null,
+      "reason": "国内前一交易日走弱，海外节前上涨、人民币快照走强及宽松表态有缓冲作用，新增贸易限制和年末流动性却构成压制。以盘初市场宽度、成交与指数承接验证修复。",
+      "sector": "宽基指数"
+    },
+    {
+      "aggregated_change_pct": null,
+      "bias": "mixed",
+      "components": [
+        {
+          "board_code": null,
+          "board_name": null,
+          "board_type": "none",
+          "is_proxy": false,
+          "key": "export",
+          "name": "出口制造",
+          "quote": {
+            "change_pct": null,
+            "status": "unavailable"
+          },
+          "stocks": []
+        }
+      ],
+      "direction_hit": null,
+      "evaluation": "not_scorable",
+      "excess_vs_csi300_pct": null,
+      "reason": "贸易休战延长有利于预期稳定，但两起贸易壁垒调查结论待公布，人民币兑美元和澳元快照走强可能改变结汇收益。需按订单币种、套保、进口成本与海外产能分别评估。",
+      "sector": "出口制造"
+    },
+    {
+      "aggregated_change_pct": 0.1979,
+      "bias": "mixed",
+      "components": [
+        {
+          "board_code": "BK0493",
+          "board_name": "新能源",
+          "board_type": "concept",
+          "is_proxy": false,
+          "key": "new_energy",
+          "name": "新能源",
+          "quote": {
+            "change_pct": 0.1979,
+            "close": 14228.46,
+            "identity_mapping_asof": "2026-12-25",
+            "market_date": "2026-12-28",
+            "recovered_at_utc": "2026-12-28T18:13:29.364814+00:00",
+            "reference_close": 14200.36,
+            "secid": "90.BK0493",
+            "source": "东方财富公开行情 API（非官方、可能延迟或限流）",
+            "status": "ok",
+            "value_kind": "daily_close"
+          },
+          "stocks": [
+            {
+              "change_pct": null,
+              "code": "300750",
+              "market": "0",
+              "market_date": null,
+              "name": "宁德时代",
+              "secid": "0.300750",
+              "source": "东方财富公开行情 API（非官方、可能延迟或限流）",
+              "status": "unavailable"
+            },
+            {
+              "change_pct": null,
+              "code": "002594",
+              "market": "0",
+              "market_date": null,
+              "name": "比亚迪",
+              "secid": "0.002594",
+              "source": "东方财富公开行情 API（非官方、可能延迟或限流）",
+              "status": "unavailable"
+            },
+            {
+              "change_pct": null,
+              "code": "601012",
+              "market": "1",
+              "market_date": null,
+              "name": "隆基绿能",
+              "secid": "1.601012",
+              "source": "东方财富公开行情 API（非官方、可能延迟或限流）",
+              "status": "unavailable"
+            }
+          ]
+        }
+      ],
+      "direction_hit": null,
+      "evaluation": "not_scorable",
+      "excess_vs_csi300_pct": 0.2717,
+      "reason": "布伦特日线快照回落可能减轻部分生产运输成本，但绿色贸易壁垒调查及海外融资约束增加不确定性。观察实际政策结论、出口订单、终端需求和价格，避免将油价变化直接映射板块涨跌。",
+      "sector": "新能源"
+    },
+    {
+      "aggregated_change_pct": -0.79,
+      "bias": "mixed",
+      "components": [
+        {
+          "board_code": "BK0478",
+          "board_name": "有色金属",
+          "board_type": "industry",
+          "is_proxy": false,
+          "key": "metals",
+          "name": "有色金属",
+          "quote": {
+            "change_pct": -0.79,
+            "close": 20199.18,
+            "identity_mapping_asof": "2026-12-25",
+            "market_date": "2026-12-28",
+            "recovered_at_utc": "2026-12-28T18:13:30.463792+00:00",
+            "reference_close": 20360.02,
+            "secid": "90.BK0478",
+            "source": "东方财富公开行情 API（非官方、可能延迟或限流）",
+            "status": "ok",
+            "value_kind": "daily_close"
+          },
+          "stocks": [
+            {
+              "change_pct": null,
+              "code": "601899",
+              "market": "1",
+              "market_date": null,
+              "name": "紫金矿业",
+              "secid": "1.601899",
+              "source": "东方财富公开行情 API（非官方、可能延迟或限流）",
+              "status": "unavailable"
+            },
+            {
+              "change_pct": null,
+              "code": "603993",
+              "market": "1",
+              "market_date": null,
+              "name": "洛阳钼业",
+              "secid": "1.603993",
+              "source": "东方财富公开行情 API（非官方、可能延迟或限流）",
+              "status": "unavailable"
+            },
+            {
+              "change_pct": null,
+              "code": "601600",
+              "market": "1",
+              "market_date": null,
+              "name": "中国铝业",
+              "secid": "1.601600",
+              "source": "东方财富公开行情 API（非官方、可能延迟或限流）",
+              "status": "unavailable"
+            }
+          ]
+        }
+      ],
+      "direction_hit": null,
+      "evaluation": "not_scorable",
+      "excess_vs_csi300_pct": -0.7162,
+      "reason": "黄金日线快照下跌、美元指数小幅走高，美债收益率仍处高位；贵金属与工业金属驱动不同。缺少经核实的新增工业金属报价与库存，关注美元和本周PMI验证需求。",
+      "sector": "有色金属"
+    },
+    {
+      "aggregated_change_pct": null,
+      "bias": "watch",
+      "components": [
+        {
+          "board_code": "BK0578",
+          "board_name": "稀土永磁",
+          "board_type": "concept",
+          "is_proxy": true,
+          "key": "rare_earth",
+          "name": "稀土",
+          "quote": {
+            "change_pct": 0.3417,
+            "close": 2962.72,
+            "identity_mapping_asof": "2026-12-25",
+            "market_date": "2026-12-28",
+            "recovered_at_utc": "2026-12-28T18:13:31.572791+00:00",
+            "reference_close": 2952.63,
+            "secid": "90.BK0578",
+            "source": "东方财富公开行情 API（非官方、可能延迟或限流）",
+            "status": "ok",
+            "value_kind": "daily_close"
+          },
+          "stocks": [
+            {
+              "change_pct": null,
+              "code": "600111",
+              "market": "1",
+              "market_date": null,
+              "name": "北方稀土",
+              "secid": "1.600111",
+              "source": "东方财富公开行情 API（非官方、可能延迟或限流）",
+              "status": "unavailable"
+            },
+            {
+              "change_pct": null,
+              "code": "000831",
+              "market": "0",
+              "market_date": null,
+              "name": "中国稀土",
+              "secid": "0.000831",
+              "source": "东方财富公开行情 API（非官方、可能延迟或限流）",
+              "status": "unavailable"
+            },
+            {
+              "change_pct": null,
+              "code": "600392",
+              "market": "1",
+              "market_date": null,
+              "name": "盛和资源",
+              "secid": "1.600392",
+              "source": "东方财富公开行情 API（非官方、可能延迟或限流）",
+              "status": "unavailable"
+            }
+          ]
+        }
+      ],
+      "direction_hit": null,
+      "evaluation": "not_scorable",
+      "excess_vs_csi300_pct": null,
+      "reason": "芯片出口管制和贸易壁垒调查使供应链政策值得关注，但尚无经核实的新增稀土出口限制或磁材订单变化。待正式措施、出口许可、报价和出货证据出现再评价方向。",
+      "sector": "稀土"
+    },
+    {
+      "aggregated_change_pct": null,
+      "bias": "mixed",
+      "components": [],
+      "direction_hit": null,
+      "evaluation": "not_scorable",
+      "excess_vs_csi300_pct": null,
+      "reason": "美股科技风险偏好节前改善，但高端芯片供应与算力资本开支的传导仍不确定。关注光模块订单和交付、客户项目进度及产业链成交扩散，单一科技龙头上涨不足以证明景气。",
+      "sector": "光通信"
+    }
+  ],
+  "recovered_board_names": [
+    "半导体",
+    "存储芯片",
+    "新能源",
+    "有色金属",
+    "液冷服务器",
+    "稀土永磁"
+  ],
+  "report_date": "2026-12-28",
+  "revision_kind": "historically_confirmed_board_identity_with_same_day_kline",
+  "schema_version": "1.1",
+  "source": "东方财富公开行情 API（非官方、可能延迟或限流）",
+  "warnings": [
+    "半导体: Eastmoney API unavailable: HTTP Error 502: Bad Gateway",
+    "半导体 Yahoo fallback: not an A-share stock secid",
+    "中芯国际: Eastmoney API unavailable: HTTP Error 502: Bad Gateway",
+    "中芯国际 Yahoo fallback: Yahoo 688981.SS has no same-day close",
+    "北方华创: Eastmoney API unavailable: HTTP Error 502: Bad Gateway",
+    "北方华创 Yahoo fallback: Yahoo 002371.SZ has no same-day close",
+    "兆易创新: Eastmoney API unavailable: HTTP Error 502: Bad Gateway",
+    "兆易创新 Yahoo fallback: Yahoo 603986.SS has no same-day close",
+    "液冷服务器: Eastmoney API unavailable: HTTP Error 502: Bad Gateway",
+    "液冷服务器 Yahoo fallback: not an A-share stock secid",
+    "浪潮信息: Eastmoney API unavailable: HTTP Error 502: Bad Gateway",
+    "浪潮信息 Yahoo fallback: Yahoo 000977.SZ has no same-day close",
+    "中科曙光: Eastmoney API unavailable: HTTP Error 502: Bad Gateway",
+    "中科曙光 Yahoo fallback: Yahoo 603019.SS has no same-day close",
+    "英维克: Eastmoney API unavailable: HTTP Error 502: Bad Gateway",
+    "英维克 Yahoo fallback: Yahoo 002837.SZ has no same-day close",
+    "存储芯片: Eastmoney API unavailable: HTTP Error 502: Bad Gateway",
+    "存储芯片 Yahoo fallback: not an A-share stock secid",
+    "board quote circuit breaker opened after consecutive source failures; remaining hot-sector scan skipped",
+    "北京君正: Eastmoney API unavailable: HTTP Error 502: Bad Gateway",
+    "北京君正 Yahoo fallback: Yahoo 300223.SZ has no same-day close",
+    "澜起科技: Eastmoney API unavailable: HTTP Error 502: Bad Gateway",
+    "澜起科技 Yahoo fallback: Yahoo 688008.SS has no same-day close",
+    "中信证券: Eastmoney API unavailable: HTTP Error 502: Bad Gateway",
+    "中信证券 Yahoo fallback: Yahoo 600030.SS has no same-day close",
+    "东方财富: Eastmoney API unavailable: HTTP Error 502: Bad Gateway",
+    "东方财富 Yahoo fallback: Yahoo 300059.SZ has no same-day close",
+    "华泰证券: Eastmoney API unavailable: HTTP Error 502: Bad Gateway",
+    "华泰证券 Yahoo fallback: Yahoo 601688.SS has no same-day close",
+    "宁德时代: Eastmoney API unavailable: HTTP Error 502: Bad Gateway",
+    "宁德时代 Yahoo fallback: Yahoo 300750.SZ has no same-day close",
+    "比亚迪: Eastmoney API unavailable: HTTP Error 502: Bad Gateway",
+    "比亚迪 Yahoo fallback: Yahoo 002594.SZ has no same-day close",
+    "隆基绿能: Eastmoney API unavailable: HTTP Error 502: Bad Gateway",
+    "隆基绿能 Yahoo fallback: Yahoo 601012.SS has no same-day close",
+    "紫金矿业: Eastmoney API unavailable: HTTP Error 502: Bad Gateway",
+    "紫金矿业 Yahoo fallback: Yahoo 601899.SS has no same-day close",
+    "洛阳钼业: Eastmoney API unavailable: HTTP Error 502: Bad Gateway",
+    "洛阳钼业 Yahoo fallback: Yahoo 603993.SS has no same-day close",
+    "中国铝业: Eastmoney API unavailable: HTTP Error 502: Bad Gateway",
+    "中国铝业 Yahoo fallback: Yahoo 601600.SS has no same-day close",
+    "北方稀土: Eastmoney API unavailable: HTTP Error 502: Bad Gateway",
+    "北方稀土 Yahoo fallback: Yahoo 600111.SS has no same-day close",
+    "中国稀土: Eastmoney API unavailable: HTTP Error 502: Bad Gateway",
+    "中国稀土 Yahoo fallback: Yahoo 000831.SZ has no same-day close",
+    "盛和资源: Eastmoney API unavailable: HTTP Error 502: Bad Gateway",
+    "盛和资源 Yahoo fallback: Yahoo 600392.SS has no same-day close",
+    "unmapped morning sector; cannot score: 光通信",
+    "board index recovered via historical vendor identity and same-day Kline; original snapshot preserved"
+  ]
+}
