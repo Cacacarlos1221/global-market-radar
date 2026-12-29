@@ -26,7 +26,7 @@ def valid_price(v):
 
 def enrich(q, original, correction, supplement_path, day, collected, raw_hash, latest_cn):
     old = original.get(q["key"])
-    flags = []
+    flags = list(q.get("quality_flags", []))
     if old is None:
         flags.append("missing_from_raw_snapshot")
     if correction:
@@ -66,7 +66,8 @@ def enrich(q, original, correction, supplement_path, day, collected, raw_hash, l
     if live_us:
         flags.append("unclosed_us_session_asof")
     return_ok = (price_ok and not unclosed and not live_us and "missing_return_reference" not in flags
-                 and "missing_return_change" not in flags)
+                 and "missing_return_change" not in flags
+                 and q.get("usable_for_return_analysis") is not False)
     enriched = dict(q)
     if unclosed:
         enriched["value_kind"] = "daily_bar_live"

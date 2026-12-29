@@ -6,6 +6,7 @@ from urllib.parse import urlsplit
 from zoneinfo import ZoneInfo
 from pathlib import Path
 import json
+from .quote_return_quality import RETURN_CONFLICT
 
 STYLE = """
 :root{color-scheme:light;--ink:#14213b;--muted:#607083;--line:#e1e7ed;--blue:#2846ac;--bg:#f6f8fc}
@@ -64,13 +65,17 @@ def shell(title, content, home):
             '<footer>仅供研究和信息整理，不构成投资建议。行情可能延迟；请核对来源与时间戳。</footer>'
             '</main></body></html>')
 
+def disputed_return(quote):
+    return any(flag in RETURN_CONFLICT for flag in quote.get("quality_flags", []))
+
 def metric(quote):
     if quote["status"] != "ok":
         return f'<article class="metric"><div class="label">{safe(quote["label"])}</div><div class="value muted">暂无数据</div><div class="small">{safe(quote.get("error"))}</div></article>'
-    pct = quote.get("change_pct")
+    pending = disputed_return(quote)
+    pct = None if pending else quote.get("change_pct")
     cls = "up" if pct is not None and pct > 0 else "down" if pct is not None and pct < 0 else "muted"
     sign = "+" if pct is not None and pct > 0 else ""
-    delta = f'{sign}{pct:.2f}%' if pct is not None else "无可比值"
+    delta = f'{sign}{pct:.2f}%' if pct is not None else ("待核实" if pending else "无可比值")
     provenance = (" · 补采UTC: " + safe(quote["supplement_collected_at_utc"])) if quote.get("supplement_collected_at_utc") else ""
     return (f'<article class="metric"><div class="label">{safe(quote["label"])}</div>'
             f'<div class="value">{quote["value"]:,.4f}</div><div class="{cls}">{delta}</div>'
@@ -226,7 +231,7 @@ def quote_quality_flags(data):
     for q in data.get("quotes", []):
         if q.get("status") != "ok":
             continue
-        messages = []
+        messages = [RETURN_CONFLICT[f] for f in q.get("quality_flags", []) if f in RETURN_CONFLICT]
         if q.get("category") == "cn_index" and latest_cn and q.get("market_date") and q["market_date"] < latest_cn:
             messages.append("同市场指数已更新至 " + latest_cn + "，此报价疑似滞后")
         if q.get("change_pct") is None:
@@ -264,6 +269,8 @@ def render_report(data, analysis=None, home="index.html"):
     for q in data.get("quotes", []):
         val = f'{q["value"]:,.4f}' if q["value"] is not None else "—"
         change = f'{q["change_pct"]:+.2f}%' if q.get("change_pct") is not None else "—"
+        if disputed_return(q):
+            change = "待核实"
         revised = bool(q.get("correction_note"))
         label = safe(q["label"]) + ("（来源修正）" if revised else "（补采）" if q.get("supplement_collected_at_utc") else "")
         issue = quality_flags.get(q.get("key"))
@@ -297,6 +304,11 @@ def render_report(data, analysis=None, home="index.html"):
     else:
         summary = '<div class="notice">市场解读尚未更新。行情事实不能自动推导出涨跌原因。</div>'
         outlook = '<div class="card"><p>等待核实后的盘前研判；无可靠证据时不作方向判断。</p></div>'
+    disputed = [q["label"] for q in data.get("quotes", []) if disputed_return(q)]
+    if disputed:
+        summary = ('<div class="notice">' + safe("、".join(disputed)) +
+                   "的涨跌幅待核实。参考价与先前观测不一致时，先前值也可能是暂定报价；"
+                   "正文如引用相关涨跌幅，请勿视为已确认收益或据此判断涨跌方向。</div>" + summary)
     supplement_note = (" · 补采： " + ", ".join(safe(x["key"]) + "@" + safe(x["collected_at_utc"])
                                           for x in data.get("supplements", []))) if data.get("supplements") else ""
     issues = quality_flags

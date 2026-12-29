@@ -5,6 +5,7 @@ import json
 from datetime import datetime, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
+from .quote_return_quality import flag_disputed_returns
 from .sources import collect_news, collect_quotes
 from .render import render_archive, render_report, pending_home, validate_analysis
 
@@ -71,7 +72,7 @@ def with_supplements(snapshot, root=ROOT):
     date = data["report_date"]
     folder = root / "data/supplements" / date[:4] / date[5:7] / date
     if not folder.exists():
-        return data
+        return flag_disputed_returns(data, root)
     for path in sorted(folder.glob("*.json")):
         record = json.loads(path.read_text(encoding="utf-8"))
         quote = record.get("quote") or {}
@@ -115,7 +116,7 @@ def with_supplements(snapshot, root=ROOT):
         else:
             data["quotes"].append(value)
         data["supplements"].append({"key": value["key"], "collected_at_utc": record["collected_at_utc"]})
-    return data
+    return flag_disputed_returns(data, root)
 
 def render_all():
     snapshots = sorted((ROOT / "data/daily").glob("*/*/*.json"))
