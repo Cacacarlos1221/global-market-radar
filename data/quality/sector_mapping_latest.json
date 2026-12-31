@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0",
-  "audit_date": "2026-12-31",
-  "generated_at_utc": "2026-12-31T15:47:59.438815+00:00",
-  "latest_close_snapshot_present": true,
+  "audit_date": "2027-01-01",
+  "generated_at_utc": "2026-12-31T16:32:44.881080+00:00",
+  "latest_close_snapshot_present": false,
   "verified_close_days_scanned": [
     "2026-11-04",
     "2026-11-05",
@@ -80,7 +80,7 @@
       ],
       "observed_days": 27,
       "last_observed": "2026-12-31",
-      "seen_today": true,
+      "seen_today": false,
       "groups": [
         "券商",
         "券商与宽基",
@@ -129,7 +129,7 @@
       ],
       "observed_days": 21,
       "last_observed": "2026-12-31",
-      "seen_today": true,
+      "seen_today": false,
       "groups": [
         "宽基指数"
       ],
@@ -518,7 +518,7 @@
       ],
       "observed_days": 37,
       "last_observed": "2026-12-31",
-      "seen_today": true,
+      "seen_today": false,
       "groups": [
         "AI服务器",
         "AI服务器与算力",
@@ -584,7 +584,7 @@
       ],
       "observed_days": 26,
       "last_observed": "2026-12-31",
-      "seen_today": true,
+      "seen_today": false,
       "groups": [
         "出口制造"
       ],
