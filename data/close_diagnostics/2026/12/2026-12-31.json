@@ -1,0 +1,15 @@
+{
+  "attempts": [
+    {
+      "attempted_at_utc": "2026-12-31T08:27:21.577002+00:00",
+      "benchmark_status": "ok",
+      "observed_close_instruments": 33,
+      "status": "collected",
+      "warning_count": 0,
+      "warnings": []
+    }
+  ],
+  "latest_status": "collected",
+  "report_date": "2026-12-31",
+  "schema_version": "1.0"
+}

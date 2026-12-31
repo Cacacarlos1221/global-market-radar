@@ -1,0 +1,858 @@
+{
+  "benchmark": {
+    "name": "沪深300",
+    "quote": {
+      "change_pct": 0.893,
+      "close": 3985.8,
+      "market_date": "2026-12-31",
+      "reference_close": 3950.52,
+      "secid": "1.000300",
+      "source": "东方财富公开行情 API（非官方、可能延迟或限流）",
+      "status": "ok",
+      "value_kind": "daily_close"
+    }
+  },
+  "captured_at_utc": "2026-12-31T08:27:21.577002+00:00",
+  "forecast_frozen_at_utc": null,
+  "forecast_generated_at_utc": null,
+  "forecast_sha256": null,
+  "forecast_status": "watchlist_only",
+  "hot_sectors": [
+    {
+      "board_type": "industry",
+      "classification": "post_close_discovery",
+      "code": "BK1448",
+      "name": "横向通用软件",
+      "quote": {
+        "change_pct": 11.5441,
+        "close": 7664.42,
+        "market_date": "2026-12-31",
+        "reference_close": 6871.2,
+        "secid": "90.BK1448",
+        "source": "东方财富公开行情 API（非官方、可能延迟或限流）",
+        "status": "ok",
+        "value_kind": "daily_close"
+      },
+      "stocks": [
+        {
+          "change_pct": 20.0096,
+          "close": 25.13,
+          "code": "300768",
+          "market": "0",
+          "market_date": "2026-12-31",
+          "name": "迪普科技",
+          "reference_close": 20.94,
+          "secid": "0.300768",
+          "source": "东方财富公开行情 API（非官方、可能延迟或限流）",
+          "status": "ok",
+          "value_kind": "daily_close"
+        },
+        {
+          "change_pct": 20.0051,
+          "close": 47.45,
+          "code": "688561",
+          "market": "1",
+          "market_date": "2026-12-31",
+          "name": "奇安信-U",
+          "reference_close": 39.54,
+          "secid": "1.688561",
+          "source": "东方财富公开行情 API（非官方、可能延迟或限流）",
+          "status": "ok",
+          "value_kind": "daily_close"
+        }
+      ]
+    },
+    {
+      "board_type": "concept",
+      "classification": "post_close_discovery",
+      "code": "BK0885",
+      "name": "VPN",
+      "quote": {
+        "change_pct": 9.38,
+        "close": 1327.49,
+        "market_date": "2026-12-31",
+        "reference_close": 1213.65,
+        "secid": "90.BK0885",
+        "source": "东方财富公开行情 API（非官方、可能延迟或限流）",
+        "status": "ok",
+        "value_kind": "daily_close"
+      },
+      "stocks": [
+        {
+          "change_pct": 20.0096,
+          "close": 25.13,
+          "code": "300768",
+          "market": "0",
+          "market_date": "2026-12-31",
+          "name": "迪普科技",
+          "reference_close": 20.94,
+          "secid": "0.300768",
+          "source": "东方财富公开行情 API（非官方、可能延迟或限流）",
+          "status": "ok",
+          "value_kind": "daily_close"
+        },
+        {
+          "change_pct": 19.9919,
+          "close": 29.59,
+          "code": "688158",
+          "market": "1",
+          "market_date": "2026-12-31",
+          "name": "优刻得-W",
+          "reference_close": 24.66,
+          "secid": "1.688158",
+          "source": "东方财富公开行情 API（非官方、可能延迟或限流）",
+          "status": "ok",
+          "value_kind": "daily_close"
+        }
+      ]
+    },
+    {
+      "board_type": "concept",
+      "classification": "post_close_discovery",
+      "code": "BK1047",
+      "name": "数据安全",
+      "quote": {
+        "change_pct": 8.9869,
+        "close": 1070.11,
+        "market_date": "2026-12-31",
+        "reference_close": 981.87,
+        "secid": "90.BK1047",
+        "source": "东方财富公开行情 API（非官方、可能延迟或限流）",
+        "status": "ok",
+        "value_kind": "daily_close"
+      },
+      "stocks": [
+        {
+          "change_pct": 20.0096,
+          "close": 25.13,
+          "code": "300768",
+          "market": "0",
+          "market_date": "2026-12-31",
+          "name": "迪普科技",
+          "reference_close": 20.94,
+          "secid": "0.300768",
+          "source": "东方财富公开行情 API（非官方、可能延迟或限流）",
+          "status": "ok",
+          "value_kind": "daily_close"
+        },
+        {
+          "change_pct": 20.0051,
+          "close": 47.45,
+          "code": "688561",
+          "market": "1",
+          "market_date": "2026-12-31",
+          "name": "奇安信-U",
+          "reference_close": 39.54,
+          "secid": "1.688561",
+          "source": "东方财富公开行情 API（非官方、可能延迟或限流）",
+          "status": "ok",
+          "value_kind": "daily_close"
+        }
+      ]
+    },
+    {
+      "board_type": "concept",
+      "classification": "post_close_discovery",
+      "code": "BK1075",
+      "name": "电子身份证",
+      "quote": {
+        "change_pct": 8.4559,
+        "close": 1222.32,
+        "market_date": "2026-12-31",
+        "reference_close": 1127.02,
+        "secid": "90.BK1075",
+        "source": "东方财富公开行情 API（非官方、可能延迟或限流）",
+        "status": "ok",
+        "value_kind": "daily_close"
+      },
+      "stocks": [
+        {
+          "change_pct": 20.0,
+          "close": 43.08,
+          "code": "688651",
+          "market": "1",
+          "market_date": "2026-12-31",
+          "name": "盛邦安全",
+          "reference_close": 35.9,
+          "secid": "1.688651",
+          "source": "东方财富公开行情 API（非官方、可能延迟或限流）",
+          "status": "ok",
+          "value_kind": "daily_close"
+        },
+        {
+          "change_pct": 19.9873,
+          "close": 37.88,
+          "code": "688262",
+          "market": "1",
+          "market_date": "2026-12-31",
+          "name": "国芯科技",
+          "reference_close": 31.57,
+          "secid": "1.688262",
+          "source": "东方财富公开行情 API（非官方、可能延迟或限流）",
+          "status": "ok",
+          "value_kind": "daily_close"
+        }
+      ]
+    },
+    {
+      "board_type": "concept",
+      "classification": "post_close_discovery",
+      "code": "BK1132",
+      "name": "MLOps概念",
+      "quote": {
+        "change_pct": 8.2689,
+        "close": 1107.84,
+        "market_date": "2026-12-31",
+        "reference_close": 1023.23,
+        "secid": "90.BK1132",
+        "source": "东方财富公开行情 API（非官方、可能延迟或限流）",
+        "status": "ok",
+        "value_kind": "daily_close"
+      },
+      "stocks": [
+        {
+          "change_pct": 20.0,
+          "close": 66.72,
+          "code": "688031",
+          "market": "1",
+          "market_date": "2026-12-31",
+          "name": "星环科技-U",
+          "reference_close": 55.6,
+          "secid": "1.688031",
+          "source": "东方财富公开行情 API（非官方、可能延迟或限流）",
+          "status": "ok",
+          "value_kind": "daily_close"
+        },
+        {
+          "change_pct": 13.8985,
+          "close": 19.75,
+          "code": "300369",
+          "market": "0",
+          "market_date": "2026-12-31",
+          "name": "绿盟科技",
+          "reference_close": 17.34,
+          "secid": "0.300369",
+          "source": "东方财富公开行情 API（非官方、可能延迟或限流）",
+          "status": "ok",
+          "value_kind": "daily_close"
+        }
+      ]
+    }
+  ],
+  "market_date": "2026-12-31",
+  "methodology": "没有冻结也应生成盘后收盘观察报告；只对已冻结的方向性组合研判计分，未冻结晨报只能定性对照。子板块需同日原名指数；代理、watch/mixed/neutral 不计分。",
+  "morning_analysis_sha256": null,
+  "news_clues": [
+    {
+      "event_id": "74292f4ac89833cc",
+      "headline": "一眨眼，红了！红利质量ETF招商(159209)盘中创3个月新高，贵州茅台力挺指数，券商强call质量类红利 - AASTOCKS.com",
+      "published_at_utc": "2026-12-31T06:38:00+00:00",
+      "source": "AASTOCKS.com",
+      "topic": "a_share",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMmV5MlVPcjZ0Q0ZZRTdoUjU4a1MzS3pFMC00TE1RcER1U1BDZ2trZDdXdUZRNTZfSkc1clJBM0hvU3RTRVQyalF2dUtZeEtTMWtXVDFxTDhPaUxsMHNIdTBCTXdodklONUU5VThMVW0yV3lBcDZQUlptc28xZUpnUjMwcjhOTVBrYnk0eGxaVmtWdGNuOGVUbFRwVXJqeENBNW1oczJR?oc=5",
+      "verification": "rss_headline_unverified"
+    },
+    {
+      "event_id": "bb9f88e458f3cc3a",
+      "headline": "2026年最赚钱的公司，已经不是我们熟悉的那些公司了 - 腾讯新闻",
+      "published_at_utc": "2026-12-31T06:26:37+00:00",
+      "source": "腾讯新闻",
+      "topic": "a_share",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBhazgxUk52OXlIdVFrajV5QWhUd05fMUVHSHV6T2EzZVZDYUgwTmd3NTkyVUx0UXkwNGJGZS1kdGdOSmhCZHZZeU05ak9JYnRCT1VxejB3?oc=5",
+      "verification": "rss_headline_unverified"
+    },
+    {
+      "event_id": "6f00bcce69368812",
+      "headline": "三星电子优先股12月30日下跌2.92%，收于14.62万韩元 - 재경일보",
+      "published_at_utc": "2026-12-31T06:25:08+00:00",
+      "source": "재경일보",
+      "topic": "a_share",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9DTTJiTkwxOEJhWG55N1MxTFVDNElQbkhZUXM4c2xwa0p6NEVwWVlKYk5OVDdMZnFQZDZwRmZrdk5IRGpyb0laQ20ySWxVZHNMaFhEOUhNc0F6bklGRGRrMWlB?oc=5",
+      "verification": "rss_headline_unverified"
+    },
+    {
+      "event_id": "783fab1d7120ec15",
+      "headline": "央行单日净投放7820亿元，30年国债ETF鹏扬(511090)盘中成交超52亿 - AASTOCKS.com",
+      "published_at_utc": "2026-12-31T06:22:00+00:00",
+      "source": "AASTOCKS.com",
+      "topic": "a_share",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdXRjNkZHcGlVU0Ryb0hncUJCMnVISFExQ2M2emVydDhaeFByVUxQd1hTdlI3cE11cEJoYVl1TWxJWFI0R3JYeklVTFpUVUkxc3dsU2tLUmEyeVZicUpxVWJwalN5TDFiNkQtWXhqY1VmQi1DZWYyS2NVcXk1UTk4el9MUkpmQUtMT1ZFRWJSQWI5a0kyLU81bEZWdXZHZzdPOVdCRWxWbFFoSmRVYlE?oc=5",
+      "verification": "rss_headline_unverified"
+    },
+    {
+      "event_id": "697bed0f11930291",
+      "headline": "“双子星”，爆发！159680、159552盘中走强，年末跷跷板，红利切小盘？ - AASTOCKS.com",
+      "published_at_utc": "2026-12-31T06:22:00+00:00",
+      "source": "AASTOCKS.com",
+      "topic": "a_share",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPR0dYemtibGhHVnlTeWo3cXk5ZmZnQnlMQ2dRZXBacEF5TktMUE81WEIzTFltVldibmxtd3dpN2JYUU50Tms0VTN3TGVFeS1uTmdzNWE4SFQtQ1Z3N1U0QzhyLS1DeXNGMXN1dFBEOFZLRzIzZ3NKUUJFeWk3bGJ5SlkzaWs3TU1kZ04yaHVYem5XUFZSbUVuZGl4OF9sRmtvcTA2RHJR?oc=5",
+      "verification": "rss_headline_unverified"
+    },
+    {
+      "event_id": "a1ad280fc808a4b0",
+      "headline": "从深圳到合肥：中环领先加码大硅片，锚定存储与逻辑增量需求 - 中宏网",
+      "published_at_utc": "2026-12-31T03:18:26+00:00",
+      "source": "中宏网",
+      "topic": "a_share",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9hYmxZdHFFME83S1lHcG5KeXVMbzBLQ01GdlZQUGxYcm93T2NMSlNKMHYxdTJDRDhWNHB0cUV6MWhuc3EzV2Vpb0hwaGIwVHBocS16Y0R0TUZtRkFabllKYlJn?oc=5",
+      "verification": "rss_headline_unverified"
+    },
+    {
+      "event_id": "6a6e45c6b539f07d",
+      "headline": "突破了！稳市考核引爆“中字头”！港股红利低波ETF招商(520550)4连涨突破两月前高 - 新浪网",
+      "published_at_utc": "2026-12-31T02:42:00+00:00",
+      "source": "新浪网",
+      "topic": "a_share",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZHRzVUF0MjdEYV9GRUlHY2VMX2o0UzVXVXlWeEt6aWZ2Wjk0NTBhaDZpa09DMno3Si1RVXdiR09vREppR09hQzNERGRqU0RjNngtVC0wWjY2SUgzc2tub3JFOTlTcXRBM3JYV01VLXc1LUxDeXllX1VZM1lLeEpmc2xTYw?oc=5",
+      "verification": "rss_headline_unverified"
+    },
+    {
+      "event_id": "9ac758ce04d6b6e4",
+      "headline": "芯片，会过剩吗？ - 信息化观察网",
+      "published_at_utc": "2026-12-31T01:52:57+00:00",
+      "source": "信息化观察网",
+      "topic": "a_share",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1FY0NZRHE4U3VpQXpqTWtMTm54Sm5DblRsZFJnaU9rMHd3YWwybzhzdGI5dXJMNU1faTB6ckRWd1l5R0dWcmtzTzBKZW5zQTE5ejh3cDIwZkkycm1yeHJwUA?oc=5",
+      "verification": "rss_headline_unverified"
+    }
+  ],
+  "observed_close_instruments": 33,
+  "predicted_groups": [
+    {
+      "aggregated_change_pct": 2.3586,
+      "bias": "watch",
+      "components": [
+        {
+          "board_code": "BK1036",
+          "board_name": "半导体",
+          "board_type": "industry",
+          "is_proxy": false,
+          "key": "semiconductor",
+          "name": "半导体",
+          "quote": {
+            "change_pct": 2.3586,
+            "close": 1961.12,
+            "market_date": "2026-12-31",
+            "reference_close": 1915.93,
+            "secid": "90.BK1036",
+            "source": "东方财富公开行情 API（非官方、可能延迟或限流）",
+            "status": "ok",
+            "value_kind": "daily_close"
+          },
+          "stocks": [
+            {
+              "change_pct": 2.8868,
+              "close": 111.91,
+              "code": "688981",
+              "market": "1",
+              "market_date": "2026-12-31",
+              "name": "中芯国际",
+              "reference_close": 108.77,
+              "secid": "1.688981",
+              "source": "东方财富公开行情 API（非官方、可能延迟或限流）",
+              "status": "ok",
+              "value_kind": "daily_close"
+            },
+            {
+              "change_pct": 2.151,
+              "close": 518.6,
+              "code": "002371",
+              "market": "0",
+              "market_date": "2026-12-31",
+              "name": "北方华创",
+              "reference_close": 507.68,
+              "secid": "0.002371",
+              "source": "东方财富公开行情 API（非官方、可能延迟或限流）",
+              "status": "ok",
+              "value_kind": "daily_close"
+            },
+            {
+              "change_pct": 0.9325,
+              "close": 194.82,
+              "code": "603986",
+              "market": "1",
+              "market_date": "2026-12-31",
+              "name": "兆易创新",
+              "reference_close": 193.02,
+              "secid": "1.603986",
+              "source": "东方财富公开行情 API（非官方、可能延迟或限流）",
+              "status": "ok",
+              "value_kind": "daily_close"
+            }
+          ]
+        }
+      ],
+      "direction_hit": null,
+      "evaluation": "unfrozen_observation",
+      "excess_vs_csi300_pct": 1.4656,
+      "reason": "默认固定观察池；非当天预测",
+      "sector": "半导体"
+    },
+    {
+      "aggregated_change_pct": null,
+      "bias": "watch",
+      "components": [
+        {
+          "board_code": "BK1138",
+          "board_name": "液冷服务器",
+          "board_type": "concept",
+          "is_proxy": true,
+          "key": "server",
+          "name": "AI服务器",
+          "quote": {
+            "change_pct": 2.6848,
+            "close": 1568.11,
+            "market_date": "2026-12-31",
+            "reference_close": 1527.11,
+            "secid": "90.BK1138",
+            "source": "东方财富公开行情 API（非官方、可能延迟或限流）",
+            "status": "ok",
+            "value_kind": "daily_close"
+          },
+          "stocks": [
+            {
+              "change_pct": 4.1127,
+              "close": 46.58,
+              "code": "000977",
+              "market": "0",
+              "market_date": "2026-12-31",
+              "name": "浪潮信息",
+              "reference_close": 44.74,
+              "secid": "0.000977",
+              "source": "东方财富公开行情 API（非官方、可能延迟或限流）",
+              "status": "ok",
+              "value_kind": "daily_close"
+            },
+            {
+              "change_pct": 2.7646,
+              "close": 82.52,
+              "code": "603019",
+              "market": "1",
+              "market_date": "2026-12-31",
+              "name": "中科曙光",
+              "reference_close": 80.3,
+              "secid": "1.603019",
+              "source": "东方财富公开行情 API（非官方、可能延迟或限流）",
+              "status": "ok",
+              "value_kind": "daily_close"
+            },
+            {
+              "change_pct": 5.1188,
+              "close": 31.42,
+              "code": "002837",
+              "market": "0",
+              "market_date": "2026-12-31",
+              "name": "英维克",
+              "reference_close": 29.89,
+              "secid": "0.002837",
+              "source": "东方财富公开行情 API（非官方、可能延迟或限流）",
+              "status": "ok",
+              "value_kind": "daily_close"
+            }
+          ]
+        }
+      ],
+      "direction_hit": null,
+      "evaluation": "unfrozen_observation",
+      "excess_vs_csi300_pct": null,
+      "reason": "默认固定观察池；非当天预测",
+      "sector": "AI服务器"
+    },
+    {
+      "aggregated_change_pct": 2.1886,
+      "bias": "watch",
+      "components": [
+        {
+          "board_code": "BK1137",
+          "board_name": "存储芯片",
+          "board_type": "concept",
+          "is_proxy": false,
+          "key": "memory",
+          "name": "存储芯片",
+          "quote": {
+            "change_pct": 2.1886,
+            "close": 2049.71,
+            "market_date": "2026-12-31",
+            "reference_close": 2005.81,
+            "secid": "90.BK1137",
+            "source": "东方财富公开行情 API（非官方、可能延迟或限流）",
+            "status": "ok",
+            "value_kind": "daily_close"
+          },
+          "stocks": [
+            {
+              "change_pct": 0.9325,
+              "close": 194.82,
+              "code": "603986",
+              "market": "1",
+              "market_date": "2026-12-31",
+              "name": "兆易创新",
+              "reference_close": 193.02,
+              "secid": "1.603986",
+              "source": "东方财富公开行情 API（非官方、可能延迟或限流）",
+              "status": "ok",
+              "value_kind": "daily_close"
+            },
+            {
+              "change_pct": 1.1743,
+              "close": 78.4,
+              "code": "300223",
+              "market": "0",
+              "market_date": "2026-12-31",
+              "name": "北京君正",
+              "reference_close": 77.49,
+              "secid": "0.300223",
+              "source": "东方财富公开行情 API（非官方、可能延迟或限流）",
+              "status": "ok",
+              "value_kind": "daily_close"
+            },
+            {
+              "change_pct": 2.3567,
+              "close": 138.55,
+              "code": "688008",
+              "market": "1",
+              "market_date": "2026-12-31",
+              "name": "澜起科技",
+              "reference_close": 135.36,
+              "secid": "1.688008",
+              "source": "东方财富公开行情 API（非官方、可能延迟或限流）",
+              "status": "ok",
+              "value_kind": "daily_close"
+            }
+          ]
+        }
+      ],
+      "direction_hit": null,
+      "evaluation": "unfrozen_observation",
+      "excess_vs_csi300_pct": 1.2956,
+      "reason": "默认固定观察池；非当天预测",
+      "sector": "存储芯片"
+    },
+    {
+      "aggregated_change_pct": null,
+      "bias": "watch",
+      "components": [
+        {
+          "board_code": "BK0578",
+          "board_name": "稀土永磁",
+          "board_type": "concept",
+          "is_proxy": true,
+          "key": "rare_earth",
+          "name": "稀土",
+          "quote": {
+            "change_pct": 0.8401,
+            "close": 3026.08,
+            "market_date": "2026-12-31",
+            "reference_close": 3000.87,
+            "secid": "90.BK0578",
+            "source": "东方财富公开行情 API（非官方、可能延迟或限流）",
+            "status": "ok",
+            "value_kind": "daily_close"
+          },
+          "stocks": [
+            {
+              "change_pct": 1.0809,
+              "close": 36.47,
+              "code": "600111",
+              "market": "1",
+              "market_date": "2026-12-31",
+              "name": "北方稀土",
+              "reference_close": 36.08,
+              "secid": "1.600111",
+              "source": "东方财富公开行情 API（非官方、可能延迟或限流）",
+              "status": "ok",
+              "value_kind": "daily_close"
+            },
+            {
+              "change_pct": 0.493,
+              "close": 42.81,
+              "code": "000831",
+              "market": "0",
+              "market_date": "2026-12-31",
+              "name": "中国稀土",
+              "reference_close": 42.6,
+              "secid": "0.000831",
+              "source": "东方财富公开行情 API（非官方、可能延迟或限流）",
+              "status": "ok",
+              "value_kind": "daily_close"
+            },
+            {
+              "change_pct": 2.0678,
+              "close": 17.77,
+              "code": "600392",
+              "market": "1",
+              "market_date": "2026-12-31",
+              "name": "盛和资源",
+              "reference_close": 17.41,
+              "secid": "1.600392",
+              "source": "东方财富公开行情 API（非官方、可能延迟或限流）",
+              "status": "ok",
+              "value_kind": "daily_close"
+            }
+          ]
+        }
+      ],
+      "direction_hit": null,
+      "evaluation": "unfrozen_observation",
+      "excess_vs_csi300_pct": null,
+      "reason": "默认固定观察池；非当天预测",
+      "sector": "稀土"
+    },
+    {
+      "aggregated_change_pct": 2.5466,
+      "bias": "watch",
+      "components": [
+        {
+          "board_code": "BK0478",
+          "board_name": "有色金属",
+          "board_type": "industry",
+          "is_proxy": false,
+          "key": "metals",
+          "name": "有色金属",
+          "quote": {
+            "change_pct": 2.5466,
+            "close": 20768.75,
+            "market_date": "2026-12-31",
+            "reference_close": 20252.98,
+            "secid": "90.BK0478",
+            "source": "东方财富公开行情 API（非官方、可能延迟或限流）",
+            "status": "ok",
+            "value_kind": "daily_close"
+          },
+          "stocks": [
+            {
+              "change_pct": 8.8969,
+              "close": 27.05,
+              "code": "601899",
+              "market": "1",
+              "market_date": "2026-12-31",
+              "name": "紫金矿业",
+              "reference_close": 24.84,
+              "secid": "1.601899",
+              "source": "东方财富公开行情 API（非官方、可能延迟或限流）",
+              "status": "ok",
+              "value_kind": "daily_close"
+            },
+            {
+              "change_pct": 10.0329,
+              "close": 13.38,
+              "code": "603993",
+              "market": "1",
+              "market_date": "2026-12-31",
+              "name": "洛阳钼业",
+              "reference_close": 12.16,
+              "secid": "1.603993",
+              "source": "东方财富公开行情 API（非官方、可能延迟或限流）",
+              "status": "ok",
+              "value_kind": "daily_close"
+            },
+            {
+              "change_pct": 2.649,
+              "close": 7.75,
+              "code": "601600",
+              "market": "1",
+              "market_date": "2026-12-31",
+              "name": "中国铝业",
+              "reference_close": 7.55,
+              "secid": "1.601600",
+              "source": "东方财富公开行情 API（非官方、可能延迟或限流）",
+              "status": "ok",
+              "value_kind": "daily_close"
+            }
+          ]
+        }
+      ],
+      "direction_hit": null,
+      "evaluation": "unfrozen_observation",
+      "excess_vs_csi300_pct": 1.6536,
+      "reason": "默认固定观察池；非当天预测",
+      "sector": "有色金属"
+    },
+    {
+      "aggregated_change_pct": null,
+      "bias": "watch",
+      "components": [
+        {
+          "board_code": null,
+          "board_name": null,
+          "board_type": "none",
+          "is_proxy": false,
+          "key": "export",
+          "name": "出口制造",
+          "quote": {
+            "change_pct": null,
+            "status": "unavailable"
+          },
+          "stocks": []
+        }
+      ],
+      "direction_hit": null,
+      "evaluation": "unfrozen_observation",
+      "excess_vs_csi300_pct": null,
+      "reason": "默认固定观察池；非当天预测",
+      "sector": "出口制造"
+    },
+    {
+      "aggregated_change_pct": 1.4622,
+      "bias": "watch",
+      "components": [
+        {
+          "board_code": "BK0493",
+          "board_name": "新能源",
+          "board_type": "concept",
+          "is_proxy": false,
+          "key": "new_energy",
+          "name": "新能源",
+          "quote": {
+            "change_pct": 1.4622,
+            "close": 14264.92,
+            "market_date": "2026-12-31",
+            "reference_close": 14059.35,
+            "secid": "90.BK0493",
+            "source": "东方财富公开行情 API（非官方、可能延迟或限流）",
+            "status": "ok",
+            "value_kind": "daily_close"
+          },
+          "stocks": [
+            {
+              "change_pct": -0.5003,
+              "close": 214.77,
+              "code": "300750",
+              "market": "0",
+              "market_date": "2026-12-31",
+              "name": "宁德时代",
+              "reference_close": 215.85,
+              "secid": "0.300750",
+              "source": "东方财富公开行情 API（非官方、可能延迟或限流）",
+              "status": "ok",
+              "value_kind": "daily_close"
+            },
+            {
+              "change_pct": 0.8469,
+              "close": 78.59,
+              "code": "002594",
+              "market": "0",
+              "market_date": "2026-12-31",
+              "name": "比亚迪",
+              "reference_close": 77.93,
+              "secid": "0.002594",
+              "source": "东方财富公开行情 API（非官方、可能延迟或限流）",
+              "status": "ok",
+              "value_kind": "daily_close"
+            },
+            {
+              "change_pct": 4.6875,
+              "close": 10.05,
+              "code": "601012",
+              "market": "1",
+              "market_date": "2026-12-31",
+              "name": "隆基绿能",
+              "reference_close": 9.6,
+              "secid": "1.601012",
+              "source": "东方财富公开行情 API（非官方、可能延迟或限流）",
+              "status": "ok",
+              "value_kind": "daily_close"
+            }
+          ]
+        }
+      ],
+      "direction_hit": null,
+      "evaluation": "unfrozen_observation",
+      "excess_vs_csi300_pct": 0.5692,
+      "reason": "默认固定观察池；非当天预测",
+      "sector": "新能源"
+    },
+    {
+      "aggregated_change_pct": null,
+      "bias": "watch",
+      "components": [
+        {
+          "board_code": null,
+          "board_name": null,
+          "board_type": "industry",
+          "is_proxy": false,
+          "key": "brokerage",
+          "name": "券商",
+          "quote": {
+            "change_pct": null,
+            "status": "unavailable"
+          },
+          "stocks": [
+            {
+              "change_pct": 0.5871,
+              "close": 25.7,
+              "code": "600030",
+              "market": "1",
+              "market_date": "2026-12-31",
+              "name": "中信证券",
+              "reference_close": 25.55,
+              "secid": "1.600030",
+              "source": "东方财富公开行情 API（非官方、可能延迟或限流）",
+              "status": "ok",
+              "value_kind": "daily_close"
+            },
+            {
+              "change_pct": 0.3935,
+              "close": 17.86,
+              "code": "300059",
+              "market": "0",
+              "market_date": "2026-12-31",
+              "name": "东方财富",
+              "reference_close": 17.79,
+              "secid": "0.300059",
+              "source": "东方财富公开行情 API（非官方、可能延迟或限流）",
+              "status": "ok",
+              "value_kind": "daily_close"
+            },
+            {
+              "change_pct": 1.5606,
+              "close": 16.92,
+              "code": "601688",
+              "market": "1",
+              "market_date": "2026-12-31",
+              "name": "华泰证券",
+              "reference_close": 16.66,
+              "secid": "1.601688",
+              "source": "东方财富公开行情 API（非官方、可能延迟或限流）",
+              "status": "ok",
+              "value_kind": "daily_close"
+            }
+          ]
+        }
+      ],
+      "direction_hit": null,
+      "evaluation": "unfrozen_observation",
+      "excess_vs_csi300_pct": null,
+      "reason": "默认固定观察池；非当天预测",
+      "sector": "券商"
+    },
+    {
+      "aggregated_change_pct": null,
+      "bias": "watch",
+      "components": [
+        {
+          "board_code": null,
+          "board_name": null,
+          "board_type": "benchmark",
+          "is_proxy": false,
+          "key": "broad",
+          "name": "宽基指数",
+          "quote": {
+            "change_pct": null,
+            "status": "unavailable"
+          },
+          "stocks": []
+        }
+      ],
+      "direction_hit": null,
+      "evaluation": "unfrozen_observation",
+      "excess_vs_csi300_pct": null,
+      "reason": "默认固定观察池；非当天预测",
+      "sector": "宽基指数"
+    }
+  ],
+  "report_date": "2026-12-31",
+  "schema_version": "1.1",
+  "source": "东方财富公开行情 API（非官方、可能延迟或限流）",
+  "warnings": []
+}
