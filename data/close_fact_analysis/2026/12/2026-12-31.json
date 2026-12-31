@@ -1,0 +1,99 @@
+{
+  "analysis_status": "facts_only_pending_independent_research",
+  "attributions": [
+    {
+      "causal_status": "facts_only_not_researched",
+      "explanation": "仅为真实同日行情和冻结标签的机械对照；尚未进行独立新闻核实，不能认定涨跌的原因，不能将mixed/watch或代理主题事后改写为方向预测。",
+      "observation": "盘前标签watch；半导体 +2.36%，相对沪深300+1.47个百分点；固定跟踪股：中芯国际+2.89%、北方华创+2.15%、兆易创新+0.93%；没有可严格评分的明确方向结果。",
+      "sector": "半导体",
+      "source_ids": []
+    },
+    {
+      "causal_status": "facts_only_not_researched",
+      "explanation": "仅为真实同日行情和冻结标签的机械对照；尚未进行独立新闻核实，不能认定涨跌的原因，不能将mixed/watch或代理主题事后改写为方向预测。",
+      "observation": "盘前标签watch；液冷服务器（已标注代理） +2.68%，相对沪深300+1.79个百分点；固定跟踪股：浪潮信息+4.11%、中科曙光+2.76%、英维克+5.12%；没有可严格评分的明确方向结果。",
+      "sector": "AI服务器",
+      "source_ids": []
+    },
+    {
+      "causal_status": "facts_only_not_researched",
+      "explanation": "仅为真实同日行情和冻结标签的机械对照；尚未进行独立新闻核实，不能认定涨跌的原因，不能将mixed/watch或代理主题事后改写为方向预测。",
+      "observation": "盘前标签watch；存储芯片 +2.19%，相对沪深300+1.30个百分点；固定跟踪股：兆易创新+0.93%、北京君正+1.17%、澜起科技+2.36%；没有可严格评分的明确方向结果。",
+      "sector": "存储芯片",
+      "source_ids": []
+    },
+    {
+      "causal_status": "facts_only_not_researched",
+      "explanation": "仅为真实同日行情和冻结标签的机械对照；尚未进行独立新闻核实，不能认定涨跌的原因，不能将mixed/watch或代理主题事后改写为方向预测。",
+      "observation": "盘前标签watch；稀土永磁（已标注代理） +0.84%，相对沪深300-0.05个百分点；固定跟踪股：北方稀土+1.08%、中国稀土+0.49%、盛和资源+2.07%；没有可严格评分的明确方向结果。",
+      "sector": "稀土",
+      "source_ids": []
+    },
+    {
+      "causal_status": "facts_only_not_researched",
+      "explanation": "仅为真实同日行情和冻结标签的机械对照；尚未进行独立新闻核实，不能认定涨跌的原因，不能将mixed/watch或代理主题事后改写为方向预测。",
+      "observation": "盘前标签watch；有色金属 +2.55%，相对沪深300+1.65个百分点；固定跟踪股：紫金矿业+8.90%、洛阳钼业+10.03%、中国铝业+2.65%；没有可严格评分的明确方向结果。",
+      "sector": "有色金属",
+      "source_ids": []
+    },
+    {
+      "causal_status": "facts_only_not_researched",
+      "explanation": "仅为真实同日行情和冻结标签的机械对照；尚未进行独立新闻核实，不能认定涨跌的原因，不能将mixed/watch或代理主题事后改写为方向预测。",
+      "observation": "盘前标签watch；暂无有效同日板块指数；没有可严格评分的明确方向结果。",
+      "sector": "出口制造",
+      "source_ids": []
+    },
+    {
+      "causal_status": "facts_only_not_researched",
+      "explanation": "仅为真实同日行情和冻结标签的机械对照；尚未进行独立新闻核实，不能认定涨跌的原因，不能将mixed/watch或代理主题事后改写为方向预测。",
+      "observation": "盘前标签watch；新能源 +1.46%，相对沪深300+0.57个百分点；固定跟踪股：宁德时代-0.50%、比亚迪+0.85%、隆基绿能+4.69%；没有可严格评分的明确方向结果。",
+      "sector": "新能源",
+      "source_ids": []
+    },
+    {
+      "causal_status": "facts_only_not_researched",
+      "explanation": "仅为真实同日行情和冻结标签的机械对照；尚未进行独立新闻核实，不能认定涨跌的原因，不能将mixed/watch或代理主题事后改写为方向预测。",
+      "observation": "盘前标签watch；暂无有效同日板块指数；没有可严格评分的明确方向结果。",
+      "sector": "券商",
+      "source_ids": []
+    },
+    {
+      "causal_status": "facts_only_not_researched",
+      "explanation": "仅为真实同日行情和冻结标签的机械对照；尚未进行独立新闻核实，不能认定涨跌的原因，不能将mixed/watch或代理主题事后改写为方向预测。",
+      "observation": "盘前标签watch；暂无有效同日板块指数；没有可严格评分的明确方向结果。",
+      "sector": "宽基指数",
+      "source_ids": []
+    }
+  ],
+  "generated_at_utc": "2026-12-31T08:28:55.409309+00:00",
+  "key_findings": [
+    {
+      "finding": "沪深300收盘3985.8点，日涨跌+0.89%",
+      "source_ids": [],
+      "title": "当日收盘基准（源自同日行情）"
+    },
+    {
+      "finding": "冻结或预选关注9组，至少一项同日板块可观察6组，明确方向0组，严格可评分0组，其中方向一致0组。盘后新增热点不计入盘前评分，所有预测方向均以原始冻结为准。",
+      "source_ids": [],
+      "title": "盘前研判覆盖和方向评分分开统计"
+    },
+    {
+      "finding": "横向通用软件+11.54%；VPN+9.38%；数据安全+8.99%；电子身份证+8.46%；MLOps概念+8.27%。这些仅是当天价格观察，不能用于倒推早晨预测。",
+      "source_ids": [],
+      "title": "盘后筛选的热门板块（不计预测命中）"
+    }
+  ],
+  "new_events": [],
+  "news_sources": [],
+  "next_watch": [
+    "待GMR独立核验当日重大新闻正文、发布时间、公告与产业催化后，另行发布完整研究版。",
+    "复核盘前明确方向覆盖率与严格可评分样本数量，不把代理主题或盘后热点当作命中。"
+  ],
+  "report_date": "2026-12-31",
+  "report_type": "GMR_deterministic_facts_only_fallback",
+  "schema_version": "1.1",
+  "source_close_sha256": "f63290f099be5b1c3c37b09dbcecf714bd0e8ec404d2f968f1a6d5e0c4bb7266",
+  "source_forecast_sha256": null,
+  "source_revision_used": false,
+  "summary": "GMR自动收盘事实版（非独立新闻研究，等待后续研究升级）。2026-12-31已取得当日可核验行情；沪深300收盘3985.8点，日涨跌+0.89%。盘前跟踪共9组，有至少一项同日板块指数的6组，其中明确涨跌方向0组、具备严格评分条件0组，方向一致0组。只有存在有效方向评分样本时这些数字才可用于计算命中率；未给出方向或仅有代理指数的主题不计严格命中率。以下仅逐项复述已封存的收盘K线事实，尚未核实独立新闻正文、发布时间与驱动因素，本事实版不作新闻归因或确定性因果解释。"
+}
