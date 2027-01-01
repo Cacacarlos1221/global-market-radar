@@ -1,0 +1,7 @@
+{
+  "schema_version": "1.0",
+  "report_date": "2027-01-01",
+  "created_at_utc": "2027-01-01T16:07:37.399452+00:00",
+  "reason": "bounded_late_schedule_recovery",
+  "note": "仅请求核验该日期真实收盘K线；无同日K线不得生成收盘快照。"
+}
